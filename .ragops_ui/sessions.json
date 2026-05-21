@@ -1,0 +1,56 @@
+{
+  "default": {
+    "session_id": "default",
+    "name": "init",
+    "qdrant_port": 6333,
+    "qdrant_url": "http://localhost:6333",
+    "collection_name": "user_uploads",
+    "created_at": "2026-05-21T07:45:34.306399+00:00",
+    "docker_container_id": ""
+  },
+  "session_27a36c67e297": {
+    "session_id": "session_27a36c67e297",
+    "name": "EU-Ai-Act",
+    "qdrant_port": 7005,
+    "qdrant_url": "http://localhost:7005",
+    "collection_name": "user_uploads",
+    "created_at": "2026-05-21T09:42:45.408906+00:00",
+    "docker_container_id": "cb01604f4d8fef5513b208d93160ffdd529898663fee244e38908513ab93afe8"
+  },
+  "session_866c21d58202": {
+    "session_id": "session_866c21d58202",
+    "name": "Examination Rules",
+    "qdrant_port": 7002,
+    "qdrant_url": "http://localhost:7002",
+    "collection_name": "user_uploads",
+    "created_at": "2026-05-21T11:20:13.030043+00:00",
+    "docker_container_id": "e107715c14d4b9a392793b169a7b5593ecffac31e7ecb2f3e776d0cdeecf8dfc"
+  },
+  "session_242394cb06a1": {
+    "session_id": "session_242394cb06a1",
+    "name": "Pr\u00fcfungsordnug",
+    "qdrant_port": 7001,
+    "qdrant_url": "http://localhost:7001",
+    "collection_name": "user_uploads",
+    "created_at": "2026-05-21T11:24:24.294883+00:00",
+    "docker_container_id": "4aaeba06bdccb957c11f65c720ef86dd8a38ea77c11d34a687bfa7bfa1f04dec"
+  },
+  "session_74f37ca55352": {
+    "session_id": "session_74f37ca55352",
+    "name": "RAG",
+    "qdrant_port": 7003,
+    "qdrant_url": "http://localhost:7003",
+    "collection_name": "user_uploads",
+    "created_at": "2026-05-21T13:12:59.050109+00:00",
+    "docker_container_id": "204b1ce936e19c156f972445dcb78fb75b1397a39ad7c1b5c097fa4b96febc74"
+  },
+  "session_fb1dee7d89d8": {
+    "session_id": "session_fb1dee7d89d8",
+    "name": "Examination Guidelines",
+    "qdrant_port": 7004,
+    "qdrant_url": "http://localhost:7004",
+    "collection_name": "user_uploads",
+    "created_at": "2026-05-21T13:38:38.707286+00:00",
+    "docker_container_id": "10a922f3a381db6538b1ee13178c141509b70387b4798a427a31eedbbbd9edfb"
+  }
+}

@@ -1,0 +1,8 @@
+[server]
+# Disable the file watcher to prevent spam from transformers vision submodules
+# (ragas/langchain-huggingface pulls in the full transformers library whose image
+#  processors try to import torchvision, which isn't installed)
+fileWatcherType = "none"
+
+[logger]
+level = "error"

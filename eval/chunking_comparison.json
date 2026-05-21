@@ -1,0 +1,658 @@
+{
+  "timestamp": "2026-05-21T12:27:06.460314+00:00",
+  "config": {
+    "chunk_size": 800,
+    "chunk_overlap": 150,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "llm_model": "gpt-4o-mini",
+    "top_k": 10,
+    "score_threshold": 0.3
+  },
+  "strategies": [
+    {
+      "strategy": "paragraph",
+      "collection": "regulatory_docs_paragraph",
+      "n_questions": 5,
+      "hit_rate": 1.0,
+      "avg_top_score": 0.7797,
+      "avg_latency_ms": 4400.6,
+      "ragas": {
+        "faithfulness": 0.8615,
+        "answer_relevancy": 0.9374,
+        "context_recall": 1.0,
+        "context_precision": 0.7723
+      },
+      "description": "Accumulates whole paragraphs up to chunk_size (current default).  Keeps semantically related content together \u2014 well-suited for regulatory text where each article or numbered provision groups an obligation with its conditions and exceptions.  Typically best faithfulness and context precision on structured regulatory corpora.",
+      "per_question": [
+        {
+          "question": "What is trustworthy AI?",
+          "answer": "Trustworthy AI is characterized by the following principles:\n\n- **Human Oversight and Autonomy**: AI systems should serve just societies by supporting human actions and upholding fundamental rights, without diminishing, restricting, or misleading human autonomy [1 p.1].\n  \n- **Robustness and Security**: Trustworthy AI requires algorithms that are safe, reliable, and robust enough to handle errors or inconsistencies throughout the AI system's lifecycle [2 p.1].\n\n- **Privacy and Data Quality Management**: Individuals should retain full control over their personal data, which should not be used to harm or discriminate against them [2 p.1].\n\nThese principles collectively define what constitutes trustworthy AI according to the provided context.",
+          "contexts": [
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten.\n\u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten.\n\u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.\n\u2022 Privatsph\u00e4re und Datenqualit\u00e4tsmanagement: Die B\u00fcrgerinnen und B\u00fcrger sollten die volle Kontrolle \u00fcber ihre eigenen Daten behalten und die sie betreffenden Daten sollten nicht dazu verwendet werden, sie zu sch\u00e4digen oder zu diskriminieren.",
+            "MLOps (Spring 2026) Lecture 3: Trustworthy AI & Regulation Damian Borth Prof. Damian Borth -Artificial Intelligence & Machine Learning 1",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "Swiss National AI Strategy addresses this Need Five areas are recommended: 1. A Safe Harbour for Data 2. A Verification Body for AI 3. Increase Human Trust in AI 4. AI in Higher Education 5. Enable AI for SMEs 25. Oct. 2019 Prof. Damian Borth -Artificial Intelligence & Machine Learning 44",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity.\nInstitute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.",
+            "Risk-based Classification of AI Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 46",
+            "Risk-based Classification of AI Unacceptable Risk Prohibited e.g., Social Scoring High Risk Permitted e.g., recruiting, medical devices subject to compliance with requirements and ex-ante conformity assessment Transparency obligations Permitted e.g., impersonation but subject to information/ transparency obligations Minimal or no Risk Permitted with no restrictions Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 47",
+            "nsiderations so that these technologies are advanced for the benefit of humanity.\nInstitute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.\n\"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial Intelligence and Robotics...",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"Fair, Transparent, and Accountable AI\u201d. Consider Statement 5: \"To ensure every stakeholder involved in the design and development of autonomous and Social and Societal Influences of AI including potential influences intelligent systems is educated, trained, and empowered to prioritize ethical considerations on privacy, democracy, criminal justice, and human rights.\nso that these technologies are advanced for the benefit of humanity."
+          ],
+          "reference": "Trustworthy AI refers to AI systems that are lawful, ethical, and technically robust. Typical requirements include transparency, fairness, accountability, safety, and meaningful human oversight.",
+          "retrieved_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "top_score": 0.7771,
+          "retrieval_hit": true,
+          "latency_ms": 3760,
+          "faithfulness": 1.0,
+          "answer_relevancy": 0.8929152061569037,
+          "context_recall": 1.0,
+          "context_precision": 0.99999999995
+        },
+        {
+          "question": "How does the EU AI Act use a risk-based approach to classify AI systems?",
+          "answer": "The EU AI Act employs a risk-based approach to classify AI systems into four categories based on their risk levels:\n\n- **Unacceptable Risk**: These AI systems are prohibited, such as those used for social scoring.\n- **High Risk**: These systems are permitted but must comply with specific requirements and undergo ex-ante conformity assessments. Examples include AI used in recruiting and medical devices.\n- **Limited Risk**: These systems are permitted but are subject to transparency obligations, such as those related to impersonation.\n- **Minimal or No Risk**: These systems are permitted with no restrictions [source p.46-47].\n\nAdditionally, there are new transparency obligations for certain AI systems and possible voluntary codes of conduct with specific transparency requirements [source p.48].",
+          "contexts": [
+            "Risk-based Classification of AI Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 46",
+            "Risk-based Classification of AI Unacceptable Risk Prohibited e.g., Social Scoring High Risk Permitted e.g., recruiting, medical devices subject to compliance with requirements and ex-ante conformity assessment Transparency obligations Permitted e.g., impersonation but subject to information/ transparency obligations Minimal or no Risk Permitted with no restrictions Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 47",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "Registration of AI Systems \u2026 After the provider has performed the relevant conformity assessment, it should register those stand-alone high-risk AI systems in an EU database that will be managed by the Commission to increase public transparency and oversight and strengthen ex post supervision by competent authorities.\n\u2026 AI system trade name and any additional unambiguous reference allowing identification and traceability of the AI system; \u2026 Source:European Commission \u2013June 2022 Prof. Damian Borth -Artificial Intelligence & Machine Learning [AIML] 52",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten.\n\u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"Fair, Transparent, and Accountable AI\u201d. Consider Statement 5: \"To ensure every stakeholder involved in the design and development of autonomous and Social and Societal Influences of AI including potential influences intelligent systems is educated, trained, and empowered to prioritize ethical considerations on privacy, democracy, criminal justice, and human rights.\nso that these technologies are advanced for the benefit of humanity.",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity.\nInstitute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.",
+            "f the risk-benefit duality of Artificial Intelligence and Robotics... The main outcome of the above initiative will be that all stakeholders, including policy makers and governmental officials, possess improved knowledge and understanding of both the risks and benefits of such technologies and that they commence discussion on these risks and potential solutions in an appropriate and balanced manner.\u201d UN Centre for Artificial Intelligence and Robotics Prof. Damian Borth -Artificial Intelligence & Machine Learning 39",
+            "oup, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.\n\"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial Intelligence and Robotics... The main outcome of the above initiative will be that all stakeholders, including policy makers and governmental officials, possess improved knowledge and understanding of both the risks and benefits of such technologies and that they commence discussion on these risks and potential solutions in an appropriate and balanced manner.\u201d UN Centre for Artificial Intelligence and Robotics Prof. Damian Borth -Artificial Intelligence & Machine Learning 37",
+            "From Individual Work to Organizational Capability \u2022 Early-stage ML: This transition from early-stage \u2013 Single notebooks ML to production-grade ML \u2013 Local experimentation marks the boundary between \u2013 Implicit decisions data science and MLOps \u2022 Production-grade ML: \u2013 Versioned data and models Modern perspective \u2013 Explicit evaluation criteria Increasingly, AI systems are built by \u2013 Traceable decisions integrating foundation models and \u2022 This shift is enabled by: LLMs via APIs, shifting effort from \u2013 ML platforms (managed or open-source) model training toward integration, \u2013 Standardized workflows evaluation, monitoring, and governance."
+          ],
+          "reference": "The EU AI Act classifies AI systems by risk level, distinguishing unacceptable-risk systems, high-risk systems, and lower-risk or transparency-only use cases. Regulatory obligations become stricter as potential harm increases.",
+          "retrieved_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "top_score": 0.8367,
+          "retrieval_hit": true,
+          "latency_ms": 4152,
+          "faithfulness": 1.0,
+          "answer_relevancy": 0.9012921362683746,
+          "context_recall": 1.0,
+          "context_precision": 0.6388888888675925
+        },
+        {
+          "question": "What kinds of AI uses are considered unacceptable risk?",
+          "answer": "The kinds of AI uses considered unacceptable risk are classified as follows:\n\n- **Prohibited Uses**: These include applications such as social scoring, which are deemed to pose unacceptable risks [source p.46].\n  \n- **High-Risk Uses**: These are permitted but subject to compliance with specific requirements and ex-ante conformity assessments. Examples include recruiting and medical devices [source p.46].\n\nThe context does not provide further details on other specific unacceptable risk uses beyond these classifications.",
+          "contexts": [
+            "Risk-based Classification of AI Unacceptable Risk Prohibited e.g., Social Scoring High Risk Permitted e.g., recruiting, medical devices subject to compliance with requirements and ex-ante conformity assessment Transparency obligations Permitted e.g., impersonation but subject to information/ transparency obligations Minimal or no Risk Permitted with no restrictions Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 47",
+            "Risk-based Classification of AI Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 46",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "f the risk-benefit duality of Artificial An \"AI bot\" is not allowed to communicate or interact with another human Intelligence and Robotics... The main outcome of the above initiative will be that all person in California online with the intent to mislead the other person about stakeholders, including policy makers and governmental officials, possess improved its artificial identity for the purpose of knowingly deceiving the person about knowledge and understanding of both the risks and benefits of such technologies and the content of the communication in order to incentivize a purchase or sale of that they commence discussion on these risks and potential solutions in an appropriate goods or services in a commercial transaction or to influence a vote in an and balanced manner.\u201d election.",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on The AI HLEG support the implementation of the European strategy \"Automated individual decision-making, including profiling.: \"The data subject shall have onAI. This will include the elaboration of recommendations on the right not to be subject to a decision based solely on automated processing, including futureAI-related policy development and on ethical, legal and profiling, which produces legal effects concerning him or her or similarly significantly societal issues related toAI, including socio-economic challenges.",
+            "Important Issues Challenges / Risks in Machine Learning: (1) Bias and Fairness, (2) Safety, (3) Security, (4) Accountability, (5) Quality Standardization, (6) Explainability, (7) Transparency, (8) Ethics (9) Intellectual Property Protection (10) DeepFakes NIPS Keynote by Kate Crawford, 5. Dec. 2017 OpenAI, 20. Feb 2018 Office of ForeignAffairs, 8. Sep. 2017 Prof. Damian Borth -Artificial Intelligence & Machine Learning 32",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten.\n\u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "Why Model Risk Matters in Production \u2022 Technical & data risks \u2013 Bugs, data drift, hidden incompatibilities \u2022 Operational risks \u2013 Performance under load, misuse, model degradation \u2022 Security & compliance risks \u2013 Adversarial attacks, data leakage, regulatory violations \u2022 Reputational risks \u2013 Failures in production, loss of user trust, public backlash Risk increases with scale, automation, and environmental change.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 24",
+            "What to Monitor in an AI System \u2022 Monitoring goes beyond accuracy: \u2013 Data \u2022 Input distributions, drift, anomalies \u2013 Model behavior \u2022 Performance degradation, unexpected outputs \u2013 System performance \u2022 Latency, throughput, error rates \u2013 User interaction \u2022 Misuse, feedback signals, edge cases \u2013 Cost and usage \u2022 Especially critical for API- and LLM-based systems You cannot manage what you do not observe.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 36",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on \"Automated individual decision-making, including profiling.: \"The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her.\" European Law - General Data Protection Regulation (GDPR) Prof. Damian Borth -Artificial Intelligence & Machine Learning 33"
+          ],
+          "reference": "Unacceptable-risk AI systems are those considered incompatible with fundamental rights or safety, such as certain manipulative or exploitative uses and other prohibited practices under the EU AI Act.",
+          "retrieved_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "top_score": 0.7982,
+          "retrieval_hit": true,
+          "latency_ms": 3290,
+          "faithfulness": 1.0,
+          "answer_relevancy": 0.9503990526923959,
+          "context_recall": 1.0,
+          "context_precision": 0.5571428571289286
+        },
+        {
+          "question": "Why is human oversight important in AI governance?",
+          "answer": "Human oversight is important in AI governance for several reasons:\n\n- **Traceability**: It allows for tracking which model or prompt produced specific outputs, ensuring accountability in AI decision-making [source p.1].\n- **Auditability**: Human oversight ensures that decisions and changes made by AI systems are recorded, facilitating transparency and review [source p.1].\n- **Risk Management**: It helps in identifying and mitigating risks such as bias, misuse, security issues, and compliance with regulations [source p.1].\n- **Human-in-the-loop**: This concept provides escalation paths for critical decisions, ensuring that human judgment is involved in significant outcomes [source p.1].\n- **Support for Human Rights**: AI systems should support human actions and uphold fundamental rights, rather than diminish or mislead human autonomy [source p.8].\n\nThese elements collectively contribute to the governance of AI systems, making human oversight a critical component.",
+          "contexts": [
+            "Governance in the Monitoring Phase Production AI systems require oversight: \u2022 Traceability \u2013 Which model or prompt produced which output \u2022 Auditability \u2013 Decisions and changes are recorded \u2022 Risk management \u2013 Bias, misuse, security, compliance \u2022 Human-in-the-loop \u2013 Escalation paths for critical decisions Monitoring is where AI becomes a managed organizational capability.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 38",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"Fair, Transparent, and Accountable AI\u201d. Consider Statement 5: \"To ensure every stakeholder involved in the design and development of autonomous and Social and Societal Influences of AI including potential influences intelligent systems is educated, trained, and empowered to prioritize ethical considerations on privacy, democracy, criminal justice, and human rights.\nso that these technologies are advanced for the benefit of humanity.",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity.\nInstitute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on The AI HLEG support the implementation of the European strategy \"Automated individual decision-making, including profiling.: \"The data subject shall have onAI. This will include the elaboration of recommendations on the right not to be subject to a decision based solely on automated processing, including futureAI-related policy development and on ethical, legal and profiling, which produces legal effects concerning him or her or similarly significantly societal issues related toAI, including socio-economic challenges.",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on \"Automated individual decision-making, including profiling.: \"The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her.\" European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity.\nInstitute of Electrical and Electronics Engineers (IEEE) Prof.",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on \"Automated individual decision-making, including profiling.: \"The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her.\" European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity.",
+            "Sustainabiltiy and AI \u2022 Large-scale AI increases: \u2022 Energy consumption \u2022 Water usage \u2022 Data center footprint \u2022 Environmental impact is becoming: \u2022 A regulatory concern \u2022 A cost factor \u2022 A reputational risk AI scale introduces sustainability trade-offs that organizations must manage through architecture, governance, and platform choices MMLLOOppss --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 27",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten.\n\u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "nstitute is an interdisciplinary research center dedicated to \"The ISO committee setup the following structure for AI Standardization to deal with: (1) understanding the social implications of artificial intelligence. The institute foundational standards working group, (2) computational approaches and characteristics of focuses on four core domains: Rights & Liberties, Labor & Automation, artificial intelligence systems study group, (3) trustworthiness study group Bias & Inclusion and Safety & Critical Infrastructure.\nInternational Standards Organization ISO - JTC 1 - SC42. AI Now Institute \"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial An \"AI bot\" is not allowed to communicate or interact with another human Intelligence and Robotics...",
+            "MLOps (Spring 2026) Lecture 3: Trustworthy AI & Regulation Damian Borth Prof. Damian Borth -Artificial Intelligence & Machine Learning 1"
+          ],
+          "reference": "Human oversight helps prevent harmful automated decisions, supports accountability, and ensures that high-stakes systems can be monitored, challenged, or stopped when model behavior is unsafe or inappropriate.",
+          "retrieved_sources": [
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "From Models to Systems - Challenges in Building AI Systems.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "From Models to Systems - Challenges in Building AI Systems.pdf"
+          ],
+          "top_score": 0.7612,
+          "retrieval_hit": true,
+          "latency_ms": 4240,
+          "faithfulness": 0.6153846153846154,
+          "answer_relevancy": 0.9743246187667036,
+          "context_recall": 1.0,
+          "context_precision": 0.8555555555412963
+        },
+        {
+          "question": "Why are documentation and traceability important for AI systems?",
+          "answer": "Documentation and traceability are important for AI systems for the following reasons:\n\n- **Traceability**: It allows for identification of which model or prompt produced a specific output, facilitating accountability and understanding of the decision-making process [1 p.38].\n- **Auditability**: Ensures that decisions and changes made during the operation of AI systems are recorded, which is crucial for oversight and compliance [1 p.38].\n- **Risk Management**: Helps in managing risks associated with bias, misuse, security, and compliance, thereby enhancing the overall governance of AI systems [1 p.38].\n- **Reproducibility**: Tracking various artifacts (code, data, outputs, environment) is essential for reproducibility, as changes in any of these can lead to different results, even if the model appears unchanged [5 p.18] [6 p.18].\n- **Experiment Tracking**: Enables teams to reliably answer questions about which configurations and data were used in experiments, thus turning ad-hoc experimentation into a reproducible and auditable process [6 p.18].\n\nOverall, these elements contribute to the effective monitoring and management of AI systems, ensuring they operate reliably and transparently in changing environments [2 p.35].",
+          "contexts": [
+            "Governance in the Monitoring Phase Production AI systems require oversight: \u2022 Traceability \u2013 Which model or prompt produced which output \u2022 Auditability \u2013 Decisions and changes are recorded \u2022 Risk management \u2013 Bias, misuse, security, compliance \u2022 Human-in-the-loop \u2013 Escalation paths for critical decisions Monitoring is where AI becomes a managed organizational capability.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 38",
+            "Monitoring & Feedback Loop \u2022 Once deployed, AI systems must be continuously observed.\n\u2022 Why monitoring is essential: \u2013 Models operate in changing environments \u2013 Input data, user behavior, and system load evolve over time \u2013 Undetected issues can cause silent failures \u2022 Key shift: \u2013 From offline evaluation \u2192 continuous validation In production, failure is not an exception \u2013 it is a risk to manage.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 35",
+            "Registration of AI Systems \u2026 After the provider has performed the relevant conformity assessment, it should register those stand-alone high-risk AI systems in an EU database that will be managed by the Commission to increase public transparency and oversight and strengthen ex post supervision by competent authorities.\n\u2026 AI system trade name and any additional unambiguous reference allowing identification and traceability of the AI system; \u2026 Source:European Commission \u2013June 2022 Prof. Damian Borth -Artificial Intelligence & Machine Learning [AIML] 52",
+            "From Individual Work to Organizational Capability \u2022 Early-stage ML: This transition from early-stage \u2013 Single notebooks ML to production-grade ML \u2013 Local experimentation marks the boundary between \u2013 Implicit decisions data science and MLOps \u2022 Production-grade ML: \u2013 Versioned data and models Modern perspective \u2013 Explicit evaluation criteria Increasingly, AI systems are built by \u2013 Traceable decisions integrating foundation models and \u2022 This shift is enabled by: LLMs via APIs, shifting effort from \u2013 ML platforms (managed or open-source) model training toward integration, \u2013 Standardized workflows evaluation, monitoring, and governance.",
+            "What Must be Tracked for Reproducibility Reproducibility requires tracking four categories of artifacts: \u2022 Code \u2013 Training, evaluation, and inference logic \u2022 Data & Inputs \u2013 Training data, prompts, configurations, random seeds \u2022 Outputs \u2013 Models, metrics, predictions \u2022 Environment \u2013 Libraries, runtime, hardware, external APIs If any of these change, results may change \u2013 even if the model appears \u201ethe same\u201c.\nMMLLOOppss --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 18",
+            "Why Experiment Tracking is Required \u2022 In real projects, teams run hundreds or thousands of experiments \u2022 Without tracking, teams cannot reliably answer: \u2013 Which prompt or workflow version was used?\n\u2013 Which model or configuration performed best?\n\u2013 On which data?\n\u2013 With which parameters?\nExperiment tracking turns ad\u2013 Why was it selected?\nhoc experimentation into a \u2022 Experiment tracking enables: reproducible, auditable \u2013 Reproducibility engineering process.\n\u2013 Comparability \u2013 Auditability \u2013 Collaboration across teams CCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 18",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "Bringing AI to Production is Challenging The Need for AI Engineering \u2022 AI projects often face challenges with maintainability, scalability, and governance.\n\u2022 Increasing recognition that engineering needs to complement data science to enable AI at scale.\n\u2013 AI Engineering recognized by Gartner as one of the topic strategic technology trends for 2021. Organizations see the need for \u201cperformance, scalability, interpretability, and robustness of AI models\u201d.\n\u2013 Deloitte Insights names MLOps as one of the Tech Trends 2021.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 10",
+            "AI Systems can be very complex - Software https://www.youtube.com/watch?v=FwT4TSRsiVw Prof. Damian Borth -Artificial Intelligence & Machine Learning (AIML) 25",
+            "What to Monitor in an AI System \u2022 Monitoring goes beyond accuracy: \u2013 Data \u2022 Input distributions, drift, anomalies \u2013 Model behavior \u2022 Performance degradation, unexpected outputs \u2013 System performance \u2022 Latency, throughput, error rates \u2013 User interaction \u2022 Misuse, feedback signals, edge cases \u2013 Cost and usage \u2022 Especially critical for API- and LLM-based systems You cannot manage what you do not observe.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 36"
+          ],
+          "reference": "Documentation and traceability help explain how an AI system was built, evaluated, and deployed. They support audits, incident investigation, compliance checks, and safer lifecycle management.",
+          "retrieved_sources": [
+            "AI_Software_Lifecycle (1).pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "From Models to Systems - Challenges in Building AI Systems.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf"
+          ],
+          "top_score": 0.7252,
+          "retrieval_hit": true,
+          "latency_ms": 6561,
+          "faithfulness": 0.6923076923076923,
+          "answer_relevancy": 0.9679555102184987,
+          "context_recall": 1.0,
+          "context_precision": 0.8099999999838
+        }
+      ],
+      "chunk_count": 328
+    },
+    {
+      "strategy": "sentence",
+      "collection": "regulatory_docs_sentence",
+      "n_questions": 5,
+      "hit_rate": 1.0,
+      "avg_top_score": 0.7797,
+      "avg_latency_ms": 4449.6,
+      "ragas": {
+        "faithfulness": 0.816,
+        "answer_relevancy": 0.9409,
+        "context_recall": 1.0,
+        "context_precision": 0.785
+      },
+      "description": "Accumulates complete sentences up to chunk_size.  Never cuts mid-sentence, but ignores article/paragraph structure: related sub-provisions and definitions that belong to the same article may end up in different chunks, reducing context cohesion for multi-part regulatory obligations.",
+      "per_question": [
+        {
+          "question": "What is trustworthy AI?",
+          "answer": "Trustworthy AI is characterized by the following principles:\n\n- **Human Oversight and Autonomy**: AI systems should serve just societies by supporting human actions and upholding fundamental rights, without diminishing, restricting, or misleading human autonomy [1 p.1].\n  \n- **Robustness and Security**: Trustworthy AI requires algorithms that are safe, reliable, and robust enough to handle errors or inconsistencies throughout the AI system's lifecycle [2 p.1].\n\n- **Privacy and Data Quality Management**: Individuals should retain full control over their personal data, which should not be used to harm or discriminate against them [2 p.1].\n\nThese principles outline the foundational aspects of what constitutes trustworthy AI according to the provided context.",
+          "contexts": [
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten. \u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten. \u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen. \u2022 Privatsph\u00e4re und Datenqualit\u00e4tsmanagement: Die B\u00fcrgerinnen und B\u00fcrger sollten die volle Kontrolle \u00fcber ihre eigenen Daten behalten und die sie betreffenden Daten sollten nicht dazu verwendet werden, sie zu sch\u00e4digen oder zu diskriminieren.",
+            "MLOps (Spring 2026) Lecture 3: Trustworthy AI & Regulation Damian Borth Prof. Damian Borth -Artificial Intelligence & Machine Learning 1",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "Swiss National AI Strategy addresses this Need Five areas are recommended: 1. A Safe Harbour for Data 2. A Verification Body for AI 3. Increase Human Trust in AI 4. AI in Higher Education 5. Enable AI for SMEs 25. Oct. 2019 Prof. Damian Borth -Artificial Intelligence & Machine Learning 44",
+            "Institute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42. \"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial Intelligence and Robotics...",
+            "Risk-based Classification of AI Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 46",
+            "so that these technologies are advanced for the benefit of humanity. Partnership on AI Institute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42. \"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial Intelligence and Robotics...",
+            "Risk-based Classification of AI Unacceptable Risk Prohibited e.g., Social Scoring High Risk Permitted e.g., recruiting, medical devices subject to compliance with requirements and ex-ante conformity assessment Transparency obligations Permitted e.g., impersonation but subject to information/ transparency obligations Minimal or no Risk Permitted with no restrictions Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 47",
+            "affects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity. Institute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42."
+          ],
+          "reference": "Trustworthy AI refers to AI systems that are lawful, ethical, and technically robust. Typical requirements include transparency, fairness, accountability, safety, and meaningful human oversight.",
+          "retrieved_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "top_score": 0.7771,
+          "retrieval_hit": true,
+          "latency_ms": 4679,
+          "faithfulness": 1.0,
+          "answer_relevancy": 0.8929152061569037,
+          "context_recall": 1.0,
+          "context_precision": 0.99999999995
+        },
+        {
+          "question": "How does the EU AI Act use a risk-based approach to classify AI systems?",
+          "answer": "The EU AI Act employs a risk-based approach to classify AI systems into four categories based on their risk levels:\n\n- **Unacceptable Risk**: These AI systems are prohibited, such as those used for social scoring.\n- **High Risk**: These systems are permitted but must comply with specific requirements and undergo ex-ante conformity assessments. Examples include AI used in recruiting and medical devices.\n- **Limited or Minimal Risk**: These systems are permitted with certain transparency obligations, such as those involving impersonation.\n- **Minimal or No Risk**: These systems are permitted with no restrictions [source p.46-47]. \n\nAdditionally, there are new transparency obligations for certain AI systems and possible voluntary codes of conduct with specific transparency requirements [source p.48].",
+          "contexts": [
+            "Risk-based Classification of AI Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 46",
+            "Risk-based Classification of AI Unacceptable Risk Prohibited e.g., Social Scoring High Risk Permitted e.g., recruiting, medical devices subject to compliance with requirements and ex-ante conformity assessment Transparency obligations Permitted e.g., impersonation but subject to information/ transparency obligations Minimal or no Risk Permitted with no restrictions Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 47",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "Registration of AI Systems \u2026 After the provider has performed the relevant conformity assessment, it should register those stand-alone high-risk AI systems in an EU database that will be managed by the Commission to increase public transparency and oversight and strengthen ex post supervision by competent authorities. \u2026 AI system trade name and any additional unambiguous reference allowing identification and traceability of the AI system; \u2026 Source:European Commission \u2013June 2022 Prof. Damian Borth -Artificial Intelligence & Machine Learning [AIML] 52",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten. \u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "affects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"Fair, Transparent, and Accountable AI\u201d. Consider Statement 5: \"To ensure every stakeholder involved in the design and development of autonomous and Social and Societal Influences of AI including potential influences intelligent systems is educated, trained, and empowered to prioritize ethical considerations on privacy, democracy, criminal justice, and human rights. so that these technologies are advanced for the benefit of humanity.",
+            "affects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity. Institute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.",
+            "International Standards Organization ISO - JTC 1 - SC42. AI Now Institute \"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial Intelligence and Robotics... The main outcome of the above initiative will be that all stakeholders, including policy makers and governmental officials, possess improved knowledge and understanding of both the risks and benefits of such technologies and that they commence discussion on these risks and potential solutions in an appropriate and balanced manner.\u201d UN Centre for Artificial Intelligence and Robotics Prof. Damian Borth -Artificial Intelligence & Machine Learning 39",
+            "\"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial Intelligence and Robotics... The main outcome of the above initiative will be that all stakeholders, including policy makers and governmental officials, possess improved knowledge and understanding of both the risks and benefits of such technologies and that they commence discussion on these risks and potential solutions in an appropriate and balanced manner.\u201d UN Centre for Artificial Intelligence and Robotics Prof. Damian Borth -Artificial Intelligence & Machine Learning 38",
+            "\"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial Intelligence and Robotics... The main outcome of the above initiative will be that all stakeholders, including policy makers and governmental officials, possess improved knowledge and understanding of both the risks and benefits of such technologies and that they commence discussion on these risks and potential solutions in an appropriate and balanced manner.\u201d UN Centre for Artificial Intelligence and Robotics Prof. Damian Borth -Artificial Intelligence & Machine Learning 37"
+          ],
+          "reference": "The EU AI Act classifies AI systems by risk level, distinguishing unacceptable-risk systems, high-risk systems, and lower-risk or transparency-only use cases. Regulatory obligations become stricter as potential harm increases.",
+          "retrieved_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "top_score": 0.8367,
+          "retrieval_hit": true,
+          "latency_ms": 3787,
+          "faithfulness": 0.875,
+          "answer_relevancy": 0.9012921362683746,
+          "context_recall": 1.0,
+          "context_precision": 0.6388888888675925
+        },
+        {
+          "question": "What kinds of AI uses are considered unacceptable risk?",
+          "answer": "The kinds of AI uses considered unacceptable risk are classified as \"Prohibited\" under the risk-based classification system. An example of such an unacceptable risk is \"Social Scoring\" [source p.47].",
+          "contexts": [
+            "Risk-based Classification of AI Unacceptable Risk Prohibited e.g., Social Scoring High Risk Permitted e.g., recruiting, medical devices subject to compliance with requirements and ex-ante conformity assessment Transparency obligations Permitted e.g., impersonation but subject to information/ transparency obligations Minimal or no Risk Permitted with no restrictions Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 47",
+            "Risk-based Classification of AI Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 46",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "International Standards Organization ISO - JTC 1 - SC42. AI Now Institute \"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial An \"AI bot\" is not allowed to communicate or interact with another human Intelligence and Robotics...",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on The AI HLEG support the implementation of the European strategy \"Automated individual decision-making, including profiling.: \"The data subject shall have onAI. This will include the elaboration of recommendations on the right not to be subject to a decision based solely on automated processing, including futureAI-related policy development and on ethical, legal and profiling, which produces legal effects concerning him or her or similarly significantly societal issues related toAI, including socio-economic challenges.",
+            "Important Issues Challenges / Risks in Machine Learning: (1) Bias and Fairness, (2) Safety, (3) Security, (4) Accountability, (5) Quality Standardization, (6) Explainability, (7) Transparency, (8) Ethics (9) Intellectual Property Protection (10) DeepFakes NIPS Keynote by Kate Crawford, 5. Dec. 2017 OpenAI, 20. Feb 2018 Office of ForeignAffairs, 8. Sep. 2017 Prof. Damian Borth -Artificial Intelligence & Machine Learning 32",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten. \u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "Why Model Risk Matters in Production \u2022 Technical & data risks \u2013 Bugs, data drift, hidden incompatibilities \u2022 Operational risks \u2013 Performance under load, misuse, model degradation \u2022 Security & compliance risks \u2013 Adversarial attacks, data leakage, regulatory violations \u2022 Reputational risks \u2013 Failures in production, loss of user trust, public backlash Risk increases with scale, automation, and environmental change. CCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 24",
+            "What to Monitor in an AI System \u2022 Monitoring goes beyond accuracy: \u2013 Data \u2022 Input distributions, drift, anomalies \u2013 Model behavior \u2022 Performance degradation, unexpected outputs \u2013 System performance \u2022 Latency, throughput, error rates \u2013 User interaction \u2022 Misuse, feedback signals, edge cases \u2013 Cost and usage \u2022 Especially critical for API- and LLM-based systems You cannot manage what you do not observe. CCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 36",
+            "International Standards Organization ISO - JTC 1 - SC42. AI Now Institute \"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial Intelligence and Robotics... The main outcome of the above initiative will be that all stakeholders, including policy makers and governmental officials, possess improved knowledge and understanding of both the risks and benefits of such technologies and that they commence discussion on these risks and potential solutions in an appropriate and balanced manner.\u201d UN Centre for Artificial Intelligence and Robotics Prof. Damian Borth -Artificial Intelligence & Machine Learning 39"
+          ],
+          "reference": "Unacceptable-risk AI systems are those considered incompatible with fundamental rights or safety, such as certain manipulative or exploitative uses and other prohibited practices under the EU AI Act.",
+          "retrieved_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "top_score": 0.7982,
+          "retrieval_hit": true,
+          "latency_ms": 1411,
+          "faithfulness": 1.0,
+          "answer_relevancy": 0.9677790250130702,
+          "context_recall": 1.0,
+          "context_precision": 0.642857142825
+        },
+        {
+          "question": "Why is human oversight important in AI governance?",
+          "answer": "Human oversight is important in AI governance for several reasons:\n\n- **Traceability**: It allows for tracking which model or prompt produced specific outputs, ensuring accountability in decision-making processes [source p.1].\n- **Auditability**: Human oversight ensures that decisions and changes made by AI systems are recorded, facilitating transparency and review [source p.1].\n- **Risk Management**: It helps in identifying and mitigating risks such as bias, misuse, security issues, and compliance with regulations [source p.1].\n- **Human-in-the-loop**: This concept provides escalation paths for critical decisions, ensuring that human judgment is involved in significant outcomes [source p.1].\n- **Support for Ethical Considerations**: Oversight ensures that ethical considerations are prioritized in the design and development of AI systems, promoting their advancement for the benefit of humanity [source p.2][source p.3].\n\nThese elements collectively contribute to the responsible management of AI technologies within organizations.",
+          "contexts": [
+            "Governance in the Monitoring Phase Production AI systems require oversight: \u2022 Traceability \u2013 Which model or prompt produced which output \u2022 Auditability \u2013 Decisions and changes are recorded \u2022 Risk management \u2013 Bias, misuse, security, compliance \u2022 Human-in-the-loop \u2013 Escalation paths for critical decisions Monitoring is where AI becomes a managed organizational capability. CCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 38",
+            "affects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"Fair, Transparent, and Accountable AI\u201d. Consider Statement 5: \"To ensure every stakeholder involved in the design and development of autonomous and Social and Societal Influences of AI including potential influences intelligent systems is educated, trained, and empowered to prioritize ethical considerations on privacy, democracy, criminal justice, and human rights. so that these technologies are advanced for the benefit of humanity.",
+            "affects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity. Institute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on The AI HLEG support the implementation of the European strategy \"Automated individual decision-making, including profiling.: \"The data subject shall have onAI. This will include the elaboration of recommendations on the right not to be subject to a decision based solely on automated processing, including futureAI-related policy development and on ethical, legal and profiling, which produces legal effects concerning him or her or similarly significantly societal issues related toAI, including socio-economic challenges.",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on \"Automated individual decision-making, including profiling.: \"The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her.\" European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity. Institute of Electrical and Electronics Engineers (IEEE) Prof.",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on \"Automated individual decision-making, including profiling.: \"The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her.\" European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity.",
+            "Sustainabiltiy and AI \u2022 Large-scale AI increases: \u2022 Energy consumption \u2022 Water usage \u2022 Data center footprint \u2022 Environmental impact is becoming: \u2022 A regulatory concern \u2022 A cost factor \u2022 A reputational risk AI scale introduces sustainability trade-offs that organizations must manage through architecture, governance, and platform choices MMLLOOppss --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 27",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten. \u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "MLOps (Spring 2026) Lecture 3: Trustworthy AI & Regulation Damian Borth Prof. Damian Borth -Artificial Intelligence & Machine Learning 1",
+            "Monitoring & Feedback Loop \u2022 Once deployed, AI systems must be continuously observed. \u2022 Why monitoring is essential: \u2013 Models operate in changing environments \u2013 Input data, user behavior, and system load evolve over time \u2013 Undetected issues can cause silent failures \u2022 Key shift: \u2013 From offline evaluation \u2192 continuous validation In production, failure is not an exception \u2013 it is a risk to manage. CCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 35"
+          ],
+          "reference": "Human oversight helps prevent harmful automated decisions, supports accountability, and ensures that high-stakes systems can be monitored, challenged, or stopped when model behavior is unsafe or inappropriate.",
+          "retrieved_sources": [
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "From Models to Systems - Challenges in Building AI Systems.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "From Models to Systems - Challenges in Building AI Systems.pdf"
+          ],
+          "top_score": 0.7612,
+          "retrieval_hit": true,
+          "latency_ms": 5858,
+          "faithfulness": 0.6666666666666666,
+          "answer_relevancy": 0.9743246187667036,
+          "context_recall": 1.0,
+          "context_precision": 0.8333333333214286
+        },
+        {
+          "question": "Why are documentation and traceability important for AI systems?",
+          "answer": "Documentation and traceability are important for AI systems for the following reasons:\n\n- **Traceability**: It allows for identification of which model or prompt produced which output, facilitating accountability and understanding of the system's decisions [1 p.38].\n- **Auditability**: Ensures that decisions and changes made within the AI system are recorded, which is crucial for oversight and compliance [1 p.38].\n- **Risk Management**: Helps in managing risks associated with bias, misuse, security, and compliance, thereby enhancing the overall governance of AI systems [1 p.38].\n- **Reproducibility**: Tracking various artifacts (code, data, outputs, environment) is essential for reproducibility, as changes in any of these can lead to different results [5 p.18].\n- **Experiment Tracking**: Enables teams to reliably answer questions about model performance and configurations, turning ad-hoc experimentation into a reproducible and auditable process [6 p.18].\n\nThese elements contribute to the effective monitoring and management of AI systems, ensuring they operate safely and transparently in changing environments [2 p.35].",
+          "contexts": [
+            "Governance in the Monitoring Phase Production AI systems require oversight: \u2022 Traceability \u2013 Which model or prompt produced which output \u2022 Auditability \u2013 Decisions and changes are recorded \u2022 Risk management \u2013 Bias, misuse, security, compliance \u2022 Human-in-the-loop \u2013 Escalation paths for critical decisions Monitoring is where AI becomes a managed organizational capability. CCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 38",
+            "Monitoring & Feedback Loop \u2022 Once deployed, AI systems must be continuously observed. \u2022 Why monitoring is essential: \u2013 Models operate in changing environments \u2013 Input data, user behavior, and system load evolve over time \u2013 Undetected issues can cause silent failures \u2022 Key shift: \u2013 From offline evaluation \u2192 continuous validation In production, failure is not an exception \u2013 it is a risk to manage. CCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 35",
+            "Registration of AI Systems \u2026 After the provider has performed the relevant conformity assessment, it should register those stand-alone high-risk AI systems in an EU database that will be managed by the Commission to increase public transparency and oversight and strengthen ex post supervision by competent authorities. \u2026 AI system trade name and any additional unambiguous reference allowing identification and traceability of the AI system; \u2026 Source:European Commission \u2013June 2022 Prof. Damian Borth -Artificial Intelligence & Machine Learning [AIML] 52",
+            "From Individual Work to Organizational Capability \u2022 Early-stage ML: This transition from early-stage \u2013 Single notebooks ML to production-grade ML \u2013 Local experimentation marks the boundary between \u2013 Implicit decisions data science and MLOps \u2022 Production-grade ML: \u2013 Versioned data and models Modern perspective \u2013 Explicit evaluation criteria Increasingly, AI systems are built by \u2013 Traceable decisions integrating foundation models and \u2022 This shift is enabled by: LLMs via APIs, shifting effort from \u2013 ML platforms (managed or open-source) model training toward integration, \u2013 Standardized workflows evaluation, monitoring, and governance.",
+            "What Must be Tracked for Reproducibility Reproducibility requires tracking four categories of artifacts: \u2022 Code \u2013 Training, evaluation, and inference logic \u2022 Data & Inputs \u2013 Training data, prompts, configurations, random seeds \u2022 Outputs \u2013 Models, metrics, predictions \u2022 Environment \u2013 Libraries, runtime, hardware, external APIs If any of these change, results may change \u2013 even if the model appears \u201ethe same\u201c. MMLLOOppss --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 18",
+            "Why Experiment Tracking is Required \u2022 In real projects, teams run hundreds or thousands of experiments \u2022 Without tracking, teams cannot reliably answer: \u2013 Which prompt or workflow version was used? \u2013 Which model or configuration performed best? \u2013 On which data? \u2013 With which parameters? Experiment tracking turns ad\u2013 Why was it selected? hoc experimentation into a \u2022 Experiment tracking enables: reproducible, auditable \u2013 Reproducibility engineering process. \u2013 Comparability \u2013 Auditability \u2013 Collaboration across teams CCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 18",
+            "so that these technologies are advanced for the benefit of humanity. Partnership on AI Institute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42. \"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial Intelligence and Robotics...",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "Bringing AI to Production is Challenging The Need for AI Engineering \u2022 AI projects often face challenges with maintainability, scalability, and governance. \u2022 Increasing recognition that engineering needs to complement data science to enable AI at scale. \u2013 AI Engineering recognized by Gartner as one of the topic strategic technology trends for 2021. Organizations see the need for \u201cperformance, scalability, interpretability, and robustness of AI models\u201d. \u2013 Deloitte Insights names MLOps as one of the Tech Trends 2021. CCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 10",
+            "AI Systems can be very complex - Software https://www.youtube.com/watch?v=FwT4TSRsiVw Prof. Damian Borth -Artificial Intelligence & Machine Learning (AIML) 25"
+          ],
+          "reference": "Documentation and traceability help explain how an AI system was built, evaluated, and deployed. They support audits, incident investigation, compliance checks, and safer lifecycle management.",
+          "retrieved_sources": [
+            "AI_Software_Lifecycle (1).pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "From Models to Systems - Challenges in Building AI Systems.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf"
+          ],
+          "top_score": 0.7252,
+          "retrieval_hit": true,
+          "latency_ms": 6513,
+          "faithfulness": 0.5384615384615384,
+          "answer_relevancy": 0.9679555102184987,
+          "context_recall": 1.0,
+          "context_precision": 0.8099999999838
+        }
+      ],
+      "chunk_count": 333
+    },
+    {
+      "strategy": "fixed",
+      "collection": "regulatory_docs_fixed",
+      "n_questions": 5,
+      "hit_rate": 1.0,
+      "avg_top_score": 0.7797,
+      "avg_latency_ms": 4398.6,
+      "ragas": {
+        "faithfulness": 0.7769,
+        "answer_relevancy": 0.7473,
+        "context_recall": 1.0,
+        "context_precision": 0.7666
+      },
+      "description": "Naive character sliding window \u2014 splits text every N characters regardless of sentence or paragraph boundaries.  Frequently cuts mid-sentence and severs article sub-provisions from their parent obligation, producing incoherent chunks and lower retrieval precision on regulatory text.",
+      "per_question": [
+        {
+          "question": "What is trustworthy AI?",
+          "answer": "Trustworthy AI is characterized by the following principles:\n\n- **Human Oversight and Autonomy**: AI systems should serve just societies by supporting human actions and upholding fundamental rights, without diminishing, restricting, or misleading human autonomy [1 p.1].\n  \n- **Robustness and Security**: Trustworthy AI requires algorithms that are safe, reliable, and robust enough to handle errors or inconsistencies throughout the AI system's lifecycle [2 p.1].\n\n- **Privacy and Data Quality Management**: Individuals should retain full control over their personal data, which should not be used to harm or discriminate against them [2 p.1].\n\nThese principles collectively define what constitutes trustworthy AI according to the provided context.",
+          "contexts": [
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten.\n\u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten.\n\u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.\n\u2022 Privatsph\u00e4re und Datenqualit\u00e4tsmanagement: Die B\u00fcrgerinnen und B\u00fcrger sollten die volle Kontrolle \u00fcber ihre eigenen Daten behalten und die sie betreffenden Daten sollten nicht dazu verwendet werden, sie zu sch\u00e4digen oder zu diskriminieren.",
+            "MLOps (Spring 2026) Lecture 3: Trustworthy AI & Regulation Damian Borth Prof. Damian Borth -Artificial Intelligence & Machine Learning 1",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "Swiss National AI Strategy addresses this Need Five areas are recommended: 1. A Safe Harbour for Data 2. A Verification Body for AI 3. Increase Human Trust in AI 4. AI in Higher Education 5. Enable AI for SMEs 25. Oct. 2019 Prof. Damian Borth -Artificial Intelligence & Machine Learning 44",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity.\nInstitute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.",
+            "Risk-based Classification of AI Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 46",
+            "Risk-based Classification of AI Unacceptable Risk Prohibited e.g., Social Scoring High Risk Permitted e.g., recruiting, medical devices subject to compliance with requirements and ex-ante conformity assessment Transparency obligations Permitted e.g., impersonation but subject to information/ transparency obligations Minimal or no Risk Permitted with no restrictions Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 47",
+            "nsiderations so that these technologies are advanced for the benefit of humanity.\nInstitute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.\n\"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial Intelligence and Robotics...",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"Fair, Transparent, and Accountable AI\u201d. Consider Statement 5: \"To ensure every stakeholder involved in the design and development of autonomous and Social and Societal Influences of AI including potential influences intelligent systems is educated, trained, and empowered to prioritize ethical considerations on privacy, democracy, criminal justice, and human rights.\nso that these technologies are advanced for the benefit of humanity."
+          ],
+          "reference": "Trustworthy AI refers to AI systems that are lawful, ethical, and technically robust. Typical requirements include transparency, fairness, accountability, safety, and meaningful human oversight.",
+          "retrieved_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "top_score": 0.7771,
+          "retrieval_hit": true,
+          "latency_ms": 4966,
+          "faithfulness": 1.0,
+          "answer_relevancy": 0.8929152061569037,
+          "context_recall": 1.0,
+          "context_precision": 0.99999999995
+        },
+        {
+          "question": "How does the EU AI Act use a risk-based approach to classify AI systems?",
+          "answer": "The EU AI Act employs a risk-based approach to classify AI systems into four categories based on their risk levels:\n\n- **Unacceptable Risk**: These AI systems are prohibited, such as those used for social scoring.\n- **High Risk**: These systems are permitted but must comply with specific requirements and undergo ex-ante conformity assessments. Examples include AI used in recruiting and medical devices.\n- **Limited or Minimal Risk**: These systems are permitted with certain transparency obligations, such as those involving impersonation.\n- **Minimal or No Risk**: These systems are permitted with no restrictions [source p.46-47]. \n\nAdditionally, there are new transparency obligations for certain AI systems and possible voluntary codes of conduct with specific transparency requirements [source p.48].",
+          "contexts": [
+            "Risk-based Classification of AI Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 46",
+            "Risk-based Classification of AI Unacceptable Risk Prohibited e.g., Social Scoring High Risk Permitted e.g., recruiting, medical devices subject to compliance with requirements and ex-ante conformity assessment Transparency obligations Permitted e.g., impersonation but subject to information/ transparency obligations Minimal or no Risk Permitted with no restrictions Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 47",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "Registration of AI Systems \u2026 After the provider has performed the relevant conformity assessment, it should register those stand-alone high-risk AI systems in an EU database that will be managed by the Commission to increase public transparency and oversight and strengthen ex post supervision by competent authorities.\n\u2026 AI system trade name and any additional unambiguous reference allowing identification and traceability of the AI system; \u2026 Source:European Commission \u2013June 2022 Prof. Damian Borth -Artificial Intelligence & Machine Learning [AIML] 52",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten.\n\u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"Fair, Transparent, and Accountable AI\u201d. Consider Statement 5: \"To ensure every stakeholder involved in the design and development of autonomous and Social and Societal Influences of AI including potential influences intelligent systems is educated, trained, and empowered to prioritize ethical considerations on privacy, democracy, criminal justice, and human rights.\nso that these technologies are advanced for the benefit of humanity.",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity.\nInstitute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.",
+            "f the risk-benefit duality of Artificial Intelligence and Robotics... The main outcome of the above initiative will be that all stakeholders, including policy makers and governmental officials, possess improved knowledge and understanding of both the risks and benefits of such technologies and that they commence discussion on these risks and potential solutions in an appropriate and balanced manner.\u201d UN Centre for Artificial Intelligence and Robotics Prof. Damian Borth -Artificial Intelligence & Machine Learning 39",
+            "oup, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.\n\"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial Intelligence and Robotics... The main outcome of the above initiative will be that all stakeholders, including policy makers and governmental officials, possess improved knowledge and understanding of both the risks and benefits of such technologies and that they commence discussion on these risks and potential solutions in an appropriate and balanced manner.\u201d UN Centre for Artificial Intelligence and Robotics Prof. Damian Borth -Artificial Intelligence & Machine Learning 37",
+            "From Individual Work to Organizational Capability \u2022 Early-stage ML: This transition from early-stage \u2013 Single notebooks ML to production-grade ML \u2013 Local experimentation marks the boundary between \u2013 Implicit decisions data science and MLOps \u2022 Production-grade ML: \u2013 Versioned data and models Modern perspective \u2013 Explicit evaluation criteria Increasingly, AI systems are built by \u2013 Traceable decisions integrating foundation models and \u2022 This shift is enabled by: LLMs via APIs, shifting effort from \u2013 ML platforms (managed or open-source) model training toward integration, \u2013 Standardized workflows evaluation, monitoring, and governance."
+          ],
+          "reference": "The EU AI Act classifies AI systems by risk level, distinguishing unacceptable-risk systems, high-risk systems, and lower-risk or transparency-only use cases. Regulatory obligations become stricter as potential harm increases.",
+          "retrieved_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "top_score": 0.8367,
+          "retrieval_hit": true,
+          "latency_ms": 4434,
+          "faithfulness": 0.75,
+          "answer_relevancy": 0.9012921362683746,
+          "context_recall": 1.0,
+          "context_precision": 0.6388888888675925
+        },
+        {
+          "question": "What kinds of AI uses are considered unacceptable risk?",
+          "answer": "The kinds of AI uses considered unacceptable risk are classified as \"prohibited\" under the risk-based classification framework. An example of such an unacceptable risk is:\n\n- **Social Scoring**: This is explicitly mentioned as a prohibited use of AI [source p.46].\n\nThe context does not provide additional examples or details regarding other unacceptable risks.",
+          "contexts": [
+            "Risk-based Classification of AI Unacceptable Risk Prohibited e.g., Social Scoring High Risk Permitted e.g., recruiting, medical devices subject to compliance with requirements and ex-ante conformity assessment Transparency obligations Permitted e.g., impersonation but subject to information/ transparency obligations Minimal or no Risk Permitted with no restrictions Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 47",
+            "Risk-based Classification of AI Source:European Comission\u2013A European Strategy for Artificial Intelligence by Lucilla Sioli, April 2021 Prof. Damian Borth -Artificial Intelligence & Machine Learning 46",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "f the risk-benefit duality of Artificial An \"AI bot\" is not allowed to communicate or interact with another human Intelligence and Robotics... The main outcome of the above initiative will be that all person in California online with the intent to mislead the other person about stakeholders, including policy makers and governmental officials, possess improved its artificial identity for the purpose of knowingly deceiving the person about knowledge and understanding of both the risks and benefits of such technologies and the content of the communication in order to incentivize a purchase or sale of that they commence discussion on these risks and potential solutions in an appropriate goods or services in a commercial transaction or to influence a vote in an and balanced manner.\u201d election.",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on The AI HLEG support the implementation of the European strategy \"Automated individual decision-making, including profiling.: \"The data subject shall have onAI. This will include the elaboration of recommendations on the right not to be subject to a decision based solely on automated processing, including futureAI-related policy development and on ethical, legal and profiling, which produces legal effects concerning him or her or similarly significantly societal issues related toAI, including socio-economic challenges.",
+            "Important Issues Challenges / Risks in Machine Learning: (1) Bias and Fairness, (2) Safety, (3) Security, (4) Accountability, (5) Quality Standardization, (6) Explainability, (7) Transparency, (8) Ethics (9) Intellectual Property Protection (10) DeepFakes NIPS Keynote by Kate Crawford, 5. Dec. 2017 OpenAI, 20. Feb 2018 Office of ForeignAffairs, 8. Sep. 2017 Prof. Damian Borth -Artificial Intelligence & Machine Learning 32",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten.\n\u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "Why Model Risk Matters in Production \u2022 Technical & data risks \u2013 Bugs, data drift, hidden incompatibilities \u2022 Operational risks \u2013 Performance under load, misuse, model degradation \u2022 Security & compliance risks \u2013 Adversarial attacks, data leakage, regulatory violations \u2022 Reputational risks \u2013 Failures in production, loss of user trust, public backlash Risk increases with scale, automation, and environmental change.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 24",
+            "What to Monitor in an AI System \u2022 Monitoring goes beyond accuracy: \u2013 Data \u2022 Input distributions, drift, anomalies \u2013 Model behavior \u2022 Performance degradation, unexpected outputs \u2013 System performance \u2022 Latency, throughput, error rates \u2013 User interaction \u2022 Misuse, feedback signals, edge cases \u2013 Cost and usage \u2022 Especially critical for API- and LLM-based systems You cannot manage what you do not observe.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 36",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on \"Automated individual decision-making, including profiling.: \"The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her.\" European Law - General Data Protection Regulation (GDPR) Prof. Damian Borth -Artificial Intelligence & Machine Learning 33"
+          ],
+          "reference": "Unacceptable-risk AI systems are those considered incompatible with fundamental rights or safety, such as certain manipulative or exploitative uses and other prohibited practices under the EU AI Act.",
+          "retrieved_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "top_score": 0.7982,
+          "retrieval_hit": true,
+          "latency_ms": 2064,
+          "faithfulness": 0.75,
+          "answer_relevancy": 0.0,
+          "context_recall": 1.0,
+          "context_precision": 0.5285714285538095
+        },
+        {
+          "question": "Why is human oversight important in AI governance?",
+          "answer": "Human oversight is important in AI governance for several reasons:\n\n- **Traceability**: It allows for tracking which model or prompt produced specific outputs, ensuring accountability in AI decision-making [source p.1].\n- **Auditability**: Human oversight ensures that decisions and changes made by AI systems are recorded, facilitating transparency and review [source p.1].\n- **Risk Management**: It helps in managing risks associated with AI, such as bias, misuse, security, and compliance issues [source p.1].\n- **Human-in-the-loop**: This concept provides escalation paths for critical decisions, ensuring that human judgment is involved in significant outcomes [source p.1].\n- **Support for Human Rights**: AI systems should support human actions and uphold fundamental rights, rather than diminish or mislead human autonomy [source p.8].\n\nThese elements collectively contribute to the governance of AI systems, making human oversight a critical component.",
+          "contexts": [
+            "Governance in the Monitoring Phase Production AI systems require oversight: \u2022 Traceability \u2013 Which model or prompt produced which output \u2022 Auditability \u2013 Decisions and changes are recorded \u2022 Risk management \u2013 Bias, misuse, security, compliance \u2022 Human-in-the-loop \u2013 Escalation paths for critical decisions Monitoring is where AI becomes a managed organizational capability.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 38",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"Fair, Transparent, and Accountable AI\u201d. Consider Statement 5: \"To ensure every stakeholder involved in the design and development of autonomous and Social and Societal Influences of AI including potential influences intelligent systems is educated, trained, and empowered to prioritize ethical considerations on privacy, democracy, criminal justice, and human rights.\nso that these technologies are advanced for the benefit of humanity.",
+            "hallenges.\naffects him or her.\" European AI High Level Expert Group European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity.\nInstitute of Electrical and Electronics Engineers (IEEE) \"The ISO committee setup the following structure for AI Standardization to deal with: (1) foundational standards working group, (2) computational approaches and characteristics of artificial intelligence systems study group, (3) trustworthiness study group International Standards Organization ISO - JTC 1 - SC42.",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on The AI HLEG support the implementation of the European strategy \"Automated individual decision-making, including profiling.: \"The data subject shall have onAI. This will include the elaboration of recommendations on the right not to be subject to a decision based solely on automated processing, including futureAI-related policy development and on ethical, legal and profiling, which produces legal effects concerning him or her or similarly significantly societal issues related toAI, including socio-economic challenges.",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on \"Automated individual decision-making, including profiling.: \"The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her.\" European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity.\nInstitute of Electrical and Electronics Engineers (IEEE) Prof.",
+            "Existing Initiatives / Regulation / Guidelines Several articles are relevant, including Articles 13-15, 21 and 35. We cite Article 22 on \"Automated individual decision-making, including profiling.: \"The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her.\" European Law - General Data Protection Regulation (GDPR) \"To ensure every stakeholder involved in the design and development of autonomous and intelligent systems is educated, trained, and empowered to prioritize ethical considerations so that these technologies are advanced for the benefit of humanity.",
+            "Sustainabiltiy and AI \u2022 Large-scale AI increases: \u2022 Energy consumption \u2022 Water usage \u2022 Data center footprint \u2022 Environmental impact is becoming: \u2022 A regulatory concern \u2022 A cost factor \u2022 A reputational risk AI scale introduces sustainability trade-offs that organizations must manage through architecture, governance, and platform choices MMLLOOppss --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 27",
+            "EU Trustworthy AI \u2022 Vorrang menschlichen Handelns und menschlicher Aufsicht: KI-Systeme sollten gerechten Gesellschaften dienen, indem sie das menschliche Handeln und die Wahrung der Grundrechte unterst\u00fctzen\u201a keinesfalls aber sollten sie die Autonomie der Menschen verringern, beschr\u00e4nken oder fehlleiten.\n\u2022 Robustheit und Sicherheit: Eine vertrauensw\u00fcrdige KI setzt Algorithmen voraus, die sicher, verl\u00e4sslich und robust genug sind, um EU will introduce AI Regulation Fehler oder Unstimmigkeiten in allen Phasen des Lebenszyklus des KI-Systems zu bew\u00e4ltigen.",
+            "nstitute is an interdisciplinary research center dedicated to \"The ISO committee setup the following structure for AI Standardization to deal with: (1) understanding the social implications of artificial intelligence. The institute foundational standards working group, (2) computational approaches and characteristics of focuses on four core domains: Rights & Liberties, Labor & Automation, artificial intelligence systems study group, (3) trustworthiness study group Bias & Inclusion and Safety & Critical Infrastructure.\nInternational Standards Organization ISO - JTC 1 - SC42. AI Now Institute \"The aim of the Centre is to enhance understanding of the risk-benefit duality of Artificial An \"AI bot\" is not allowed to communicate or interact with another human Intelligence and Robotics...",
+            "MLOps (Spring 2026) Lecture 3: Trustworthy AI & Regulation Damian Borth Prof. Damian Borth -Artificial Intelligence & Machine Learning 1"
+          ],
+          "reference": "Human oversight helps prevent harmful automated decisions, supports accountability, and ensures that high-stakes systems can be monitored, challenged, or stopped when model behavior is unsafe or inappropriate.",
+          "retrieved_sources": [
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "From Models to Systems - Challenges in Building AI Systems.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "From Models to Systems - Challenges in Building AI Systems.pdf"
+          ],
+          "top_score": 0.7612,
+          "retrieval_hit": true,
+          "latency_ms": 4774,
+          "faithfulness": 0.7692307692307693,
+          "answer_relevancy": 0.9743246187667036,
+          "context_recall": 1.0,
+          "context_precision": 0.8555555555412963
+        },
+        {
+          "question": "Why are documentation and traceability important for AI systems?",
+          "answer": "Documentation and traceability are important for AI systems for the following reasons:\n\n- **Traceability**: It allows for identification of which model or prompt produced a specific output, facilitating accountability and understanding of the system's decisions [1 p.38].\n- **Auditability**: Ensures that decisions and changes made within the AI system are recorded, which is crucial for oversight and compliance [1 p.38].\n- **Risk Management**: Helps in managing risks associated with bias, misuse, security, and compliance, thereby enhancing the overall governance of AI systems [1 p.38].\n- **Reproducibility**: Tracking various artifacts (code, data, outputs, environment) is essential for reproducibility, as changes in any of these can lead to different results, even if the model appears unchanged [5 p.18].\n- **Experiment Tracking**: Enables teams to reliably answer questions about which configurations and data were used in experiments, thus turning ad-hoc experimentation into a reproducible and auditable process [6 p.18].\n\nOverall, these elements contribute to the effective monitoring and management of AI systems, ensuring they operate reliably and transparently in changing environments [2 p.35].",
+          "contexts": [
+            "Governance in the Monitoring Phase Production AI systems require oversight: \u2022 Traceability \u2013 Which model or prompt produced which output \u2022 Auditability \u2013 Decisions and changes are recorded \u2022 Risk management \u2013 Bias, misuse, security, compliance \u2022 Human-in-the-loop \u2013 Escalation paths for critical decisions Monitoring is where AI becomes a managed organizational capability.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 38",
+            "Monitoring & Feedback Loop \u2022 Once deployed, AI systems must be continuously observed.\n\u2022 Why monitoring is essential: \u2013 Models operate in changing environments \u2013 Input data, user behavior, and system load evolve over time \u2013 Undetected issues can cause silent failures \u2022 Key shift: \u2013 From offline evaluation \u2192 continuous validation In production, failure is not an exception \u2013 it is a risk to manage.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 35",
+            "Registration of AI Systems \u2026 After the provider has performed the relevant conformity assessment, it should register those stand-alone high-risk AI systems in an EU database that will be managed by the Commission to increase public transparency and oversight and strengthen ex post supervision by competent authorities.\n\u2026 AI system trade name and any additional unambiguous reference allowing identification and traceability of the AI system; \u2026 Source:European Commission \u2013June 2022 Prof. Damian Borth -Artificial Intelligence & Machine Learning [AIML] 52",
+            "From Individual Work to Organizational Capability \u2022 Early-stage ML: This transition from early-stage \u2013 Single notebooks ML to production-grade ML \u2013 Local experimentation marks the boundary between \u2013 Implicit decisions data science and MLOps \u2022 Production-grade ML: \u2013 Versioned data and models Modern perspective \u2013 Explicit evaluation criteria Increasingly, AI systems are built by \u2013 Traceable decisions integrating foundation models and \u2022 This shift is enabled by: LLMs via APIs, shifting effort from \u2013 ML platforms (managed or open-source) model training toward integration, \u2013 Standardized workflows evaluation, monitoring, and governance.",
+            "What Must be Tracked for Reproducibility Reproducibility requires tracking four categories of artifacts: \u2022 Code \u2013 Training, evaluation, and inference logic \u2022 Data & Inputs \u2013 Training data, prompts, configurations, random seeds \u2022 Outputs \u2013 Models, metrics, predictions \u2022 Environment \u2013 Libraries, runtime, hardware, external APIs If any of these change, results may change \u2013 even if the model appears \u201ethe same\u201c.\nMMLLOOppss --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 18",
+            "Why Experiment Tracking is Required \u2022 In real projects, teams run hundreds or thousands of experiments \u2022 Without tracking, teams cannot reliably answer: \u2013 Which prompt or workflow version was used?\n\u2013 Which model or configuration performed best?\n\u2013 On which data?\n\u2013 With which parameters?\nExperiment tracking turns ad\u2013 Why was it selected?\nhoc experimentation into a \u2022 Experiment tracking enables: reproducible, auditable \u2013 Reproducibility engineering process.\n\u2013 Comparability \u2013 Auditability \u2013 Collaboration across teams CCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 18",
+            "Risk-based Classification of AI New transparency obligations for certain AI systems (Art. 52) Possible voluntary codes of conducts for AI with specific transparency requirements (Art. 69) Prof. Damian Borth -Artificial Intelligence & Machine Learning 48",
+            "Bringing AI to Production is Challenging The Need for AI Engineering \u2022 AI projects often face challenges with maintainability, scalability, and governance.\n\u2022 Increasing recognition that engineering needs to complement data science to enable AI at scale.\n\u2013 AI Engineering recognized by Gartner as one of the topic strategic technology trends for 2021. Organizations see the need for \u201cperformance, scalability, interpretability, and robustness of AI models\u201d.\n\u2013 Deloitte Insights names MLOps as one of the Tech Trends 2021.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 10",
+            "AI Systems can be very complex - Software https://www.youtube.com/watch?v=FwT4TSRsiVw Prof. Damian Borth -Artificial Intelligence & Machine Learning (AIML) 25",
+            "What to Monitor in an AI System \u2022 Monitoring goes beyond accuracy: \u2013 Data \u2022 Input distributions, drift, anomalies \u2013 Model behavior \u2022 Performance degradation, unexpected outputs \u2013 System performance \u2022 Latency, throughput, error rates \u2013 User interaction \u2022 Misuse, feedback signals, edge cases \u2013 Cost and usage \u2022 Especially critical for API- and LLM-based systems You cannot manage what you do not observe.\nCCooddiinngg && AArrttiiffiicciiaall IInntteelllliiggeennccee --IInnssttiittuuttee ooff CCoommppuutteerr SScciieennccee ((IICCSS--HHSSGG)) \u2013\u2013SSooffttwwaarree SSyysstteemmss PPrrooggrraammmmiinngg aanndd DDeevveellooppmmeenntt CChhaaiirr 36"
+          ],
+          "reference": "Documentation and traceability help explain how an AI system was built, evaluated, and deployed. They support audits, incident investigation, compliance checks, and safer lifecycle management.",
+          "retrieved_sources": [
+            "AI_Software_Lifecycle (1).pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "From Models to Systems - Challenges in Building AI Systems.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf",
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf"
+          ],
+          "expected_sources": [
+            "03-lecture-Trustworthy_AI_Regulation.pdf",
+            "AI_Software_Lifecycle (1).pdf"
+          ],
+          "top_score": 0.7252,
+          "retrieval_hit": true,
+          "latency_ms": 5755,
+          "faithfulness": 0.6153846153846154,
+          "answer_relevancy": 0.9679555102184987,
+          "context_recall": 1.0,
+          "context_precision": 0.8099999999838
+        }
+      ],
+      "chunk_count": 340
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+name: CI
+
+# Runs on every push and PR targeting main.
+# No LLM API keys are required — the evaluation gate uses retrieval-only
+# (--dry-run) so the job spends zero tokens and has no flaky external calls.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  ci:
+    name: Test · Ingest · Eval
+    runs-on: ubuntu-latest
+
+    steps:
+      # ── 1. Source ─────────────────────────────────────────────────────────
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # ── 2. Python ─────────────────────────────────────────────────────────
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"           # caches ~/.cache/pip between runs
+
+      # Cache the HuggingFace model weights (~90 MB for all-MiniLM-L6-v2)
+      # so the embedding model is not re-downloaded on every workflow run.
+      - name: Cache HuggingFace model weights
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface/hub
+          key: hf-${{ runner.os }}-all-MiniLM-L6-v2
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -e . -r requirements.txt
+
+      # ── 3. Qdrant ─────────────────────────────────────────────────────────
+      - name: Start Qdrant
+        run: docker compose up -d qdrant
+
+      - name: Wait for Qdrant health endpoint
+        # Polls localhost:6333/healthz every 2 s for up to 60 s.
+        # Dumps container logs and fails the job if Qdrant never becomes ready.
+        run: |
+          echo "Waiting for Qdrant at http://localhost:6333/healthz ..."
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:6333/healthz > /dev/null 2>&1; then
+              echo "✓ Qdrant is healthy (attempt $i / 30)"
+              exit 0
+            fi
+            echo "  attempt $i / 30 — sleeping 2 s ..."
+            sleep 2
+          done
+          echo "ERROR: Qdrant did not become healthy within 60 s"
+          docker compose logs qdrant
+          exit 1
+
+      # ── 4. Unit tests ──────────────────────────────────────────────────────
+      - name: Run unit tests
+        run: pytest tests/ -v --tb=short
+
+      # ── 5. Ingest ─────────────────────────────────────────────────────────
+      # Runs the full 4-step pipeline against the real PDFs committed in data/.
+      # Validates: PDF loading, text cleaning, paragraph-aware chunking,
+      # embedding, and Qdrant upsert all work end-to-end.
+      - name: Ingest PDFs into Qdrant
+        run: python -m app.ingest --rebuild
+
+      # ── 6. Retrieval quality gate ──────────────────────────────────────────
+      # Runs semantic search against all 12 eval questions.
+      # --dry-run skips LLM generation so no API key is needed.
+      # --min-hit-rate 0.6 exits with code 1 if fewer than 60 % of questions
+      # retrieve at least one expected source document.
+      # This catches regressions in chunking strategy, embedding, or ingestion
+      # before they reach production.
+      - name: Evaluate retrieval quality (gate ≥ 60 % hit rate)
+        run: |
+          python -m app.eval \
+            --questions eval/questions.jsonl \
+            --dry-run \
+            --min-hit-rate 0.6

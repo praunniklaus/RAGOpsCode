@@ -1,0 +1,1416 @@
+[
+  {
+    "id": "0e789b58-76f7-43e9-a76b-f132ff095e85",
+    "question": "whats the eu councils favourite color?",
+    "collection": "user_uploads",
+    "session_id": "session_27a36c67e297",
+    "created_at": "2026-05-21T15:52:36",
+    "rag_result": {
+      "question": "whats the eu councils favourite color?",
+      "answer": "The provided context does not contain any information regarding the favorite color of the EU Council. Therefore, I cannot provide an answer to that question.",
+      "contexts": [
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 125,
+          "chunk_index": 2,
+          "text": "the Council and Commission Regulations (EC) No 631/2009, (EU) No 406/2010, (EU) No 672/2010, (EU) No 1003/2010, (EU) No 1005/2010, (EU) No 1008/2010, (EU) No 1009/2010, (EU) No 19/2011, (EU) No 109/2011, (EU) No 458/2011, (EU) No 65/2012, (EU) No 130/2012, (EU) No 347/2012, (EU) No 351/2012, (EU) No 1230/2012 and (EU) 2015/166 (OJ L 325, 16.12.2019, p. 1); 20.",
+          "score": 0.6073,
+          "fingerprint": "thecouncilandcommissionregulationsecno6312009euno4062010euno6722010euno10032010euno10052010euno10082010euno10092010euno192011euno1092011euno4582011euno652012euno1302012euno3472012euno3512012euno12302012andeu2015166ojl32516122019p120"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 14,
+          "chunk_index": 8,
+          "text": "tions (EC) No 78/2009, (EC) No 79/2009 and (EC) No 661/2009 of the European Parliament and of the Council and Commission Regulations (EC) No 631/2009, (EU) No 406/2010, (EU) No 672/2010, (EU) No 1003/2010, (EU) No 1005/2010, (EU) No 1008/2010, (EU) No 1009/2010, (EU) No 19/2011, (EU) No 109/2011, (EU) No 458/2011, (EU) No 65/2012, (EU) No 130/2012, (EU) No 347/2012, (EU) No 351/2012, (EU) No 1230/2012 and (EU) 2015/166 (OJ L 325, 16.12.2019, p. 1).\n14/144 ELI: http://data.europa.eu/eli/reg/2024/1689/oj",
+          "score": 0.5989,
+          "fingerprint": "tionsecno782009ecno792009andecno6612009oftheeuropeanparliamentandofthecouncilandcommissionregulationsecno6312009euno4062010euno6722010euno10032010euno10052010euno10082010euno10092010euno192011euno1092011euno4582011euno652012euno1302012euno3472012euno3512012euno12302012andeu2015166ojl32516122019p114144elihttpdataeuropaeuelireg20241689oj"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 42,
+          "chunk_index": 8,
+          "text": "the Council and Directive (EU) 2020/1828 of the European Parliament and the Council, and repealing Directive 2001/95/EC of the European Parliament and of the Council and Council Directive 87/357/EEC (OJ L 135, 23.5.2023, p. 1).\n42/144 ELI: http://data.europa.eu/eli/reg/2024/1689/oj",
+          "score": 0.5946,
+          "fingerprint": "thecouncilanddirectiveeu20201828oftheeuropeanparliamentandthecouncilandrepealingdirective200195ecoftheeuropeanparliamentandofthecouncilandcouncildirective87357eecojl1352352023p142144elihttpdataeuropaeuelireg20241689oj"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 1,
+          "chunk_index": 5,
+          "text": "m obligations for operators and (1) OJ C 517, 22.12.2021, p. 56.\n(2) OJ C 115, 11.3.2022, p. 5.\n(3) OJ C 97, 28.2.2022, p. 60.\n(4) Position of the European Parliament of 13 March 2024 (not yet published in the Official Journal) and decision of the Council of 21 May 2024.\nELI: http://data.europa.eu/eli/reg/2024/1689/oj 1/144",
+          "score": 0.5942,
+          "fingerprint": "mobligationsforoperatorsand1ojc51722122021p562ojc1151132022p53ojc972822022p604positionoftheeuropeanparliamentof13march2024notyetpublishedintheofficialjournalanddecisionofthecouncilof21may2024elihttpdataeuropaeuelireg20241689oj1144"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 14,
+          "chunk_index": 7,
+          "text": "ment and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91 (OJ L 212, 22.8.2018, p. 1).",
+          "score": 0.5846,
+          "fingerprint": "mentandofthecouncilandrepealingregulationsecno5522004andecno2162008oftheeuropeanparliamentandofthecouncilandcouncilregulationeecno392291ojl2122282018p1"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 139,
+          "chunk_index": 1,
+          "text": "ment, and amending and repealing Regulation (EC) No 1987/2006 (OJ L 312, 7.12.2018, p. 14).\n(c) Regulation (EU) 2018/1862 of the European Parliament and of the Council of 28 November 2018 on the establishment, operation and use of the Schengen Information System (SIS) in the field of police cooperation and judicial cooperation in criminal matters, amending and repealing Council Decision 2007/533/JHA, and repealing Regulation (EC) No 1986/2006 of the European Parliament and of the Council and Commission Decision 2010/261/EU (OJ L 312, 7.12.2018, p. 56).\n2.",
+          "score": 0.5829,
+          "fingerprint": "mentandamendingandrepealingregulationecno19872006ojl3127122018p14cregulationeu20181862oftheeuropeanparliamentandofthecouncilof28november2018ontheestablishmentoperationanduseoftheschengeninformationsystemsisinthefieldofpolicecooperationandjudicialcooperationincriminalmattersamendingandrepealingcouncildecision2007533jhaandrepealingregulationecno19862006oftheeuropeanparliamentandofthecouncilandcommissiondecision2010261euojl3127122018p562"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 43,
+          "chunk_index": 8,
+          "text": "ember States of the Commission\u2019s exercise of implementing powers (OJ L 55, 28.2.2011, p. 13).\nELI: http://data.europa.eu/eli/reg/2024/1689/oj 43/144",
+          "score": 0.5829,
+          "fingerprint": "emberstatesofthecommissionsexerciseofimplementingpowersojl552822011p13elihttpdataeuropaeuelireg20241689oj43144"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 12,
+          "chunk_index": 6,
+          "text": "clarified in the Commission notice \u2018The \u201cBlue Guide\u201d on the implementation of EU product rules 2022\u2019 (20), the general rule is that more than one legal act of Union harmonisation legislation, such as Regulations (EU) 2017/745 (21) and (EU) 2017/746 (22) of the European Parliament and of the Council or Directive 2006/42/EC of the European Parliament and of the Council (23), may be applicable to one product, since the making available or putting into service can take (20) OJ C 247, 29.6.2022, p. 1.\n(21) Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC (OJ L 117, 5.5.2017, p. 1).",
+          "score": 0.5804,
+          "fingerprint": "clarifiedinthecommissionnoticetheblueguideontheimplementationofeuproductrules202220thegeneralruleisthatmorethanonelegalactofunionharmonisationlegislationsuchasregulationseu201774521andeu201774622oftheeuropeanparliamentandofthecouncilordirective200642ecoftheeuropeanparliamentandofthecouncil23maybeapplicabletooneproductsincethemakingavailableorputtingintoservicecantake20ojc2472962022p121regulationeu2017745oftheeuropeanparliamentandofthecouncilof5april2017onmedicaldevicesamendingdirective200183ecregulationecno1782002andregulationecno12232009andrepealingcouncildirectives90385eecand9342eecojl117552017p1"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 4,
+          "chunk_index": 8,
+          "text": "pean Parliament and of the Council of 19 October 2022 on a Single Market For Digital Services and amending Directive 2000/31/EC (Digital Services Act) (OJ L 277, 27.10.2022, p. 1).\n4/144 ELI: http://data.europa.eu/eli/reg/2024/1689/oj",
+          "score": 0.58,
+          "fingerprint": "peanparliamentandofthecouncilof19october2022onasinglemarketfordigitalservicesandamendingdirective200031ecdigitalservicesactojl27727102022p14144elihttpdataeuropaeuelireg20241689oj"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 18,
+          "chunk_index": 8,
+          "text": "2009 of the European Parliament and of the Council of 13 July 2009 establishing a Community Code on Visas (Visa Code) (OJ L 243, 15.9.2009, p. 1).\n(33) Directive 2013/32/EU of the European Parliament and of the Council of 26 June 2013 on common procedures for granting and withdrawing international protection (OJ L 180, 29.6.2013, p. 60).\n(34) Regulation (EU) 2024/900 of the European parliament and of the Council of 13 March 2024 on the transparency and targeting of political advertising (OJ L, 2024/900, 20.3.2024, ELI: http://data.europa.eu/eli/reg/2024/900/oj).\n18/144 ELI: http://data.europa.eu/eli/reg/2024/1689/oj",
+          "score": 0.5798,
+          "fingerprint": "2009oftheeuropeanparliamentandofthecouncilof13july2009establishingacommunitycodeonvisasvisacodeojl2431592009p133directive201332euoftheeuropeanparliamentandofthecouncilof26june2013oncommonproceduresforgrantingandwithdrawinginternationalprotectionojl1802962013p6034regulationeu2024900oftheeuropeanparliamentandofthecouncilof13march2024onthetransparencyandtargetingofpoliticaladvertisingojl20249002032024elihttpdataeuropaeuelireg2024900oj18144elihttpdataeuropaeuelireg20241689oj"
+        }
+      ],
+      "citations": [
+        "OJ_L_202401689_EN_TXT.pdf, p.125",
+        "OJ_L_202401689_EN_TXT.pdf, p.14",
+        "OJ_L_202401689_EN_TXT.pdf, p.42",
+        "OJ_L_202401689_EN_TXT.pdf, p.1",
+        "OJ_L_202401689_EN_TXT.pdf, p.139",
+        "OJ_L_202401689_EN_TXT.pdf, p.43",
+        "OJ_L_202401689_EN_TXT.pdf, p.12",
+        "OJ_L_202401689_EN_TXT.pdf, p.4",
+        "OJ_L_202401689_EN_TXT.pdf, p.18"
+      ],
+      "metadata": {
+        "retrieval_top_k": 10,
+        "score_threshold": 0.2,
+        "context_chars": 4647,
+        "context_chunks_used": 10,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 1379,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.2,
+        "query_normalized": null,
+        "chunk_size": 800,
+        "chunk_overlap": 150,
+        "session_id": "session_27a36c67e297",
+        "collection": "user_uploads"
+      }
+    }
+  },
+  {
+    "id": "d14ec429-a7d4-42d4-a699-2ff13578f284",
+    "question": "Do i need to register my AI",
+    "collection": "user_uploads",
+    "session_id": "session_27a36c67e297",
+    "created_at": "2026-05-21T15:43:35",
+    "rag_result": {
+      "question": "Do i need to register my AI",
+      "answer": "Based on the provided context, whether you need to register your AI system depends on its classification:\n\n- **High-Risk AI Systems**: \n  - Providers of high-risk AI systems are required to register themselves and their systems in an EU database as per Article 49(2) [source p.136].\n  - Public authorities, agencies, or bodies deploying high-risk AI systems must register themselves and the system they intend to use [source p.3].\n\n- **Non-High-Risk AI Systems**: \n  - If your AI system is not classified as high-risk, registration is not mandatory, but it is stated that deployers may voluntarily register themselves and their systems in the EU database [source p.2].\n\nIn summary, if your AI system is classified as high-risk, you must register it. If it is not high-risk, registration is voluntary. The context does not provide further details on the criteria for determining whether an AI system is high-risk or not.",
+      "contexts": [
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 136,
+          "chunk_index": 3,
+          "text": "ed by providers of high-risk AI systems in accordance with Article 49(2) The following information shall be provided and thereafter kept up to date with regard to AI systems to be registered in accordance with Article 49(2): 1. The name, address and contact details of the provider; 2. Where submission of information is carried out by another person on behalf of the provider, the name, address and contact details of that person; 3. The name, address and contact details of the authorised representative, where applicable; 4. The AI system trade name and any additional unambiguous reference allowing the identification and traceability of the AI system; 5. A description of the intended purpose of the AI system; 6.",
+          "score": 0.7303,
+          "fingerprint": "edbyprovidersofhighriskaisystemsinaccordancewitharticle492thefollowinginformationshallbeprovidedandthereafterkeptuptodatewithregardtoaisystemstoberegisteredinaccordancewitharticle4921thenameaddressandcontactdetailsoftheprovider2wheresubmissionofinformationiscarriedoutbyanotherpersononbehalfoftheproviderthenameaddressandcontactdetailsofthatperson3thenameaddressandcontactdetailsoftheauthorisedrepresentativewhereapplicable4theaisystemtradenameandanyadditionalunambiguousreferenceallowingtheidentificationandtraceabilityoftheaisystem5adescriptionoftheintendedpurposeoftheaisystem6"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 33,
+          "chunk_index": 3,
+          "text": "ex to this Regulation is not high-risk on the basis of a derogation, should be required to register themselves and information about their AI system in an EU database, to be established and managed by the Commission. Before using an AI system listed in the high-risk use cases in an annex to this Regulation, deployers of high-risk AI systems that are public authorities, agencies or bodies, should register themselves in such database and select the system that they envisage to use. Other deployers should be entitled to do so voluntarily. This section of the EU database should be publicly accessible, free of charge, the information should be easily navigable, understandable and machine-readable.",
+          "score": 0.7272,
+          "fingerprint": "extothisregulationisnothighriskonthebasisofaderogationshouldberequiredtoregisterthemselvesandinformationabouttheiraisysteminaneudatabasetobeestablishedandmanagedbythecommissionbeforeusinganaisystemlistedinthehighriskusecasesinanannextothisregulationdeployersofhighriskaisystemsthatarepublicauthoritiesagenciesorbodiesshouldregisterthemselvesinsuchdatabaseandselectthesystemthattheyenvisagetouseotherdeployersshouldbeentitledtodosovoluntarilythissectionoftheeudatabaseshouldbepubliclyaccessiblefreeofchargetheinformationshouldbeeasilynavigableunderstandableandmachinereadable"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 81,
+          "chunk_index": 5,
+          "text": "ording to Article 6(3), that provider or, where applicable, the authorised representative shall register themselves and that system in the EU database referred to in Article 71.\n3. Before putting into service or using a high-risk AI system listed in Annex III, with the exception of high-risk AI systems listed in point 2 of Annex III, deployers that are public authorities, Union institutions, bodies, offices or agencies or persons acting on their behalf shall register themselves, select the system and register its use in the EU database referred to in Article 71.\nELI: http://data.europa.eu/eli/reg/2024/1689/oj 81/144",
+          "score": 0.7256,
+          "fingerprint": "ordingtoarticle63thatproviderorwhereapplicabletheauthorisedrepresentativeshallregisterthemselvesandthatsystemintheeudatabasereferredtoinarticle713beforeputtingintoserviceorusingahighriskaisystemlistedinannexiiiwiththeexceptionofhighriskaisystemslistedinpoint2ofannexiiideployersthatarepublicauthoritiesunioninstitutionsbodiesofficesoragenciesorpersonsactingontheirbehalfshallregisterthemselvesselectthesystemandregisteritsuseintheeudatabasereferredtoinarticle71elihttpdataeuropaeuelireg20241689oj81144"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 68,
+          "chunk_index": 5,
+          "text": "r Union institutions, bodies, offices or agencies shall comply with the registration obligations referred to in Article 49. When such deployers find that the high-risk AI system that they envisage using has not been registered in the EU database referred to in Article 71, they shall not use that system and shall inform the provider or the distributor.\n9. Where applicable, deployers of high-risk AI systems shall use the information provided under Article 13 of this Regulation to comply with their obligation to carry out a data protection impact assessment under Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680.\n10.",
+          "score": 0.7186,
+          "fingerprint": "runioninstitutionsbodiesofficesoragenciesshallcomplywiththeregistrationobligationsreferredtoinarticle49whensuchdeployersfindthatthehighriskaisystemthattheyenvisageusinghasnotbeenregisteredintheeudatabasereferredtoinarticle71theyshallnotusethatsystemandshallinformtheproviderorthedistributor9whereapplicabledeployersofhighriskaisystemsshallusetheinformationprovidedunderarticle13ofthisregulationtocomplywiththeirobligationtocarryoutadataprotectionimpactassessmentunderarticle35ofregulationeu2016679orarticle27ofdirectiveeu201668010"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 54,
+          "chunk_index": 2,
+          "text": "Such provider shall be subject to the registration obligation set out in Article 49(2). Upon request of national competent authorities, the provider shall provide the documentation of the assessment.\n5. The Commission shall, after consulting the European Artificial Intelligence Board (the \u2018Board\u2019), and no later than 2 February 2026, provide guidelines specifying the practical implementation of this Article in line with Article 96 together with a comprehensive list of practical examples of use cases of AI systems that are high-risk and not high-risk.\n6.",
+          "score": 0.7172,
+          "fingerprint": "suchprovidershallbesubjecttotheregistrationobligationsetoutinarticle492uponrequestofnationalcompetentauthoritiestheprovidershallprovidethedocumentationoftheassessment5thecommissionshallafterconsultingtheeuropeanartificialintelligenceboardtheboardandnolaterthan2february2026provideguidelinesspecifyingthepracticalimplementationofthisarticleinlinewitharticle96togetherwithacomprehensivelistofpracticalexamplesofusecasesofaisystemsthatarehighriskandnothighrisk6"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 6,
+          "chunk_index": 3,
+          "text": "appropriate compliance and its correct enforcement. Furthermore, the wide implementation of AI literacy measures and the introduction of appropriate follow-up actions could contribute to improving working conditions and ultimately sustain the consolidation, and innovation path of trustworthy AI in the Union. The European Artificial Intelligence Board (the \u2018Board\u2019) should support the Commission, to promote AI literacy tools, public awareness and understanding of the benefits, risks, safeguards, rights and obligations in relation to the use of AI systems. In cooperation with the relevant stakeholders, the Commission and the Member States should facilitate the drawing up of voluntary codes of conduct to advance AI literacy among persons dealing with the development, operation and use of AI.",
+          "score": 0.6998,
+          "fingerprint": "appropriatecomplianceanditscorrectenforcementfurthermorethewideimplementationofailiteracymeasuresandtheintroductionofappropriatefollowupactionscouldcontributetoimprovingworkingconditionsandultimatelysustaintheconsolidationandinnovationpathoftrustworthyaiintheuniontheeuropeanartificialintelligenceboardtheboardshouldsupportthecommissiontopromoteailiteracytoolspublicawarenessandunderstandingofthebenefitsriskssafeguardsrightsandobligationsinrelationtotheuseofaisystemsincooperationwiththerelevantstakeholdersthecommissionandthememberstatesshouldfacilitatethedrawingupofvoluntarycodesofconducttoadvanceailiteracyamongpersonsdealingwiththedevelopmentoperationanduseofai"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 85,
+          "chunk_index": 3,
+          "text": "igations set out in Article 78.\nArticle 54 Authorised representatives of providers of general-purpose AI models 1. Prior to placing a general-purpose AI model on the Union market, providers established in third countries shall, by written mandate, appoint an authorised representative which is established in the Union.\n2. The provider shall enable its authorised representative to perform the tasks specified in the mandate received from the provider.\n3. The authorised representative shall perform the tasks specified in the mandate received from the provider. It shall provide a copy of the mandate to the AI Office upon request, in one of the official languages of the institutions of the Union.",
+          "score": 0.6987,
+          "fingerprint": "igationssetoutinarticle78article54authorisedrepresentativesofprovidersofgeneralpurposeaimodels1priortoplacingageneralpurposeaimodelontheunionmarketprovidersestablishedinthirdcountriesshallbywrittenmandateappointanauthorisedrepresentativewhichisestablishedintheunion2theprovidershallenableitsauthorisedrepresentativetoperformthetasksspecifiedinthemandatereceivedfromtheprovider3theauthorisedrepresentativeshallperformthetasksspecifiedinthemandatereceivedfromtheprovideritshallprovideacopyofthemandatetotheaiofficeuponrequestinoneoftheofficiallanguagesoftheinstitutionsoftheunion"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 136,
+          "chunk_index": 0,
+          "text": "EN OJ L, 12.7.2024 ANNEX VIII Information to be submitted upon the registration of high-risk AI systems in accordance with Article 49 Section A \u2014 Information to be submitted by providers of high-risk AI systems in accordance with Article 49(1) The following information shall be provided and thereafter kept up to date with regard to high-risk AI systems to be registered in accordance with Article 49(1): 1. The name, address and contact details of the provider; 2. Where submission of information is carried out by another person on behalf of the provider, the name, address and contact details of that person; 3. The name, address and contact details of the authorised representative, where applicable; 4.",
+          "score": 0.6952,
+          "fingerprint": "enojl1272024annexviiiinformationtobesubmittedupontheregistrationofhighriskaisystemsinaccordancewitharticle49sectionainformationtobesubmittedbyprovidersofhighriskaisystemsinaccordancewitharticle491thefollowinginformationshallbeprovidedandthereafterkeptuptodatewithregardtohighriskaisystemstoberegisteredinaccordancewitharticle4911thenameaddressandcontactdetailsoftheprovider2wheresubmissionofinformationiscarriedoutbyanotherpersononbehalfoftheproviderthenameaddressandcontactdetailsofthatperson3thenameaddressandcontactdetailsoftheauthorisedrepresentativewhereapplicable4"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 135,
+          "chunk_index": 4,
+          "text": "ill be needed prior to the application for a new conformity assessment. In this case, the reasoned assessment decision of the notified body refusing to issue the Union technical documentation assessment certificate shall contain specific considerations on the quality data used to train the AI system, in particular on the reasons for non-compliance.\n4.7. Any change to the AI system that could affect the compliance of the AI system with the requirements or its intended purpose shall be assessed by the notified body which issued the Union technical documentation assessment certificate. The provider shall inform such notified body of its intention to introduce any of the abovementioned changes, or if it otherwise becomes aware of the occurrence of such changes.",
+          "score": 0.6936,
+          "fingerprint": "illbeneededpriortotheapplicationforanewconformityassessmentinthiscasethereasonedassessmentdecisionofthenotifiedbodyrefusingtoissuetheuniontechnicaldocumentationassessmentcertificateshallcontainspecificconsiderationsonthequalitydatausedtotraintheaisysteminparticularonthereasonsfornoncompliance47anychangetotheaisystemthatcouldaffectthecomplianceoftheaisystemwiththerequirementsoritsintendedpurposeshallbeassessedbythenotifiedbodywhichissuedtheuniontechnicaldocumentationassessmentcertificatetheprovidershallinformsuchnotifiedbodyofitsintentiontointroduceanyoftheabovementionedchangesorifitotherwisebecomesawareoftheoccurrenceofsuchchanges"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 135,
+          "chunk_index": 3,
+          "text": "ecessary for the identification of the AI system.\nThe certificate and its annexes shall contain all relevant information to allow the conformity of the AI system to be evaluated, and to allow for control of the AI system while in use, where applicable.\nWhere the AI system is not in conformity with the requirements set out in Chapter III, Section 2, the notified body shall refuse to issue a Union technical documentation assessment certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.\nWhere the AI system does not meet the requirement relating to the data used to train it, re-training of the AI system will be needed prior to the application for a new conformity assessment.",
+          "score": 0.6909,
+          "fingerprint": "ecessaryfortheidentificationoftheaisystemthecertificateanditsannexesshallcontainallrelevantinformationtoallowtheconformityoftheaisystemtobeevaluatedandtoallowforcontroloftheaisystemwhileinusewhereapplicablewheretheaisystemisnotinconformitywiththerequirementssetoutinchapteriiisection2thenotifiedbodyshallrefusetoissueauniontechnicaldocumentationassessmentcertificateandshallinformtheapplicantaccordinglygivingdetailedreasonsforitsrefusalwheretheaisystemdoesnotmeettherequirementrelatingtothedatausedtotrainitretrainingoftheaisystemwillbeneededpriortotheapplicationforanewconformityassessment"
+        }
+      ],
+      "citations": [
+        "OJ_L_202401689_EN_TXT.pdf, p.136",
+        "OJ_L_202401689_EN_TXT.pdf, p.33",
+        "OJ_L_202401689_EN_TXT.pdf, p.81",
+        "OJ_L_202401689_EN_TXT.pdf, p.68",
+        "OJ_L_202401689_EN_TXT.pdf, p.54",
+        "OJ_L_202401689_EN_TXT.pdf, p.6",
+        "OJ_L_202401689_EN_TXT.pdf, p.85",
+        "OJ_L_202401689_EN_TXT.pdf, p.135"
+      ],
+      "metadata": {
+        "retrieval_top_k": 10,
+        "score_threshold": 0.2,
+        "context_chars": 7558,
+        "context_chunks_used": 10,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 4774,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.2,
+        "query_normalized": null,
+        "chunk_size": 800,
+        "chunk_overlap": 150,
+        "session_id": "session_27a36c67e297",
+        "collection": "user_uploads"
+      }
+    }
+  },
+  {
+    "id": "4692212d-b566-4bef-8de1-50d087de5158",
+    "question": "What is the maximum period of study for the Bachelor\u2019s Level?",
+    "collection": "user_uploads",
+    "session_id": "session_fb1dee7d89d8",
+    "created_at": "2026-05-21T15:41:00",
+    "rag_result": {
+      "question": "What is the maximum period of study for the Bachelor\u2019s Level?",
+      "answer": "The maximum period of study for the Bachelor\u2019s Level is limited to ten semesters, which includes all study attempts and possible admission conditions [source p.3].",
+      "contexts": [
+        {
+          "source": "examination rules english.pdf",
+          "page": 3,
+          "chunk_index": 0,
+          "text": "II.C.01 2 The maximum period of study5 (including possible admission conditions and study attempts) is limited to sixteen semesters. Of these, the following are limited: a) to a maximum of six semesters for the Assessment Year; and; b) to a maximum of ten semesters for the Bachelor\u2019s Studies.\n2bis This maximum period of study also applies to students who switch between the Informatics Assessment Year and the economic-legal Assessment Year and is not dependent on whether the students have passed the respective Assessment Year that they completed first.\n3 The maximum period of study also includes exchange semesters, semester leave and semesters with reduced tuition fees.\n4 Exmatriculation stops the counting process. Re-enrolment restarts it.",
+          "score": 0.8111,
+          "fingerprint": "iic012themaximumperiodofstudy5includingpossibleadmissionconditionsandstudyattemptsislimitedtosixteensemestersofthesethefollowingarelimitedatoamaximumofsixsemestersfortheassessmentyearandbtoamaximumoftensemestersforthebachelorsstudies2bisthismaximumperiodofstudyalsoappliestostudentswhoswitchbetweentheinformaticsassessmentyearandtheeconomiclegalassessmentyearandisnotdependentonwhetherthestudentshavepassedtherespectiveassessmentyearthattheycompletedfirst3themaximumperiodofstudyalsoincludesexchangesemesterssemesterleaveandsemesterswithreducedtuitionfees4exmatriculationstopsthecountingprocessreenrolmentrestartsit"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 2,
+          "chunk_index": 2,
+          "text": "egulated by the University\u2019s Board of Governors in additional regulations, which constitute an integral part of these Regulations.\nArt. 6 Limitation on the number of semesters 1 The standard period of study for the Bachelor's Level is six semesters, of which : a) the first two semesters are reserved for the Assessment Year; and; b) the following four for the Bachelor\u2019s Studies.\n4 Hereinafter abridged to \"Course Regulations\".\n5 Amendment pursuant to the Senate Committee Resolution from 23 June 2025; in force as from 1 August 2025 6 Amendment pursuant to the Senate Committee Resolution from 23 June 2025; in force as from 1 August 2025 2",
+          "score": 0.7389,
+          "fingerprint": "egulatedbytheuniversitysboardofgovernorsinadditionalregulationswhichconstituteanintegralpartoftheseregulationsart6limitationonthenumberofsemesters1thestandardperiodofstudyforthebachelorslevelissixsemestersofwhichathefirsttwosemestersarereservedfortheassessmentyearandbthefollowingfourforthebachelorsstudies4hereinafterabridgedtocourseregulations5amendmentpursuanttothesenatecommitteeresolutionfrom23june2025inforceasfrom1august20256amendmentpursuanttothesenatecommitteeresolutionfrom23june2025inforceasfrom1august20252"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 1,
+          "chunk_index": 1,
+          "text": "sity of St.Gallen.\n2 The Bachelor's Level consists of the Assessment Year and the Bachelor\u2019s Studies.\n3 The Extended President's Board may issue Implementation Provisions for these Regulations and the concomitant management of programms unless otherwise provided.3 4 Provided that this is stipulated in the articles hereunder, the Dean of Studies may deviate from the principles of these Regulations in order to grant exceptions for special reasons.\nArt.",
+          "score": 0.7329,
+          "fingerprint": "sityofstgallen2thebachelorslevelconsistsoftheassessmentyearandthebachelorsstudies3theextendedpresidentsboardmayissueimplementationprovisionsfortheseregulationsandtheconcomitantmanagementofprogrammsunlessotherwiseprovided34providedthatthisisstipulatedinthearticleshereunderthedeanofstudiesmaydeviatefromtheprinciplesoftheseregulationsinordertograntexceptionsforspecialreasonsart"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 3,
+          "chunk_index": 1,
+          "text": "with reduced tuition fees.\n4 Exmatriculation stops the counting process. Re-enrolment restarts it.\n5 When a student starts a second majorafter obtaining a Bachelor\u2019s degree, the counting process starts anew.\nArt. 7 Reaching the maximum number of semesters 1 Students who have reached the maximum number of semesters will be unable to continue their studies at the University of St.Gallen.7 2 Requests for exemptions for special reasons can be submitted to the Dean of Studies.\n4. Structure Art. 8 Programme structure 1 Programmes at the Bachelor\u2019s Level consist of individual courses and are structured into Core Studies and Contextual Studies.\n2 Course independent achievements may be considered in the programmes.\nArt.",
+          "score": 0.7317,
+          "fingerprint": "withreducedtuitionfees4exmatriculationstopsthecountingprocessreenrolmentrestartsit5whenastudentstartsasecondmajorafterobtainingabachelorsdegreethecountingprocessstartsanewart7reachingthemaximumnumberofsemesters1studentswhohavereachedthemaximumnumberofsemesterswillbeunabletocontinuetheirstudiesattheuniversityofstgallen72requestsforexemptionsforspecialreasonscanbesubmittedtothedeanofstudies4structureart8programmestructure1programmesatthebachelorslevelconsistofindividualcoursesandarestructuredintocorestudiesandcontextualstudies2courseindependentachievementsmaybeconsideredintheprogrammesart"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 17,
+          "chunk_index": 0,
+          "text": "II.C.01 c) total of 12 negative weighted credit points is not exceeded, with 4 credit points not being exceeded in Contextual Studies; d) there is evidence of a sufficient knowledge of accountancy.\nIII. Special provisions for Bachelor\u2019s Studies 1. Objective and structure Art. 64 Objective 1 Bachelor\u2019s Studies prove whether students satisfy the requirements for the subsequent Master\u2019s Level.\nArt. 65 Contextual Studies 1 Contextual Studies consist of: a) Areas of Concentration; b) Skills and Languages.\nArt. 66 Structure 1 Bachelor\u2019s Studies in the majors according to Art. 3 para. 3 are structured as follows: a) Core Studies: 80 credits; b) Contextual Studies: 24 credits: i. 12 to 24 credits for Areas of Concentration, ii. 0 to 12 credits for Skills and Languages.",
+          "score": 0.713,
+          "fingerprint": "iic01ctotalof12negativeweightedcreditpointsisnotexceededwith4creditpointsnotbeingexceededincontextualstudiesdthereisevidenceofasufficientknowledgeofaccountancyiiispecialprovisionsforbachelorsstudies1objectiveandstructureart64objective1bachelorsstudiesprovewhetherstudentssatisfytherequirementsforthesubsequentmasterslevelart65contextualstudies1contextualstudiesconsistofaareasofconcentrationbskillsandlanguagesart66structure1bachelorsstudiesinthemajorsaccordingtoart3para3arestructuredasfollowsacorestudies80creditsbcontextualstudies24creditsi12to24creditsforareasofconcentrationii0to12creditsforskillsandlanguages"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 1,
+          "chunk_index": 0,
+          "text": "II.C.01 Examination Regulations for the Bachelor's Level of the University of St. Gallen [ER BL] dated 21 June 2019 (as embedded: 1 August 2025) The Senate Committee by the University of St.Gallen hereby issues pursuant to Art. 40 (2)(b)(3) of the University Statute1 the following Examination Regulations2: A. Main part I. General provisions concerning the Bachelor's Level 1. Scope of application and object Art. 1 Scope of application and Implementation Provisions 1 These Regulations govern the examination system, the main features of the degree courses, the pass grades and the degree awarded on conclusion of the Bachelor\u2019s Level of the University of St.Gallen.\n2 The Bachelor's Level consists of the Assessment Year and the Bachelor\u2019s Studies.",
+          "score": 0.6995,
+          "fingerprint": "iic01examinationregulationsforthebachelorsleveloftheuniversityofstgallenerbldated21june2019asembedded1august2025thesenatecommitteebytheuniversityofstgallenherebyissuespursuanttoart402b3oftheuniversitystatute1thefollowingexaminationregulations2amainpartigeneralprovisionsconcerningthebachelorslevel1scopeofapplicationandobjectart1scopeofapplicationandimplementationprovisions1theseregulationsgoverntheexaminationsystemthemainfeaturesofthedegreecoursesthepassgradesandthedegreeawardedonconclusionofthebachelorsleveloftheuniversityofstgallen2thebachelorslevelconsistsoftheassessmentyearandthebachelorsstudies"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 17,
+          "chunk_index": 1,
+          "text": "extual Studies: 24 credits: i. 12 to 24 credits for Areas of Concentration, ii. 0 to 12 credits for Skills and Languages.\nc) Bachelor\u2019s thesis and/or other work done independently of courses.\n2 ...32 3 The Bachelor's Studies in accordance with Art. 3 para. 4 are structured as follows: a) Subject studies: 87 credits; b) Contextual studies: 18 credits: i. 12 to 18 credits for focus areas, ii. 0 to 6 credits for skills and languages.\nc) Bachelor thesis with defence.\nArt. 67 Specification of courses 1 The range of Core Electives and Electives offered in Core Studies is specified by the relevant School.\n2 The Contextual Studies courses are specified by the director of Contextual Studies and confirmed by the school conferences of the School of Humanities and Social Sciences.\n2.",
+          "score": 0.6908,
+          "fingerprint": "extualstudies24creditsi12to24creditsforareasofconcentrationii0to12creditsforskillsandlanguagescbachelorsthesisandorotherworkdoneindependentlyofcourses2323thebachelorsstudiesinaccordancewithart3para4arestructuredasfollowsasubjectstudies87creditsbcontextualstudies18creditsi12to18creditsforfocusareasii0to6creditsforskillsandlanguagescbachelorthesiswithdefenceart67specificationofcourses1therangeofcoreelectivesandelectivesofferedincorestudiesisspecifiedbytherelevantschool2thecontextualstudiescoursesarespecifiedbythedirectorofcontextualstudiesandconfirmedbytheschoolconferencesoftheschoolofhumanitiesandsocialsciences2"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 2,
+          "chunk_index": 1,
+          "text": "on programmes 1 During their Bachelor\u2019s Studies, students may attend additional qualifications and additional qualification programmes.\n2 Students who pass the examinations for an additional qualification will be awarded a certificate.\n3 The Senate Committee issues Regulations for the additional qualification programme in Business Studies. Students who pass the examinations of this programme will be awarded a diploma.5 3. Admission and limitation on the number of semesters Art. 5 Admission 1 Applicants who satisfy the requirements laid down in Art. 50 of the University Act will be admitted to studies at the Bachelor's Level. 6 2 Details are regulated by the University\u2019s Board of Governors in additional regulations, which constitute an integral part of these Regulations.\nArt.",
+          "score": 0.6878,
+          "fingerprint": "onprogrammes1duringtheirbachelorsstudiesstudentsmayattendadditionalqualificationsandadditionalqualificationprogrammes2studentswhopasstheexaminationsforanadditionalqualificationwillbeawardedacertificate3thesenatecommitteeissuesregulationsfortheadditionalqualificationprogrammeinbusinessstudiesstudentswhopasstheexaminationsofthisprogrammewillbeawardedadiploma53admissionandlimitationonthenumberofsemestersart5admission1applicantswhosatisfytherequirementslaiddowninart50oftheuniversityactwillbeadmittedtostudiesatthebachelorslevel62detailsareregulatedbytheuniversitysboardofgovernorsinadditionalregulationswhichconstituteanintegralpartoftheseregulationsart"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 19,
+          "chunk_index": 3,
+          "text": "equirements.\n3 If Bachelor\u2019s Studies have been successfully completed at the second attempt, this is recorded accordingly in the grade transcript and the Diploma Supplement.\n33 Repealed by the Board of Governors Resolution of 11 June 2020; in force as from 1 August 2021.\n19",
+          "score": 0.6855,
+          "fingerprint": "equirements3ifbachelorsstudieshavebeensuccessfullycompletedatthesecondattemptthisisrecordedaccordinglyinthegradetranscriptandthediplomasupplement33repealedbytheboardofgovernorsresolutionof11june2020inforceasfrom1august202119"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 4,
+          "chunk_index": 1,
+          "text": "a. 2, the study of one foreign language is part of the contextual studies for students who are enrolled in the Major in Computer Science.\nArt. 13 European Credit Transfer and Accumulation System 1 Degrees of the University of St.Gallen is based on the European Credit Transfer and Accumulation System (ECTS credits).\n2 One credit equals 30 hours of work.\n3 Studies at the Bachelor's Level require 180 credits, 60 of which are earned in the Assessment Year and 120 in the Bachelor\u2019s Studies.\nArt. 148 Course Regulations 1 The Senate Committee issues Course Regulations for the Assessment Years and for the individual majors.\n2 Slight adaptations to Course Regulations may be delegated to the Extendend President's Board.\nArt.",
+          "score": 0.6835,
+          "fingerprint": "a2thestudyofoneforeignlanguageispartofthecontextualstudiesforstudentswhoareenrolledinthemajorincomputerscienceart13europeancredittransferandaccumulationsystem1degreesoftheuniversityofstgallenisbasedontheeuropeancredittransferandaccumulationsystemectscredits2onecreditequals30hoursofwork3studiesatthebachelorslevelrequire180credits60ofwhichareearnedintheassessmentyearand120inthebachelorsstudiesart148courseregulations1thesenatecommitteeissuescourseregulationsfortheassessmentyearsandfortheindividualmajors2slightadaptationstocourseregulationsmaybedelegatedtotheextendendpresidentsboardart"
+        }
+      ],
+      "citations": [
+        "examination rules english.pdf, p.3",
+        "examination rules english.pdf, p.2",
+        "examination rules english.pdf, p.1",
+        "examination rules english.pdf, p.17",
+        "examination rules english.pdf, p.19",
+        "examination rules english.pdf, p.4"
+      ],
+      "metadata": {
+        "retrieval_top_k": 10,
+        "score_threshold": 0.2,
+        "context_chars": 7296,
+        "context_chunks_used": 10,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 1542,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.2,
+        "query_normalized": null,
+        "chunk_size": 800,
+        "chunk_overlap": 150,
+        "session_id": "session_fb1dee7d89d8",
+        "collection": "user_uploads"
+      }
+    }
+  },
+  {
+    "id": "d3033a53-3d11-4c3f-85b1-5b99c4c24c4c",
+    "question": "was ist eine Pr\u00fcfung?",
+    "collection": "user_uploads",
+    "session_id": "session_242394cb06a1",
+    "created_at": "2026-05-21T15:33:01",
+    "rag_result": {
+      "question": "was ist eine Pr\u00fcfung?",
+      "answer": "Die bereitgestellten Informationen definieren eine Pr\u00fcfung nicht explizit, aber sie enthalten relevante Aspekte, die mit Pr\u00fcfungen verbunden sind:\n\n- Pr\u00fcfungen sind Teil des Studienprogramms, um zu \u00fcberpr\u00fcfen, ob Studierende die Voraussetzungen f\u00fcr die nachfolgende Master-Stufe erf\u00fcllen [source p.7].\n- Es gibt verschiedene Pr\u00fcfungsformen, die in der Studienordnung geregelt sind [source p.9].\n- Pr\u00fcfungen k\u00f6nnen an ordentlichen oder ausserordentlichen Pr\u00fcfungsterminen abgelegt werden [source p.5].\n- Die Ergebnisse der Pr\u00fcfungen werden mit Noten bewertet, wobei eine Note unter 4.0 als ungen\u00fcgend gilt [source p.9].\n\nDie Dokumente geben jedoch keine klare Definition des Begriffs \"Pr\u00fcfung\".",
+      "contexts": [
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 5,
+          "chunk_index": 0,
+          "text": "Art. 20bis. 1Treten Studierende bei Vorliegen einer g\u00fcltigen Anmel- Nichtantritt zur dung f\u00fcr eine Pr\u00fcfung, welche an einem ordentlichen oder ausseror- Pr\u00fcfung und dentlichen Pr\u00fcfungstermin abzulegen ist, zum betreffenden Pr\u00fcfungsteil Versp\u00e4tung ohne entschuldbaren Grund nicht an, gilt dieser als nicht abgelegt.\n2Als entschuldbare Gr\u00fcnde gelten insbesondere Krankheit oder Unfall.\n3Sie sind mit einem \u00e4rztlichen Zeugnis oder Attest zu belegen und der Universit\u00e4t vor Antritt der Pr\u00fcfung zu melden. Eine nachtr\u00e4gliche Meldung wird nur ber\u00fccksichtigt, wenn diese vor Antritt der Pr\u00fcfung objektiv nicht m\u00f6glich war. Die Universit\u00e4t St. Gallen kann formale Anforderungen an das Zeugnis stellen.",
+          "score": 0.6953,
+          "fingerprint": "art20bis1tretenstudierendebeivorliegeneinerg\u00fcltigenanmelnichtantrittzurdungf\u00fcreinepr\u00fcfungwelcheaneinemordentlichenoderausserorpr\u00fcfungunddentlichenpr\u00fcfungsterminabzulegenistzumbetreffendenpr\u00fcfungsteilversp\u00e4tungohneentschuldbarengrundnichtangiltdieseralsnichtabgelegt2alsentschuldbaregr\u00fcndegelteninsbesonderekrankheitoderunfall3siesindmiteinem\u00e4rztlichenzeugnisoderattestzubelegenundderuniversit\u00e4tvorantrittderpr\u00fcfungzumeldeneinenachtr\u00e4glichemeldungwirdnurber\u00fccksichtigtwenndiesevorantrittderpr\u00fcfungobjektivnichtm\u00f6glichwardieuniversit\u00e4tstgallenkannformaleanforderungenandaszeugnisstellen"
+        },
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 5,
+          "chunk_index": 1,
+          "text": "male Anforderungen an das Zeugnis stellen.\n4Wurde eine Pr\u00fcfung offiziell begonnen, besteht f\u00fcr Zusp\u00e4tkommende kein Recht mehr an der Pr\u00fcfung teilzunehmen.\nArt. 20ter. 1Jede Unehrlichkeit in Pr\u00fcfungsleistungen gilt als Verstoss Unehrlichkeit gegen die Pr\u00fcfungsordnung. Darunter fallen z.B. Verf\u00e4lschen der eigenen Pr\u00fcfungsleistung oder der Pr\u00fcfungsleistung eines anderen, Verwendung oder Zurverf\u00fcgungstellen nicht erlaubter Hilfsmittel oder Informationen, Missachtung allgemeiner und konkreter Anweisungen f\u00fcr die Durchf\u00fchrung der Pr\u00fcfung oder Anmassen fremden Geistesguts (Plagiate).\n2Auch der Versuch einer Unehrlichkeit im Sinne des Absatzes 1 gilt als Verstoss gegen die Pr\u00fcfungsordnung.\n3Der Senatsausschuss erl\u00e4sst Ausf\u00fchrungsbestimmungen.\nArt. 20quater.",
+          "score": 0.6845,
+          "fingerprint": "maleanforderungenandaszeugnisstellen4wurdeeinepr\u00fcfungoffiziellbegonnenbestehtf\u00fcrzusp\u00e4tkommendekeinrechtmehranderpr\u00fcfungteilzunehmenart20ter1jedeunehrlichkeitinpr\u00fcfungsleistungengiltalsverstossunehrlichkeitgegendiepr\u00fcfungsordnungdarunterfallenzbverf\u00e4lschendereigenenpr\u00fcfungsleistungoderderpr\u00fcfungsleistungeinesanderenverwendungoderzurverf\u00fcgungstellennichterlaubterhilfsmitteloderinformationenmissachtungallgemeinerundkonkreteranweisungenf\u00fcrdiedurchf\u00fchrungderpr\u00fcfungoderanmassenfremdengeistesgutsplagiate2auchderversucheinerunehrlichkeitimsinnedesabsatzes1giltalsverstossgegendiepr\u00fcfungsordnung3dersenatsausschusserl\u00e4sstausf\u00fchrungsbestimmungenart20quater"
+        },
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 5,
+          "chunk_index": 2,
+          "text": "als Verstoss gegen die Pr\u00fcfungsordnung.\n3Der Senatsausschuss erl\u00e4sst Ausf\u00fchrungsbestimmungen.\nArt. 20quater. 1Wird festgestellt, dass ein Verstoss gegen die Pr\u00fcfungs- Notenabzug, Disziplinarmassnahme und ordnung vorliegt, f\u00fchrt dies nach Massgabe der Schwere der PflichtwidBeantragung eines rigkeit zu einem Abzug bei der Note durch den Studiensekret\u00e4r. Bei eiDisziplinarverfahrens nem schweren Verstoss gegen die Pr\u00fcfungsordnung gilt die Pr\u00fcfungsleistung oder die Pr\u00fcfungsteilleistung als nicht erbracht und der Studiensekret\u00e4r verf\u00fcgt die Note 1.0.\n2 Der Studiensekret\u00e4r kann dar\u00fcber hinaus einen Verweis wegen eines unredlichen Verhaltens erteilen.\n3Rekursinstanz f\u00fcr den Verweis ist die Disziplinarkommission; f\u00fcr die verf\u00fcgte Note die Rekurskommission.",
+          "score": 0.6772,
+          "fingerprint": "alsverstossgegendiepr\u00fcfungsordnung3dersenatsausschusserl\u00e4sstausf\u00fchrungsbestimmungenart20quater1wirdfestgestelltdasseinverstossgegendiepr\u00fcfungsnotenabzugdisziplinarmassnahmeundordnungvorliegtf\u00fchrtdiesnachmassgabederschwerederpflichtwidbeantragungeinesrigkeitzueinemabzugbeidernotedurchdenstudiensekret\u00e4rbeieidisziplinarverfahrensnemschwerenverstossgegendiepr\u00fcfungsordnunggiltdiepr\u00fcfungsleistungoderdiepr\u00fcfungsteilleistungalsnichterbrachtundderstudiensekret\u00e4rverf\u00fcgtdienote102derstudiensekret\u00e4rkanndar\u00fcberhinauseinenverweiswegeneinesunredlichenverhaltenserteilen3rekursinstanzf\u00fcrdenverweisistdiedisziplinarkommissionf\u00fcrdieverf\u00fcgtenotedierekurskommission"
+        },
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 9,
+          "chunk_index": 0,
+          "text": "XI. Statistische Auswertungen, Datenschutz, Rechte und Pflichten Art.37. 1Daten aus Pr\u00fcfungen, Beurteilungen und Personendaten Umgang mit d\u00fcrfen f\u00fcr die Durchf\u00fchrung statistischer L\u00e4ngs- und Querschnittsunter- Pr\u00fcfungsdaten, und Beurteilunsuchungen zum Studienverhalten und -verlauf sowie f\u00fcr die Verwalgen und Persotungsadministration verwendet werden und sind nach Abschluss der nendaten Untersuchung oder wenn der Verwendungszweck nicht mehr gegeben ist, zu vernichten.\n2Schriftliche Pr\u00fcfungsunterlagen m\u00fcssen mindestens zwei Jahre aufbewahrt werden, bevor sie vernichtet werden.\n3Von der Vernichtung ausgenommen sind a) Noten und b) Daten, die in anonymisierte Form gebracht wurden und deren Auswertung einer Verbesserung der Bachelor-Ausbildung dienen.\nArt. 37bis.",
+          "score": 0.653,
+          "fingerprint": "xistatistischeauswertungendatenschutzrechteundpflichtenart371datenauspr\u00fcfungenbeurteilungenundpersonendatenumgangmitd\u00fcrfenf\u00fcrdiedurchf\u00fchrungstatistischerl\u00e4ngsundquerschnittsunterpr\u00fcfungsdatenundbeurteilunsuchungenzumstudienverhaltenundverlaufsowief\u00fcrdieverwalgenundpersotungsadministrationverwendetwerdenundsindnachabschlussdernendatenuntersuchungoderwennderverwendungszwecknichtmehrgegebenistzuvernichten2schriftlichepr\u00fcfungsunterlagenm\u00fcssenmindestenszweijahreaufbewahrtwerdenbevorsievernichtetwerden3vondervernichtungausgenommensindanotenundbdatendieinanonymisierteformgebrachtwurdenundderenauswertungeinerverbesserungderbachelorausbildungdienenart37bis"
+        },
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 8,
+          "chunk_index": 3,
+          "text": "n bei der Pr\u00fcfungs- Notenkorrektur korrektur kann die f\u00fcr die Pr\u00fcfung verantwortliche Lehrperson ein Gesuch um Notenkorrektur an den Studiensekret\u00e4r richten.\n2Der Studiensekret\u00e4r pr\u00fcft und bewilligt die Gesuche abschliessend.\n8 Nachgetragen durch Beschluss des Universit\u00e4tsrats vom 08. Juni 2012; Inkraftsetzung per 01. August 2013.\n9 sGS 217.11.\n10 sGS 951.1.\n8",
+          "score": 0.6465,
+          "fingerprint": "nbeiderpr\u00fcfungsnotenkorrekturkorrekturkanndief\u00fcrdiepr\u00fcfungverantwortlichelehrpersoneingesuchumnotenkorrekturandenstudiensekret\u00e4rrichten2derstudiensekret\u00e4rpr\u00fcftundbewilligtdiegesucheabschliessend8nachgetragendurchbeschlussdesuniversit\u00e4tsratsvom08juni2012inkraftsetzungper01august20139sgs2171110sgs95118"
+        },
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 8,
+          "chunk_index": 2,
+          "text": "htsschutz Art. 348. 1 Die Pr\u00fcfungsleistungen werden mindestens einmal pro Verf\u00fcgungen Semester nach den zentralen Pr\u00fcfungsterminen verf\u00fcgt.\n2Es besteht die M\u00f6glichkeit der Notenvoranzeige. Die angezeigten Noten sind nicht definitiv und berechtigen weder zur vorzeitigen Pr\u00fcfungseinsicht noch zum Rekurs.\nArt. 35. 1Die f\u00fcr einen Pr\u00fcfungsteil verantwortlichen Dozierenden Einsichtnahme gew\u00e4hren den Studierenden Einsicht in deren Pr\u00fcfungsleistungen.\nArt. 36. 1Der Rechtsschutz richtet sich nach dem Gesetz \u00fcber die Rechtsschutz Universit\u00e4t St. Gallen9 und dem Gesetz \u00fcber die Verwaltungsrechtspflege10.\nArt. 36bis.",
+          "score": 0.6406,
+          "fingerprint": "htsschutzart3481diepr\u00fcfungsleistungenwerdenmindestenseinmalproverf\u00fcgungensemesternachdenzentralenpr\u00fcfungsterminenverf\u00fcgt2esbestehtdiem\u00f6glichkeitdernotenvoranzeigedieangezeigtennotensindnichtdefinitivundberechtigenwederzurvorzeitigenpr\u00fcfungseinsichtnochzumrekursart351dief\u00fcreinenpr\u00fcfungsteilverantwortlichendozierendeneinsichtnahmegew\u00e4hrendenstudierendeneinsichtinderenpr\u00fcfungsleistungenart361derrechtsschutzrichtetsichnachdemgesetz\u00fcberdierechtsschutzuniversit\u00e4tstgallen9unddemgesetz\u00fcberdieverwaltungsrechtspflege10art36bis"
+        },
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 1,
+          "chunk_index": 1,
+          "text": "ahren, das Disziplinarrecht und den Rechtsschutz.\nArt. 2. 1In der Bachelor-Ausbildung werden fachliche sowie Zweck des Stu\u00fcberfachliche Kompetenzen vermittelt und F\u00e4higkeiten gef\u00f6rdert, die diums a) die Studierenden auf eine sp\u00e4tere \u00dcbernahme von Verantwortung in Beruf, Staat und Gesellschaft vorbereiten; b) Voraussetzung f\u00fcr das Studium auf der Master-Stufe sind.\nArt. 3. 1Die Pr\u00fcfung weist nach, ob die Studierenden die VorausZweck der Pr\u00fcsetzungen f\u00fcr die nachfolgende Master-Stufe erf\u00fcllen. fung Art. 3bis. 1Die Pr\u00fcfungen werden ausschliesslich in der Unterrichts- Unterrichts- und sprache der Lehrveranstaltung abgenommen. Pr\u00fcfungssprache 2Der Senatsausschuss erl\u00e4sst Ausf\u00fchrungsbestimmungen \u00fcber die Unterrichts- und Pr\u00fcfungssprache.",
+          "score": 0.6396,
+          "fingerprint": "ahrendasdisziplinarrechtunddenrechtsschutzart21inderbachelorausbildungwerdenfachlichesowiezweckdesstu\u00fcberfachlichekompetenzenvermitteltundf\u00e4higkeitengef\u00f6rdertdiediumsadiestudierendenaufeinesp\u00e4tere\u00fcbernahmevonverantwortunginberufstaatundgesellschaftvorbereitenbvoraussetzungf\u00fcrdasstudiumaufdermasterstufesindart31diepr\u00fcfungweistnachobdiestudierendendievorauszweckderpr\u00fcsetzungenf\u00fcrdienachfolgendemasterstufeerf\u00fcllenfungart3bis1diepr\u00fcfungenwerdenausschliesslichinderunterrichtsunterrichtsundsprachederlehrveranstaltungabgenommenpr\u00fcfungssprache2dersenatsausschusserl\u00e4sstausf\u00fchrungsbestimmungen\u00fcberdieunterrichtsundpr\u00fcfungssprache"
+        },
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 8,
+          "chunk_index": 0,
+          "text": "IX. Organisation Art. 30. 1Alle Pr\u00fcfungsteile (zentrale und dezentrale) sind in dem Pr\u00fcfungstermine Semester zu absolvieren, in denen die Veranstaltung durchgef\u00fchrt wur- a) ordentliche de.\n2Eine Seminararbeit kann auch w\u00e4hrend der vorlesungsfreien Zeit vor oder nach der betreffenden Vorlesungszeit verfasst werden.\n3Die Studienordnung kann Ausnahmen vorsehen.\nArt. 31. 1Studierende, die aus unvorhergesehenen Gr\u00fcnden wie b) ausserorKrankheit oder Unfall verhindert sind, einen ordentlichen Pr\u00fcfungstermin dentliche wahrzunehmen, haben Anspruch auf einen ausserordentlichen Pr\u00fcfungstermin.\n2Dabei kann die f\u00fcr den ordentlichen Termin geltende Pr\u00fcfungsform ge\u00e4ndert werden.\nArt 32.",
+          "score": 0.6201,
+          "fingerprint": "ixorganisationart301allepr\u00fcfungsteilezentraleunddezentralesindindempr\u00fcfungsterminesemesterzuabsolvierenindenendieveranstaltungdurchgef\u00fchrtwuraordentlichede2eineseminararbeitkannauchw\u00e4hrenddervorlesungsfreienzeitvorodernachderbetreffendenvorlesungszeitverfasstwerden3diestudienordnungkannausnahmenvorsehenart311studierendedieausunvorhergesehenengr\u00fcndenwiebausserorkrankheitoderunfallverhindertsindeinenordentlichenpr\u00fcfungstermindentlichewahrzunehmenhabenanspruchaufeinenausserordentlichenpr\u00fcfungstermin2dabeikanndief\u00fcrdenordentlichentermingeltendepr\u00fcfungsformge\u00e4ndertwerdenart32"
+        },
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 4,
+          "chunk_index": 2,
+          "text": "achelor-Arbeit dium oder aus dem Kontextstudium stammen.\nArt. 19. 1Die Studienordnung regelt die geeigneten Pr\u00fcfungsfor- Pr\u00fcfungsformen men.\nV. Bewertung der Pr\u00fcfung Art. 20. 1Die Ergebnisse der Pr\u00fcfungsteile werden mit folgenden Noten Noten bewertet: 6.0 = herausragend 5.5 = sehr gut 5.0 = gut 4.5 = befriedigend 4.0 = gen\u00fcgend 3.5 = mangelhaft 3.0 = schlecht 2.5 = schlecht bis sehr schlecht 2.0 = sehr schlecht 1.5 = sehr schlecht bis unbrauchbar 1.0 = unbrauchbar 2F\u00fcr die Bachelor-Arbeit k\u00f6nnen Viertelnoten vergeben werden.\n3Sehr gute und hervorragende Bachelor-Arbeiten (Noten 5.75 bis 6) sind besonders zu begr\u00fcnden.\n4Eine Note unter 4.0 ist eine ungen\u00fcgende Note.\n5Ein nicht abgelegter Pr\u00fcfungsteil wird mit der Note 1.0 bewertet.\n4",
+          "score": 0.62,
+          "fingerprint": "achelorarbeitdiumoderausdemkontextstudiumstammenart191diestudienordnungregeltdiegeeignetenpr\u00fcfungsforpr\u00fcfungsformenmenvbewertungderpr\u00fcfungart201dieergebnissederpr\u00fcfungsteilewerdenmitfolgendennotennotenbewertet60herausragend55sehrgut50gut45befriedigend40gen\u00fcgend35mangelhaft30schlecht25schlechtbissehrschlecht20sehrschlecht15sehrschlechtbisunbrauchbar10unbrauchbar2f\u00fcrdiebachelorarbeitk\u00f6nnenviertelnotenvergebenwerden3sehrguteundhervorragendebachelorarbeitennoten575bis6sindbesonderszubegr\u00fcnden4einenoteunter40isteineungen\u00fcgendenote5einnichtabgelegterpr\u00fcfungsteilwirdmitdernote10bewertet4"
+        },
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 6,
+          "chunk_index": 0,
+          "text": "arbeiten. Externe Sprachnachweise, Campus Credits und Praxis Credits werden nicht zu Kreditnotenpunkten gewichtet.\nArt. 22. 1Minus-Kreditnotenpunkte stellen die Differenz zwischen Minusder Note 4 und einer ungen\u00fcgenden Note dar, gewichtet mit den Credits Kreditnotenpunkte des Pr\u00fcfungsteils, in welchem die ungen\u00fcgende Note erzielt wurde.\nArt. 23. 1Die Pr\u00fcfung ist im gew\u00e4hlten Studienschwerpunkt be- Pr\u00fcfungserfolg standen, wenn a) die 120 Credits nach Art. 11 ff.",
+          "score": 0.6148,
+          "fingerprint": "arbeitenexternesprachnachweisecampuscreditsundpraxiscreditswerdennichtzukreditnotenpunktengewichtetart221minuskreditnotenpunktestellendiedifferenzzwischenminusdernote4undeinerungen\u00fcgendennotedargewichtetmitdencreditskreditnotenpunktedespr\u00fcfungsteilsinwelchemdieungen\u00fcgendenoteerzieltwurdeart231diepr\u00fcfungistimgew\u00e4hltenstudienschwerpunktbepr\u00fcfungserfolgstandenwennadie120creditsnachart11ff"
+        }
+      ],
+      "citations": [
+        "Pru\u0308fungsordnung.pdf, p.5",
+        "Pru\u0308fungsordnung.pdf, p.9",
+        "Pru\u0308fungsordnung.pdf, p.8",
+        "Pru\u0308fungsordnung.pdf, p.1",
+        "Pru\u0308fungsordnung.pdf, p.4",
+        "Pru\u0308fungsordnung.pdf, p.6"
+      ],
+      "metadata": {
+        "retrieval_top_k": 10,
+        "score_threshold": 0.2,
+        "context_chars": 7130,
+        "context_chunks_used": 10,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 3610,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.2,
+        "query_normalized": null,
+        "chunk_size": 800,
+        "chunk_overlap": 150,
+        "session_id": "session_242394cb06a1",
+        "collection": "user_uploads"
+      }
+    }
+  },
+  {
+    "id": "4071cb3b-3ed3-4b80-9793-fea7637e9714",
+    "question": "What is a RAG?",
+    "collection": "user_uploads",
+    "session_id": "session_74f37ca55352",
+    "created_at": "2026-05-21T15:13:38",
+    "rag_result": {
+      "question": "What is a RAG?",
+      "answer": "A RAG refers to a model known as \"Retrieval-Augmented Generation.\" It combines the generation capabilities of traditional models with the performance benefits of retrieval-based approaches. Specifically, RAG can generate correct answers even when the correct answer is not present in any retrieved document, achieving notable accuracy in various tasks, including open-domain question answering [source p.6][source p.10]. \n\nThere are two main variants of RAG mentioned:\n- RAG-Token\n- RAG-Sequence\n\nThese variants differ in their approach to generating responses and retrieving information [source p.3][source p.8].",
+      "contexts": [
+        {
+          "source": "2005.11401v4.pdf",
+          "page": 6,
+          "chunk_index": 1,
+          "text": "45.5 50.0 RAG-Tok. 17.3 22.2 40.1 41.5 72.5 89.5 RAG-Seq. 44.5 56.8/68.0 45.2 52.2 RAG-Seq. 14.7 21.4 40.8 44.2 tomoreeffectivemarginalizationoverdocuments. Furthermore,RAGcangeneratecorrectanswers evenwhenthecorrectanswerisnotinanyretrieveddocument,achieving11.8%accuracyinsuch casesforNQ,whereanextractivemodelwouldscore0%.\n4.2 AbstractiveQuestionAnswering AsshowninTable2,RAG-SequenceoutperformsBARTonOpenMS-MARCONLGby2.6Bleu points and 2.6 Rouge-Lpoints. RAG approaches state-of-the-art model performance, which is impressivegiventhat(i)thosemodelsaccessgoldpassageswithspecificinformationrequiredto generatethereferenceanswer,(ii)manyquestionsareunanswerablewithoutthegoldpassages,and (iii)notallquestionsareanswerablefromWikipediaalone. Table3showssomegeneratedanswers fromourmodels.",
+          "score": 0.6003,
+          "fingerprint": "455500ragtok173222401415725895ragseq445568680452522ragseq147214408442tomoreeffectivemarginalizationoverdocumentsfurthermoreragcangeneratecorrectanswersevenwhenthecorrectanswerisnotinanyretrieveddocumentachieving118accuracyinsuchcasesfornqwhereanextractivemodelwouldscore042abstractivequestionansweringasshownintable2ragsequenceoutperformsbartonopenmsmarconlgby26bleupointsand26rougelpointsragapproachesstateoftheartmodelperformancewhichisimpressivegiventhatithosemodelsaccessgoldpassageswithspecificinformationrequiredtogeneratethereferenceansweriimanyquestionsareunanswerablewithoutthegoldpassagesandiiinotallquestionsareanswerablefromwikipediaalonetable3showssomegeneratedanswersfromourmodels"
+        },
+        {
+          "source": "2005.11401v4.pdf",
+          "page": 2,
+          "chunk_index": 6,
+          "text": "naqueryxand(ii)ageneratorp (y |x,z,y )parametrized \u03b8 i 1:i\u22121 1Code to run experiments with RAG has been open-sourced as part of the HuggingFace TransformersLibrary[66]andcanbefoundathttps://github.com/huggingface/transformers/blob/master/ examples/rag/.AninteractivedemoofRAGmodelscanbefoundathttps://huggingface.co/rag/ 2",
+          "score": 0.5812,
+          "fingerprint": "naqueryxandiiageneratorpyxzyparametrized\u03b8i1i11codetorunexperimentswithraghasbeenopensourcedaspartofthehuggingfacetransformerslibrary66andcanbefoundathttpsgithubcomhuggingfacetransformersblobmasterexamplesraganinteractivedemoofragmodelscanbefoundathttpshuggingfacecorag2"
+        },
+        {
+          "source": "2005.11401v4.pdf",
+          "page": 8,
+          "chunk_index": 1,
+          "text": "1 19.5 56.5 46.9 RAG-Token-Frozen 37.8 50.1 37.1 51.1 16.7 21.7 55.9 49.4 72.9 89.4 RAG-Sequence-Frozen 41.2 52.1 41.8 52.6 11.8 19.6 56.7 47.3 RAG-Token 43.5 54.8 46.5 51.9 17.9 22.6 56.2 49.4 74.5 90.6 RAG-Sequence 44.0 55.8 44.9 53.4 15.3 21.5 57.2 47.5 betweenthesedatesanduseatemplate\u201cWhois{position}?\u201d (e.g. \u201cWhoisthePresidentofPeru?\u201d) toqueryourNQRAGmodelwitheachindex. RAGanswers70%correctlyusingthe2016indexfor 2016worldleadersand68%usingthe2018indexfor2018worldleaders. Accuracywithmismatched indicesislow(12%withthe2018indexand2016leaders,4%withthe2016indexand2018leaders).\nThisshowswecanupdateRAG\u2019sworldknowledgebysimplyreplacingitsnon-parametricmemory.",
+          "score": 0.5809,
+          "fingerprint": "1195565469ragtokenfrozen378501371511167217559494729894ragsequencefrozen412521418526118196567473ragtoken435548465519179226562494745906ragsequence440558449534153215572475betweenthesedatesanduseatemplatewhoispositionegwhoisthepresidentofperutoqueryournqragmodelwitheachindexraganswers70correctlyusingthe2016indexfor2016worldleadersand68usingthe2018indexfor2018worldleadersaccuracywithmismatchedindicesislow12withthe2018indexand2016leaders4withthe2016indexand2018leadersthisshowswecanupdateragsworldknowledgebysimplyreplacingitsnonparametricmemory"
+        },
+        {
+          "source": "2005.11401v4.pdf",
+          "page": 7,
+          "chunk_index": 1,
+          "text": "sgeneratemorespecificandfactuallyaccurate responses. \u2018?\u2019 indicatesfactuallyincorrectresponses,*indicatespartiallycorrectresponses.\nTask Input Model Generation BART ?Themiddleearisthepartoftheearbetweenthemiddleearandthenose.\ndefinemiddle RAG-T Themiddleearistheportionoftheearinternaltotheeardrum.\near MS- RAG-S Themiddleearincludesthetympaniccavityandthethreeossicles.\nMARCO whatcurrency BART ThecurrencyneededinScotlandisPoundsterling.\nneededin RAG-T PoundisthecurrencyneededinScotland.\nscotland RAG-S ThecurrencyneededinScotlandisthepoundsterling.\nBART ?ThisstatehasthelargestnumberofcountiesintheU.S.",
+          "score": 0.5789,
+          "fingerprint": "sgeneratemorespecificandfactuallyaccurateresponsesindicatesfactuallyincorrectresponsesindicatespartiallycorrectresponsestaskinputmodelgenerationbartthemiddleearisthepartoftheearbetweenthemiddleearandthenosedefinemiddleragtthemiddleearistheportionoftheearinternaltotheeardrumearmsragsthemiddleearincludesthetympaniccavityandthethreeossiclesmarcowhatcurrencybartthecurrencyneededinscotlandispoundsterlingneededinragtpoundisthecurrencyneededinscotlandscotlandragsthecurrencyneededinscotlandisthepoundsterlingbartthisstatehasthelargestnumberofcountiesintheus"
+        },
+        {
+          "source": "2005.11401v4.pdf",
+          "page": 6,
+          "chunk_index": 5,
+          "text": "ricmemoriesworktogether\u2014thenon-parametriccomponenthelps toguidethegeneration,drawingoutspecificknowledgestoredintheparametricmemory.\n4.4 FactVerification Table 2 shows our results on FEVER. For 3-way classification, RAG scores are within 4.3% of state-of-the-artmodels,whicharecomplexpipelinesystemswithdomain-specificarchitecturesand substantialengineering,trainedusingintermediateretrievalsupervision,whichRAGdoesnotrequire.\n6",
+          "score": 0.5729,
+          "fingerprint": "ricmemoriesworktogetherthenonparametriccomponenthelpstoguidethegenerationdrawingoutspecificknowledgestoredintheparametricmemory44factverificationtable2showsourresultsonfeverfor3wayclassificationragscoresarewithin43ofstateoftheartmodelswhicharecomplexpipelinesystemswithdomainspecificarchitecturesandsubstantialengineeringtrainedusingintermediateretrievalsupervisionwhichragdoesnotrequire6"
+        },
+        {
+          "source": "2005.11401v4.pdf",
+          "page": 7,
+          "chunk_index": 3,
+          "text": "tsannotatedasgold evidenceinFEVER.Wecalculatetheoverlapinarticletitlesbetweenthetopkdocumentsretrieved byRAGandgoldevidenceannotations. Wefindthatthetopretrieveddocumentisfromagoldarticle in71%ofcases,andagoldarticleispresentinthetop10retrievedarticlesin90%ofcases.\n4.5 AdditionalResults Generation Diversity Section 4.3 shows that RAG models are more factual and specific than BARTforJeopardyquestiongeneration. Followingrecentworkondiversity-promotingdecoding [33,59,39],wealsoinvestigategenerationdiversitybycalculatingtheratioofdistinctngramsto totalngramsgeneratedbydifferentmodels. Table5showsthatRAG-Sequence\u2019sgenerationsare morediversethanRAG-Token\u2019s,andbotharesignificantlymorediversethanBARTwithoutneeding anydiversity-promotingdecoding.",
+          "score": 0.5713,
+          "fingerprint": "tsannotatedasgoldevidenceinfeverwecalculatetheoverlapinarticletitlesbetweenthetopkdocumentsretrievedbyragandgoldevidenceannotationswefindthatthetopretrieveddocumentisfromagoldarticlein71ofcasesandagoldarticleispresentinthetop10retrievedarticlesin90ofcases45additionalresultsgenerationdiversitysection43showsthatragmodelsaremorefactualandspecificthanbartforjeopardyquestiongenerationfollowingrecentworkondiversitypromotingdecoding335939wealsoinvestigategenerationdiversitybycalculatingtheratioofdistinctngramstototalngramsgeneratedbydifferentmodelstable5showsthatragsequencesgenerationsaremorediversethanragtokensandbotharesignificantlymorediversethanbartwithoutneedinganydiversitypromotingdecoding"
+        },
+        {
+          "source": "2005.11401v4.pdf",
+          "page": 7,
+          "chunk_index": 0,
+          "text": "Document1:hisworksareconsideredclassicsofAmerican Doc1 literature...Hiswartimeexperiencesformedthebasisforhisnovel Doc2 \u201dAFarewelltoArms\u201d(1929)...\nDoc3 Document2:...artistsofthe1920s\u201dLostGeneration\u201dexpatriate Doc4 community.Hisdebutnovel,\u201dTheSunAlsoRises\u201d,waspublished in1926. Doc5 B OS\u201d The Sun AlsoR ises\u201disa novelby this authorof\u201dA Fare wellto Ar ms\u201d Figure2: RAG-Tokendocumentposteriorp(z |x,y ,y )foreachgeneratedtokenforinput\u201cHemi i \u2212i ingway\"forJeopardygenerationwith5retrieveddocuments. Theposteriorfordocument1ishigh whengenerating\u201cAFarewelltoArms\"andfordocument2whengenerating\u201cTheSunAlsoRises\".\nTable3: Examplesfromgenerationtasks. RAGmodelsgeneratemorespecificandfactuallyaccurate responses. \u2018?\u2019 indicatesfactuallyincorrectresponses,*indicatespartiallycorrectresponses.",
+          "score": 0.5534,
+          "fingerprint": "document1hisworksareconsideredclassicsofamericandoc1literaturehiswartimeexperiencesformedthebasisforhisnoveldoc2afarewelltoarms1929doc3document2artistsofthe1920slostgenerationexpatriatedoc4communityhisdebutnovelthesunalsoriseswaspublishedin1926doc5bosthesunalsorisesisanovelbythisauthorofafarewelltoarmsfigure2ragtokendocumentposteriorpzxyyforeachgeneratedtokenforinputhemiiiingwayforjeopardygenerationwith5retrieveddocumentstheposteriorfordocument1ishighwhengeneratingafarewelltoarmsandfordocument2whengeneratingthesunalsorisestable3examplesfromgenerationtasksragmodelsgeneratemorespecificandfactuallyaccurateresponsesindicatesfactuallyincorrectresponsesindicatespartiallycorrectresponses"
+        },
+        {
+          "source": "2005.11401v4.pdf",
+          "page": 7,
+          "chunk_index": 2,
+          "text": "enamedforaU.S.president Question RAG-S It\u2019sthestatewhereyou\u2019llfindMountRainierNationalPark Gener BART *ThisepicpoembyDanteisdividedinto3parts:theInferno,thePurgatorio&thePurgatorio -ation TheDivine RAG-T Dante\u2019s\"Inferno\"isthefirstpartofthisepicpoem Comedy RAG-S This14thcenturyworkisdividedinto3sections:\"Inferno\",\"Purgatorio\"&\"Paradiso\" For2-wayclassification,wecompareagainstThorneandVlachos[57],whotrainRoBERTa[35] toclassifytheclaimastrueorfalsegiventhegoldevidencesentence. RAGachievesanaccuracy within2.7%ofthismodel,despitebeingsuppliedwithonlytheclaimandretrievingitsownevidence.\nWealsoanalyzewhetherdocumentsretrievedbyRAGcorrespondtodocumentsannotatedasgold evidenceinFEVER.Wecalculatetheoverlapinarticletitlesbetweenthetopkdocumentsretrieved byRAGandgoldevidenceannotations.",
+          "score": 0.5476,
+          "fingerprint": "enamedforauspresidentquestionragsitsthestatewhereyoullfindmountrainiernationalparkgenerbartthisepicpoembydanteisdividedinto3partstheinfernothepurgatoriothepurgatorioationthedivineragtdantesinfernoisthefirstpartofthisepicpoemcomedyragsthis14thcenturyworkisdividedinto3sectionsinfernopurgatorioparadisofor2wayclassificationwecompareagainstthorneandvlachos57whotrainroberta35toclassifytheclaimastrueorfalsegiventhegoldevidencesentenceragachievesanaccuracywithin27ofthismodeldespitebeingsuppliedwithonlytheclaimandretrievingitsownevidencewealsoanalyzewhetherdocumentsretrievedbyragcorrespondtodocumentsannotatedasgoldevidenceinfeverwecalculatetheoverlapinarticletitlesbetweenthetopkdocumentsretrievedbyragandgoldevidenceannotations"
+        },
+        {
+          "source": "2005.11401v4.pdf",
+          "page": 8,
+          "chunk_index": 3,
+          "text": "etrievedDocs hctaMtcaxEQN 80 70 60 50 RAG-Tok RAG-Seq 40 10 20 30 40 50 KRetrievedDocs K@llaceRrewsnAQN 56 54 52 RAG-Tok RAG-Seq 50 FixedDPR BM25 48 10 20 30 40 50 KRetrievedDocs erocsL-eguoR/1-uelB RAG-TokR-L RAG-TokB-1 RAG-SeqR-L RAG-SeqB-1 Figure3: Left: NQperformanceasmoredocumentsareretrieved. Center: RetrievalrecallperformanceinNQ.Right: MS-MARCOBleu-1andRouge-Lasmoredocumentsareretrieved.\n5 RelatedWork Single-TaskRetrieval Priorworkhasshownthatretrievalimprovesperformanceacrossavarietyof NLPtaskswhenconsideredinisolation. Suchtasksincludeopen-domainquestionanswering[5,29], fact checking [56], fact completion [48], long-form question answering [12], Wikipedia article generation [36], dialogue [41, 65, 9, 13], translation [17], and language modeling [19, 27].",
+          "score": 0.5433,
+          "fingerprint": "etrieveddocshctamtcaxeqn80706050ragtokragseq401020304050kretrieveddocskllacerrewsnaqn565452ragtokragseq50fixeddprbm25481020304050kretrieveddocserocsleguor1uelbragtokrlragtokb1ragseqrlragseqb1figure3leftnqperformanceasmoredocumentsareretrievedcenterretrievalrecallperformanceinnqrightmsmarcobleu1androugelasmoredocumentsareretrieved5relatedworksingletaskretrievalpriorworkhasshownthatretrievalimprovesperformanceacrossavarietyofnlptaskswhenconsideredinisolationsuchtasksincludeopendomainquestionanswering529factchecking56factcompletion48longformquestionanswering12wikipediaarticlegeneration36dialogue4165913translation17andlanguagemodeling1927"
+        },
+        {
+          "source": "2005.11401v4.pdf",
+          "page": 5,
+          "chunk_index": 4,
+          "text": "estoFEVER,wedonotusesupervisionon retrievedevidence. Inmanyreal-worldapplications,retrievalsupervisionsignalsaren\u2019tavailable,and modelsthatdonotrequiresuchsupervisionwillbeapplicabletoawiderrangeoftasks. Weexplore twovariants: thestandard3-wayclassificationtask(supports/refutes/notenoughinfo)andthe2-way (supports/refutes)taskstudiedinThorneandVlachos[57]. Inbothcaseswereportlabelaccuracy.\n4 Results 4.1 Open-domainQuestionAnswering Table 1 shows results for RAG along with state-of-the-art models. On all four open-domain QA tasks,RAGsetsanewstateoftheart(onlyontheT5-comparablesplitforTQA).RAGcombines thegenerationflexibilityofthe\u201cclosed-book\u201d(parametriconly)approachesandtheperformanceof \"open-book\"retrieval-basedapproaches.",
+          "score": 0.5335,
+          "fingerprint": "estofeverwedonotusesupervisiononretrievedevidenceinmanyrealworldapplicationsretrievalsupervisionsignalsarentavailableandmodelsthatdonotrequiresuchsupervisionwillbeapplicabletoawiderrangeoftasksweexploretwovariantsthestandard3wayclassificationtasksupportsrefutesnotenoughinfoandthe2waysupportsrefutestaskstudiedinthorneandvlachos57inbothcaseswereportlabelaccuracy4results41opendomainquestionansweringtable1showsresultsforragalongwithstateoftheartmodelsonallfouropendomainqatasksragsetsanewstateoftheartonlyonthet5comparablesplitfortqaragcombinesthegenerationflexibilityoftheclosedbookparametriconlyapproachesandtheperformanceofopenbookretrievalbasedapproaches"
+        }
+      ],
+      "citations": [
+        "2005.11401v4.pdf, p.6",
+        "2005.11401v4.pdf, p.2",
+        "2005.11401v4.pdf, p.8",
+        "2005.11401v4.pdf, p.7",
+        "2005.11401v4.pdf, p.5"
+      ],
+      "metadata": {
+        "retrieval_top_k": 10,
+        "score_threshold": 0.2,
+        "context_chars": 7136,
+        "context_chunks_used": 10,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 5715,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.2,
+        "query_normalized": null,
+        "chunk_size": 800,
+        "chunk_overlap": 150,
+        "session_id": "session_74f37ca55352",
+        "collection": "user_uploads"
+      }
+    }
+  },
+  {
+    "id": "78845fd2-3567-4625-9c1a-0c72b9d4e2c9",
+    "question": "Whats the eu councils favourite color?",
+    "collection": "user_uploads",
+    "session_id": "session_27a36c67e297",
+    "created_at": "2026-05-21T14:55:56",
+    "rag_result": {
+      "question": "Whats the eu councils favourite color?",
+      "answer": "The provided context does not contain any information regarding the favorite color of the EU Council. Therefore, I cannot provide an answer to that question.",
+      "contexts": [
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 125,
+          "chunk_index": 2,
+          "text": "the Council and Commission Regulations (EC) No 631/2009, (EU) No 406/2010, (EU) No 672/2010, (EU) No 1003/2010, (EU) No 1005/2010, (EU) No 1008/2010, (EU) No 1009/2010, (EU) No 19/2011, (EU) No 109/2011, (EU) No 458/2011, (EU) No 65/2012, (EU) No 130/2012, (EU) No 347/2012, (EU) No 351/2012, (EU) No 1230/2012 and (EU) 2015/166 (OJ L 325, 16.12.2019, p. 1); 20.",
+          "score": 0.6073,
+          "fingerprint": "thecouncilandcommissionregulationsecno6312009euno4062010euno6722010euno10032010euno10052010euno10082010euno10092010euno192011euno1092011euno4582011euno652012euno1302012euno3472012euno3512012euno12302012andeu2015166ojl32516122019p120"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 14,
+          "chunk_index": 8,
+          "text": "tions (EC) No 78/2009, (EC) No 79/2009 and (EC) No 661/2009 of the European Parliament and of the Council and Commission Regulations (EC) No 631/2009, (EU) No 406/2010, (EU) No 672/2010, (EU) No 1003/2010, (EU) No 1005/2010, (EU) No 1008/2010, (EU) No 1009/2010, (EU) No 19/2011, (EU) No 109/2011, (EU) No 458/2011, (EU) No 65/2012, (EU) No 130/2012, (EU) No 347/2012, (EU) No 351/2012, (EU) No 1230/2012 and (EU) 2015/166 (OJ L 325, 16.12.2019, p. 1).\n14/144 ELI: http://data.europa.eu/eli/reg/2024/1689/oj",
+          "score": 0.5989,
+          "fingerprint": "tionsecno782009ecno792009andecno6612009oftheeuropeanparliamentandofthecouncilandcommissionregulationsecno6312009euno4062010euno6722010euno10032010euno10052010euno10082010euno10092010euno192011euno1092011euno4582011euno652012euno1302012euno3472012euno3512012euno12302012andeu2015166ojl32516122019p114144elihttpdataeuropaeuelireg20241689oj"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 42,
+          "chunk_index": 8,
+          "text": "the Council and Directive (EU) 2020/1828 of the European Parliament and the Council, and repealing Directive 2001/95/EC of the European Parliament and of the Council and Council Directive 87/357/EEC (OJ L 135, 23.5.2023, p. 1).\n42/144 ELI: http://data.europa.eu/eli/reg/2024/1689/oj",
+          "score": 0.5946,
+          "fingerprint": "thecouncilanddirectiveeu20201828oftheeuropeanparliamentandthecouncilandrepealingdirective200195ecoftheeuropeanparliamentandofthecouncilandcouncildirective87357eecojl1352352023p142144elihttpdataeuropaeuelireg20241689oj"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 1,
+          "chunk_index": 5,
+          "text": "m obligations for operators and (1) OJ C 517, 22.12.2021, p. 56.\n(2) OJ C 115, 11.3.2022, p. 5.\n(3) OJ C 97, 28.2.2022, p. 60.\n(4) Position of the European Parliament of 13 March 2024 (not yet published in the Official Journal) and decision of the Council of 21 May 2024.\nELI: http://data.europa.eu/eli/reg/2024/1689/oj 1/144",
+          "score": 0.5942,
+          "fingerprint": "mobligationsforoperatorsand1ojc51722122021p562ojc1151132022p53ojc972822022p604positionoftheeuropeanparliamentof13march2024notyetpublishedintheofficialjournalanddecisionofthecouncilof21may2024elihttpdataeuropaeuelireg20241689oj1144"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 14,
+          "chunk_index": 7,
+          "text": "ment and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91 (OJ L 212, 22.8.2018, p. 1).",
+          "score": 0.5846,
+          "fingerprint": "mentandofthecouncilandrepealingregulationsecno5522004andecno2162008oftheeuropeanparliamentandofthecouncilandcouncilregulationeecno392291ojl2122282018p1"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 139,
+          "chunk_index": 1,
+          "text": "ment, and amending and repealing Regulation (EC) No 1987/2006 (OJ L 312, 7.12.2018, p. 14).\n(c) Regulation (EU) 2018/1862 of the European Parliament and of the Council of 28 November 2018 on the establishment, operation and use of the Schengen Information System (SIS) in the field of police cooperation and judicial cooperation in criminal matters, amending and repealing Council Decision 2007/533/JHA, and repealing Regulation (EC) No 1986/2006 of the European Parliament and of the Council and Commission Decision 2010/261/EU (OJ L 312, 7.12.2018, p. 56).\n2.",
+          "score": 0.5829,
+          "fingerprint": "mentandamendingandrepealingregulationecno19872006ojl3127122018p14cregulationeu20181862oftheeuropeanparliamentandofthecouncilof28november2018ontheestablishmentoperationanduseoftheschengeninformationsystemsisinthefieldofpolicecooperationandjudicialcooperationincriminalmattersamendingandrepealingcouncildecision2007533jhaandrepealingregulationecno19862006oftheeuropeanparliamentandofthecouncilandcommissiondecision2010261euojl3127122018p562"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 43,
+          "chunk_index": 8,
+          "text": "ember States of the Commission\u2019s exercise of implementing powers (OJ L 55, 28.2.2011, p. 13).\nELI: http://data.europa.eu/eli/reg/2024/1689/oj 43/144",
+          "score": 0.5829,
+          "fingerprint": "emberstatesofthecommissionsexerciseofimplementingpowersojl552822011p13elihttpdataeuropaeuelireg20241689oj43144"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 12,
+          "chunk_index": 6,
+          "text": "clarified in the Commission notice \u2018The \u201cBlue Guide\u201d on the implementation of EU product rules 2022\u2019 (20), the general rule is that more than one legal act of Union harmonisation legislation, such as Regulations (EU) 2017/745 (21) and (EU) 2017/746 (22) of the European Parliament and of the Council or Directive 2006/42/EC of the European Parliament and of the Council (23), may be applicable to one product, since the making available or putting into service can take (20) OJ C 247, 29.6.2022, p. 1.\n(21) Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC (OJ L 117, 5.5.2017, p. 1).",
+          "score": 0.5804,
+          "fingerprint": "clarifiedinthecommissionnoticetheblueguideontheimplementationofeuproductrules202220thegeneralruleisthatmorethanonelegalactofunionharmonisationlegislationsuchasregulationseu201774521andeu201774622oftheeuropeanparliamentandofthecouncilordirective200642ecoftheeuropeanparliamentandofthecouncil23maybeapplicabletooneproductsincethemakingavailableorputtingintoservicecantake20ojc2472962022p121regulationeu2017745oftheeuropeanparliamentandofthecouncilof5april2017onmedicaldevicesamendingdirective200183ecregulationecno1782002andregulationecno12232009andrepealingcouncildirectives90385eecand9342eecojl117552017p1"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 4,
+          "chunk_index": 8,
+          "text": "pean Parliament and of the Council of 19 October 2022 on a Single Market For Digital Services and amending Directive 2000/31/EC (Digital Services Act) (OJ L 277, 27.10.2022, p. 1).\n4/144 ELI: http://data.europa.eu/eli/reg/2024/1689/oj",
+          "score": 0.58,
+          "fingerprint": "peanparliamentandofthecouncilof19october2022onasinglemarketfordigitalservicesandamendingdirective200031ecdigitalservicesactojl27727102022p14144elihttpdataeuropaeuelireg20241689oj"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 18,
+          "chunk_index": 8,
+          "text": "2009 of the European Parliament and of the Council of 13 July 2009 establishing a Community Code on Visas (Visa Code) (OJ L 243, 15.9.2009, p. 1).\n(33) Directive 2013/32/EU of the European Parliament and of the Council of 26 June 2013 on common procedures for granting and withdrawing international protection (OJ L 180, 29.6.2013, p. 60).\n(34) Regulation (EU) 2024/900 of the European parliament and of the Council of 13 March 2024 on the transparency and targeting of political advertising (OJ L, 2024/900, 20.3.2024, ELI: http://data.europa.eu/eli/reg/2024/900/oj).\n18/144 ELI: http://data.europa.eu/eli/reg/2024/1689/oj",
+          "score": 0.5798,
+          "fingerprint": "2009oftheeuropeanparliamentandofthecouncilof13july2009establishingacommunitycodeonvisasvisacodeojl2431592009p133directive201332euoftheeuropeanparliamentandofthecouncilof26june2013oncommonproceduresforgrantingandwithdrawinginternationalprotectionojl1802962013p6034regulationeu2024900oftheeuropeanparliamentandofthecouncilof13march2024onthetransparencyandtargetingofpoliticaladvertisingojl20249002032024elihttpdataeuropaeuelireg2024900oj18144elihttpdataeuropaeuelireg20241689oj"
+        }
+      ],
+      "citations": [
+        "OJ_L_202401689_EN_TXT.pdf, p.125",
+        "OJ_L_202401689_EN_TXT.pdf, p.14",
+        "OJ_L_202401689_EN_TXT.pdf, p.42",
+        "OJ_L_202401689_EN_TXT.pdf, p.1",
+        "OJ_L_202401689_EN_TXT.pdf, p.139",
+        "OJ_L_202401689_EN_TXT.pdf, p.43",
+        "OJ_L_202401689_EN_TXT.pdf, p.12",
+        "OJ_L_202401689_EN_TXT.pdf, p.4",
+        "OJ_L_202401689_EN_TXT.pdf, p.18"
+      ],
+      "metadata": {
+        "retrieval_top_k": 10,
+        "score_threshold": 0.2,
+        "context_chars": 4647,
+        "context_chunks_used": 10,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 2086,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.2,
+        "query_normalized": null,
+        "chunk_size": 800,
+        "chunk_overlap": 200,
+        "session_id": "session_27a36c67e297",
+        "collection": "user_uploads"
+      }
+    }
+  },
+  {
+    "id": "395cb015-eb50-42dd-b89a-729256c6e54a",
+    "question": "How does an exam work",
+    "collection": "user_uploads",
+    "session_id": "session_866c21d58202",
+    "created_at": "2026-05-21T14:38:23",
+    "rag_result": {
+      "question": "How does an exam work",
+      "answer": "The examination process is outlined as follows:\n\n- **Examination Forms**: Examinations may take one of the following forms:\n  - Oral examination\n  - Written examination\n  - Written paper\n  - Practical examination [source p.6].\n\n- **Examination Modes**: The examination mode includes:\n  - Nature of examination: analog or digital\n  - Date of examination: Term Time or Inter-term Break\n  - Conduct of examination: synchronously or asynchronously\n  - Location of examination: on university premises (on campus) or off campus [source p.6].\n\n- **Digital Examinations**: Exams conducted digitally are generally on students' private devices, and students are responsible for ensuring their devices meet the examination requirements [source p.6].\n\n- **General Provisions**: \n  - Examinations assess the extent to which students achieve learning objectives [source p.5].\n  - The type of examination is specified in course and examination fact sheets, which take precedence over other information [source p.5, p.7].\n  - Students must acquire necessary aids for the examination, which must conform to specified rules [source p.6].\n\n- **Access and Grading**: Students have the right to access their examination performance, and there are provisions for grade correction in case of obvious errors [source p.12].\n\nThis summary provides a structured overview of how examinations are conducted according to the retrieved context.",
+      "contexts": [
+        {
+          "source": "examination rules english.pdf",
+          "page": 6,
+          "chunk_index": 0,
+          "text": "II.C.01 6. Examination form, aids and duration Art. 21 Possible examination forms 1 Examinations may take one of the following forms: a) oral examination; b) written examination; c) written paper; d) practical examination.\nArt. 22 Art. 22a Examination modes 1 The examination mode is composed of: a) Nature of examination: analog or digital; b) Date of examination: Term Time or Inter-term Break; c) Conduct of examination: synchronously or asynchronously; d) Location of examination: on university premises (on campus) or not on university premises (off campus).\nArt. 22b Nature of the examination 1 Exams conducted digitally are generally conducted on students' private devices.\nStudents themselves are responsible for ensuring that the private devices meet the requirements for the examinations.",
+          "score": 0.6727,
+          "fingerprint": "iic016examinationformaidsanddurationart21possibleexaminationforms1examinationsmaytakeoneofthefollowingformsaoralexaminationbwrittenexaminationcwrittenpaperdpracticalexaminationart22art22aexaminationmodes1theexaminationmodeiscomposedofanatureofexaminationanalogordigitalbdateofexaminationtermtimeorintertermbreakcconductofexaminationsynchronouslyorasynchronouslydlocationofexaminationonuniversitypremisesoncampusornotonuniversitypremisesoffcampusart22bnatureoftheexamination1examsconducteddigitallyaregenerallyconductedonstudentsprivatedevicesstudentsthemselvesareresponsibleforensuringthattheprivatedevicesmeettherequirementsfortheexaminations"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 5,
+          "chunk_index": 0,
+          "text": "II.C.01 5 The Dean of Studies publishes the changes in a legally binding fashion.10 6 Students who take the examination are deemed to have accepted the changed examination conditions.\n5. General examination provisions Art. 16 Purpose and quality of examinations 1 Examinations establish the extent to which students attain the learning objectives.\n2 The Extendend President's Board defines the quality requirements that apply to examinations and their conduct so that the purpose of the examination can be fulfilled.11 Art. 17 Conclusion and subsumption of courses 1 A course is concluded with an examination.\n2 Course Regulations may provide that the contents of several courses are subsumed in one single examination, which do not require more than 30 credits.",
+          "score": 0.667,
+          "fingerprint": "iic015thedeanofstudiespublishesthechangesinalegallybindingfashion106studentswhotaketheexaminationaredeemedtohaveacceptedthechangedexaminationconditions5generalexaminationprovisionsart16purposeandqualityofexaminations1examinationsestablishtheextenttowhichstudentsattainthelearningobjectives2theextendendpresidentsboarddefinesthequalityrequirementsthatapplytoexaminationsandtheirconductsothatthepurposeoftheexaminationcanbefulfilled11art17conclusionandsubsumptionofcourses1acourseisconcludedwithanexamination2courseregulationsmayprovidethatthecontentsofseveralcoursesaresubsumedinonesingleexaminationwhichdonotrequiremorethan30credits"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 6,
+          "chunk_index": 1,
+          "text": "on students' private devices.\nStudents themselves are responsible for ensuring that the private devices meet the requirements for the examinations.\n2 The Extendend President's Board issues regulations on data protection during examinations in the Implementation Provisions.15 Art. 23 Specification and change of examination forms 1 The type of examination shall be bindingly specified in the course and examination fact sheets.\nArt. 24 Type of examination 1 The examination type combines and concretizes the different exam modalities.\n2 Examination types may be used individually or, in a combination of partial performances, together with other examinations forms.",
+          "score": 0.6597,
+          "fingerprint": "onstudentsprivatedevicesstudentsthemselvesareresponsibleforensuringthattheprivatedevicesmeettherequirementsfortheexaminations2theextendendpresidentsboardissuesregulationsondataprotectionduringexaminationsintheimplementationprovisions15art23specificationandchangeofexaminationforms1thetypeofexaminationshallbebindinglyspecifiedinthecourseandexaminationfactsheetsart24typeofexamination1theexaminationtypecombinesandconcretizesthedifferentexammodalities2examinationtypesmaybeusedindividuallyorinacombinationofpartialperformancestogetherwithotherexaminationsforms"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 12,
+          "chunk_index": 0,
+          "text": "II.C.01 student\u2019s objectively ascertainable performance.\nArt. 42 Access to examination performance, examination minutes 1 The faculty members in charge of an examination grant students the right to access their examination performance.\n2 Written minutes are to be taken of oral examinations; presentations are exempt from this rule. Alternatively, an oral examination may be audio- or videotaped.\nArt. 43 Grade correction 1 If there are obvious errors in the way an examination has been graded, the faculty members in charge of that examination may submit a reasoned request for grade correction to the Dean of Studies.",
+          "score": 0.6504,
+          "fingerprint": "iic01studentsobjectivelyascertainableperformanceart42accesstoexaminationperformanceexaminationminutes1thefacultymembersinchargeofanexaminationgrantstudentstherighttoaccesstheirexaminationperformance2writtenminutesaretobetakenoforalexaminationspresentationsareexemptfromthisrulealternativelyanoralexaminationmaybeaudioorvideotapedart43gradecorrection1ifthereareobviouserrorsinthewayanexaminationhasbeengradedthefacultymembersinchargeofthatexaminationmaysubmitareasonedrequestforgradecorrectiontothedeanofstudies"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 6,
+          "chunk_index": 2,
+          "text": "minations forms.\n3 Examination types which evaluate students\u2019 active participation in the classroom may be used only in combination with other examination types.\nArt. 25 Aids 1 Students are responsible for acquiring the necessary aids, their operability and their conformity with rules.\n2 Only the aids specified in the course and examination fact sheets are admissible.\n3 Special aids in connection with compensation for disadvantages are reserved.\n15 Amendment pursuant to the Senate Committee Resolution from 23 June 2025; in force as from 1 August 2025 6",
+          "score": 0.6455,
+          "fingerprint": "minationsforms3examinationtypeswhichevaluatestudentsactiveparticipationintheclassroommaybeusedonlyincombinationwithotherexaminationtypesart25aids1studentsareresponsibleforacquiringthenecessaryaidstheiroperabilityandtheirconformitywithrules2onlytheaidsspecifiedinthecourseandexaminationfactsheetsareadmissible3specialaidsinconnectionwithcompensationfordisadvantagesarereserved15amendmentpursuanttothesenatecommitteeresolutionfrom23june2025inforceasfrom1august20256"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 5,
+          "chunk_index": 1,
+          "text": "e contents of several courses are subsumed in one single examination, which do not require more than 30 credits.\n3 Only courses of the same semester may be subsumed in one exam. Course Regulations may provide exceptions.\nArt. 18 Language of instruction and examination 1 As a rule, examinations are conducted in the course\u2019s language of instruction.\n2 Students are responsible for ensuring that they have a sufficient command of the language of instruction and examination.\n3 A deficient command of the language of instruction and examination precludes as a reason for lodging an appeal.\nArt. 19 Examination periods 1 The examination time shall be bindingly specified in the course and examination fact sheets.\nArt.",
+          "score": 0.6354,
+          "fingerprint": "econtentsofseveralcoursesaresubsumedinonesingleexaminationwhichdonotrequiremorethan30credits3onlycoursesofthesamesemestermaybesubsumedinoneexamcourseregulationsmayprovideexceptionsart18languageofinstructionandexamination1asaruleexaminationsareconductedinthecourseslanguageofinstruction2studentsareresponsibleforensuringthattheyhaveasufficientcommandofthelanguageofinstructionandexamination3adeficientcommandofthelanguageofinstructionandexaminationprecludesasareasonforlodginganappealart19examinationperiods1theexaminationtimeshallbebindinglyspecifiedinthecourseandexaminationfactsheetsart"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 4,
+          "chunk_index": 2,
+          "text": "urse Regulations may be delegated to the Extendend President's Board.\nArt. 15 Course and examination fact sheets 1 Course and examination information as well as the responsibility of the examination organization (centrally or decentrally organized), the form of examination, the examination time, the modes of examination, the type of grading, the type of examination and the regulations on aids are bindingly specified in the course and examination fact sheets.\n2 Course and examination fact sheets have absolute priority over any other information provided in lectures or faculty members\u2019 personal fact sheets.\n3 The information provided by course and examination fact sheets are the responsibility of the faculty members.",
+          "score": 0.6352,
+          "fingerprint": "urseregulationsmaybedelegatedtotheextendendpresidentsboardart15courseandexaminationfactsheets1courseandexaminationinformationaswellastheresponsibilityoftheexaminationorganizationcentrallyordecentrallyorganizedtheformofexaminationtheexaminationtimethemodesofexaminationthetypeofgradingthetypeofexaminationandtheregulationsonaidsarebindinglyspecifiedinthecourseandexaminationfactsheets2courseandexaminationfactsheetshaveabsolutepriorityoveranyotherinformationprovidedinlecturesorfacultymemberspersonalfactsheets3theinformationprovidedbycourseandexaminationfactsheetsaretheresponsibilityofthefacultymembers"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 3,
+          "chunk_index": 2,
+          "text": "urse independent achievements may be considered in the programmes.\nArt. 9 Teaching and learning 1 Course content is delivered through classroom teaching in lectures, exercises and seminars.\n2 Independent study provides students with the opportunity to learn on their own or in small groups, in a faculty member\u2019s responsibility, how to acquire knowledge, competencies and skills.\nArt. 10 Core Studies 1 Core Studies consist of: a) Compulsory Subjects; b) Core Electives; c) Electives.\n2 Compulsory Subjects are attended by all the students of their specific discipline, major and specialisation.\n3 Core Electives of a discipline, major and specialisation may be chosen from a limited range of subjects.\n7 Art. 73(1)(e), University Statutes.\n3",
+          "score": 0.6277,
+          "fingerprint": "urseindependentachievementsmaybeconsideredintheprogrammesart9teachingandlearning1coursecontentisdeliveredthroughclassroomteachinginlecturesexercisesandseminars2independentstudyprovidesstudentswiththeopportunitytolearnontheirownorinsmallgroupsinafacultymembersresponsibilityhowtoacquireknowledgecompetenciesandskillsart10corestudies1corestudiesconsistofacompulsorysubjectsbcoreelectivescelectives2compulsorysubjectsareattendedbyallthestudentsoftheirspecificdisciplinemajorandspecialisation3coreelectivesofadisciplinemajorandspecialisationmaybechosenfromalimitedrangeofsubjects7art731euniversitystatutes3"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 8,
+          "chunk_index": 0,
+          "text": "II.C.01 7. Registration, dates, non-appearance at examinations Art. 27 Semester enrolment, bidding and registration for examinations 1 The Dean of Studies issues instructions for: a) semester enrolment; b) bidding; c) registration for and deregistration from examinations.\nArt. 28 Scheduling 1 In matters related to studies and the assessment of student performance, all dates are fixed by the Dean of Studies.\n2 The dates for decentrally organised examinations are exempt from this.\nArt. 29 Regular and alternative examination dates and deregistration from examinations for centrally organized examinations 1 Students sit examinations in the semester in which the course has been run. Course Regulations may provide exceptions.",
+          "score": 0.6222,
+          "fingerprint": "iic017registrationdatesnonappearanceatexaminationsart27semesterenrolmentbiddingandregistrationforexaminations1thedeanofstudiesissuesinstructionsforasemesterenrolmentbbiddingcregistrationforandderegistrationfromexaminationsart28scheduling1inmattersrelatedtostudiesandtheassessmentofstudentperformancealldatesarefixedbythedeanofstudies2thedatesfordecentrallyorganisedexaminationsareexemptfromthisart29regularandalternativeexaminationdatesandderegistrationfromexaminationsforcentrallyorganizedexaminations1studentssitexaminationsinthesemesterinwhichthecoursehasbeenruncourseregulationsmayprovideexceptions"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 5,
+          "chunk_index": 2,
+          "text": "ndingly specified in the course and examination fact sheets.\nArt. 20 Organisation of examinations 1 The organisation of the examination shall be bindingly specified in the course and examination fact sheets.\n2 ...12 3 An examination is deemed to be centrally organised if it is conducted in the mid-term or in the examination block and the Dean of Studies is responsible for its organisation.13 4 An examination is deemed to be decentrally organised if the faculty member in charge of the course is responsible for it.\n5 ...14 10 Amendment pursuant to the Board of Governors Resolution of 6 December 2020; in force as from 1 January 2021.\n11 Amendment pursuant to the Senate Committee Resolution from 23 June 2025; in force as from 1 August 2025 12 Element was repealed in the previous version.",
+          "score": 0.6205,
+          "fingerprint": "ndinglyspecifiedinthecourseandexaminationfactsheetsart20organisationofexaminations1theorganisationoftheexaminationshallbebindinglyspecifiedinthecourseandexaminationfactsheets2123anexaminationisdeemedtobecentrallyorganisedifitisconductedinthemidtermorintheexaminationblockandthedeanofstudiesisresponsibleforitsorganisation134anexaminationisdeemedtobedecentrallyorganisedifthefacultymemberinchargeofthecourseisresponsibleforit51410amendmentpursuanttotheboardofgovernorsresolutionof6december2020inforceasfrom1january202111amendmentpursuanttothesenatecommitteeresolutionfrom23june2025inforceasfrom1august202512elementwasrepealedinthepreviousversion"
+        }
+      ],
+      "citations": [
+        "examination rules english.pdf, p.6",
+        "examination rules english.pdf, p.5",
+        "examination rules english.pdf, p.12",
+        "examination rules english.pdf, p.4",
+        "examination rules english.pdf, p.3",
+        "examination rules english.pdf, p.8"
+      ],
+      "metadata": {
+        "retrieval_top_k": 10,
+        "score_threshold": 0.2,
+        "context_chars": 7747,
+        "context_chunks_used": 10,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 4817,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.2,
+        "query_normalized": null,
+        "chunk_size": 800,
+        "chunk_overlap": 200,
+        "session_id": "session_866c21d58202",
+        "collection": "user_uploads"
+      }
+    }
+  },
+  {
+    "id": "4315b2bf-d1e0-46aa-a7fa-e4e1e798bfbb",
+    "question": "If a company deploys a high-risk AI system that processes personal data, which obligations come from the AI Act and which still come from the GDPR?",
+    "collection": "user_uploads",
+    "session_id": "session_27a36c67e297",
+    "created_at": "2026-05-21T14:18:20",
+    "rag_result": {
+      "question": "If a company deploys a high-risk AI system that processes personal data, which obligations come from the AI Act and which still come from the GDPR?",
+      "answer": "The obligations that arise from deploying a high-risk AI system that processes personal data are derived from both the AI Act and the GDPR. Here are the relevant obligations from each:\n\n### AI Act Obligations:\n- **Technical and Organizational Measures**: Deployers of high-risk AI systems must take appropriate technical and organizational measures to ensure compliance with the instructions for use of the systems [source p.67].\n- **Registration Obligations**: Deployers must ensure that the high-risk AI system is registered in the EU database and must not use it if it is not registered [source p.68].\n- **Data Protection Impact Assessment**: Deployers are required to use information provided under the AI Act to comply with their obligation to carry out a data protection impact assessment as per Article 35 of the GDPR [source p.68].\n- **Information to Natural Persons**: Deployers must inform natural persons about the use of the high-risk AI system, including its intended purpose and the type of decisions it makes [source p.25].\n\n### GDPR Obligations:\n- **Data Protection Impact Assessment**: Under Article 35 of the GDPR, organizations must conduct a data protection impact assessment when processing personal data that may result in a high risk to the rights and freedoms of natural persons.\n- **General Data Protection Principles**: Compliance with principles such as data minimization, purpose limitation, and ensuring data subjects' rights (e.g., right to access, right to rectification) is mandated by the GDPR.\n\n### Summary:\n- The AI Act imposes specific obligations related to the deployment and operation of high-risk AI systems, including registration and informing users.\n- The GDPR continues to govern the processing of personal data, including the requirement for data protection impact assessments and adherence to data protection principles.\n\nThe context does not provide a comprehensive list of all obligations or clarify how they interact, so further details may be necessary for a complete understanding.",
+      "contexts": [
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 67,
+          "chunk_index": 5,
+          "text": "confidential business information and trade secrets in accordance with Union and national law.\nArticle 26 Obligations of deployers of high-risk AI systems 1. Deployers of high-risk AI systems shall take appropriate technical and organisational measures to ensure they use such systems in accordance with the instructions for use accompanying the systems, pursuant to paragraphs 3 and 6.\nELI: http://data.europa.eu/eli/reg/2024/1689/oj 67/144",
+          "score": 0.8005,
+          "fingerprint": "confidentialbusinessinformationandtradesecretsinaccordancewithunionandnationallawarticle26obligationsofdeployersofhighriskaisystems1deployersofhighriskaisystemsshalltakeappropriatetechnicalandorganisationalmeasurestoensuretheyusesuchsystemsinaccordancewiththeinstructionsforuseaccompanyingthesystemspursuanttoparagraphs3and6elihttpdataeuropaeuelireg20241689oj67144"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 68,
+          "chunk_index": 5,
+          "text": "r Union institutions, bodies, offices or agencies shall comply with the registration obligations referred to in Article 49. When such deployers find that the high-risk AI system that they envisage using has not been registered in the EU database referred to in Article 71, they shall not use that system and shall inform the provider or the distributor.\n9. Where applicable, deployers of high-risk AI systems shall use the information provided under Article 13 of this Regulation to comply with their obligation to carry out a data protection impact assessment under Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680.\n10.",
+          "score": 0.7749,
+          "fingerprint": "runioninstitutionsbodiesofficesoragenciesshallcomplywiththeregistrationobligationsreferredtoinarticle49whensuchdeployersfindthatthehighriskaisystemthattheyenvisageusinghasnotbeenregisteredintheeudatabasereferredtoinarticle71theyshallnotusethatsystemandshallinformtheproviderorthedistributor9whereapplicabledeployersofhighriskaisystemsshallusetheinformationprovidedunderarticle13ofthisregulationtocomplywiththeirobligationtocarryoutadataprotectionimpactassessmentunderarticle35ofregulationeu2016679orarticle27ofdirectiveeu201668010"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 62,
+          "chunk_index": 0,
+          "text": "EN OJ L, 12.7.2024 SECTION 3 Obligations of providers and deployers of high-risk AI systems and other parties Article 16 Obligations of providers of high-risk AI systems Providers of high-risk AI systems shall: (a) ensure that their high-risk AI systems are compliant with the requirements set out in Section 2; (b) indicate on the high-risk AI system or, where that is not possible, on its packaging or its accompanying documentation, as applicable, their name, registered trade name or registered trade mark, the address at which they can be contacted; (c) have a quality management system in place which complies with Article 17; (d) keep the documentation referred to in Article 18; (e) when under their control, keep the logs automatically generated by their high-risk AI systems as referred to",
+          "score": 0.7638,
+          "fingerprint": "enojl1272024section3obligationsofprovidersanddeployersofhighriskaisystemsandotherpartiesarticle16obligationsofprovidersofhighriskaisystemsprovidersofhighriskaisystemsshallaensurethattheirhighriskaisystemsarecompliantwiththerequirementssetoutinsection2bindicateonthehighriskaisystemorwherethatisnotpossibleonitspackagingoritsaccompanyingdocumentationasapplicabletheirnameregisteredtradenameorregisteredtrademarktheaddressatwhichtheycanbecontactedchaveaqualitymanagementsysteminplacewhichcomplieswitharticle17dkeepthedocumentationreferredtoinarticle18ewhenundertheircontrolkeepthelogsautomaticallygeneratedbytheirhighriskaisystemsasreferredto"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 25,
+          "chunk_index": 1,
+          "text": "heir representatives on the planned deployment of high-risk AI systems at the workplace where the conditions for those information or information and consultation obligations in other legal instruments are not fulfilled. Moreover, such information right is ancillary and necessary to the objective of protecting fundamental rights that underlies this Regulation. Therefore, an information requirement to that effect should be laid down in this Regulation, without affecting any existing rights of workers.\n(93) Whilst risks related to AI systems can result from the way such systems are designed, risks can as well stem from how such AI systems are used.",
+          "score": 0.7626,
+          "fingerprint": "heirrepresentativesontheplanneddeploymentofhighriskaisystemsattheworkplacewheretheconditionsforthoseinformationorinformationandconsultationobligationsinotherlegalinstrumentsarenotfulfilledmoreoversuchinformationrightisancillaryandnecessarytotheobjectiveofprotectingfundamentalrightsthatunderliesthisregulationthereforeaninformationrequirementtothateffectshouldbelaiddowninthisregulationwithoutaffectinganyexistingrightsofworkers93whilstrisksrelatedtoaisystemscanresultfromthewaysuchsystemsaredesignedriskscanaswellstemfromhowsuchaisystemsareused"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 25,
+          "chunk_index": 3,
+          "text": "l persons and should, when they make decisions or assist in making decisions related to natural persons, where applicable, inform the natural persons that they are subject to the use of the high-risk AI system. This information should include the intended purpose and the type of decisions it makes. The deployer should also inform the natural persons about their right to an explanation provided under this Regulation. With regard to high-risk AI systems used for law enforcement purposes, that obligation should be implemented in accordance with Article 13 of Directive (EU) 2016/680.",
+          "score": 0.7618,
+          "fingerprint": "lpersonsandshouldwhentheymakedecisionsorassistinmakingdecisionsrelatedtonaturalpersonswhereapplicableinformthenaturalpersonsthattheyaresubjecttotheuseofthehighriskaisystemthisinformationshouldincludetheintendedpurposeandthetypeofdecisionsitmakesthedeployershouldalsoinformthenaturalpersonsabouttheirrighttoanexplanationprovidedunderthisregulationwithregardtohighriskaisystemsusedforlawenforcementpurposesthatobligationshouldbeimplementedinaccordancewitharticle13ofdirectiveeu2016680"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 66,
+          "chunk_index": 5,
+          "text": "or has reason to consider, on the basis of the information in its possession, a high-risk AI system which it has made available on the market not to be in conformity with the requirements set out in Section 2, shall take the corrective actions necessary to bring that system into conformity with those requirements, to withdraw it or recall it, or shall ensure that the provider, the importer or any relevant operator, as appropriate, takes those corrective actions.\nWhere the high-risk AI system presents a risk within the meaning of Article 79(1), the distributor shall immediately inform the provider or importer of the system and the authorities competent for the high-risk AI system concerned, giving details, in particular, of the non-compliance and of any corrective actions taken.\n5.",
+          "score": 0.7563,
+          "fingerprint": "orhasreasontoconsideronthebasisoftheinformationinitspossessionahighriskaisystemwhichithasmadeavailableonthemarketnottobeinconformitywiththerequirementssetoutinsection2shalltakethecorrectiveactionsnecessarytobringthatsystemintoconformitywiththoserequirementstowithdrawitorrecallitorshallensurethattheprovidertheimporteroranyrelevantoperatorasappropriatetakesthosecorrectiveactionswherethehighriskaisystempresentsariskwithinthemeaningofarticle791thedistributorshallimmediatelyinformtheproviderorimporterofthesystemandtheauthoritiescompetentforthehighriskaisystemconcernedgivingdetailsinparticularofthenoncomplianceandofanycorrectiveactionstaken5"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 80,
+          "chunk_index": 3,
+          "text": "rity concludes that the high-risk AI system complies with the requirements of Section 2. The market surveillance authority shall inform the Commission and the other Member States of any authorisation issued pursuant to paragraphs 1 and 2. This obligation shall not cover sensitive operational data in relation to the activities of law-enforcement authorities.\n4. Where, within 15 calendar days of receipt of the information referred to in paragraph 3, no objection has been raised by either a Member State or the Commission in respect of an authorisation issued by a market surveillance authority of a Member State in accordance with paragraph 1, that authorisation shall be deemed justified.\n5.",
+          "score": 0.7539,
+          "fingerprint": "rityconcludesthatthehighriskaisystemcomplieswiththerequirementsofsection2themarketsurveillanceauthorityshallinformthecommissionandtheothermemberstatesofanyauthorisationissuedpursuanttoparagraphs1and2thisobligationshallnotcoversensitiveoperationaldatainrelationtotheactivitiesoflawenforcementauthorities4wherewithin15calendardaysofreceiptoftheinformationreferredtoinparagraph3noobjectionhasbeenraisedbyeitheramemberstateorthecommissioninrespectofanauthorisationissuedbyamarketsurveillanceauthorityofamemberstateinaccordancewithparagraph1thatauthorisationshallbedeemedjustified5"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 101,
+          "chunk_index": 1,
+          "text": "sks of the high-risk AI system.\n2. The post-market monitoring system shall actively and systematically collect, document and analyse relevant data which may be provided by deployers or which may be collected through other sources on the performance of high-risk AI systems throughout their lifetime, and which allow the provider to evaluate the continuous compliance of AI systems with the requirements set out in Chapter III, Section 2. Where relevant, post-market monitoring shall include an analysis of the interaction with other AI systems. This obligation shall not cover sensitive operational data of deployers which are law-enforcement authorities.\n3. The post-market monitoring system shall be based on a post-market monitoring plan.",
+          "score": 0.7539,
+          "fingerprint": "sksofthehighriskaisystem2thepostmarketmonitoringsystemshallactivelyandsystematicallycollectdocumentandanalyserelevantdatawhichmaybeprovidedbydeployersorwhichmaybecollectedthroughothersourcesontheperformanceofhighriskaisystemsthroughouttheirlifetimeandwhichallowtheprovidertoevaluatethecontinuouscomplianceofaisystemswiththerequirementssetoutinchapteriiisection2whererelevantpostmarketmonitoringshallincludeananalysisoftheinteractionwithotheraisystemsthisobligationshallnotcoversensitiveoperationaldataofdeployerswhicharelawenforcementauthorities3thepostmarketmonitoringsystemshallbebasedonapostmarketmonitoringplan"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 67,
+          "chunk_index": 2,
+          "text": "the case of high-risk AI systems that are safety components of products covered by the Union harmonisation legislation listed in Section A of Annex I, the product manufacturer shall be considered to be the provider of the high-risk AI system, and shall be subject to the obligations under Article 16 under either of the following circumstances: (a) the high-risk AI system is placed on the market together with the product under the name or trademark of the product manufacturer; (b) the high-risk AI system is put into service under the name or trademark of the product manufacturer after the product has been placed on the market.\n4.",
+          "score": 0.7534,
+          "fingerprint": "thecaseofhighriskaisystemsthataresafetycomponentsofproductscoveredbytheunionharmonisationlegislationlistedinsectionaofannexitheproductmanufacturershallbeconsideredtobetheproviderofthehighriskaisystemandshallbesubjecttotheobligationsunderarticle16undereitherofthefollowingcircumstancesathehighriskaisystemisplacedonthemarkettogetherwiththeproductunderthenameortrademarkoftheproductmanufacturerbthehighriskaisystemisputintoserviceunderthenameortrademarkoftheproductmanufactureraftertheproducthasbeenplacedonthemarket4"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 23,
+          "chunk_index": 6,
+          "text": "velopment of AI systems. In certain situations those operators could act in more than one role at the same time and should therefore fulfil cumulatively all relevant obligations associated with those roles. For example, an operator could act as a distributor and an importer at the same time.\n(84) To ensure legal certainty, it is necessary to clarify that, under certain specific conditions, any distributor, importer, deployer or other third-party should be considered to be a provider of a high-risk AI system and therefore assume all the relevant obligations.",
+          "score": 0.7511,
+          "fingerprint": "velopmentofaisystemsincertainsituationsthoseoperatorscouldactinmorethanoneroleatthesametimeandshouldthereforefulfilcumulativelyallrelevantobligationsassociatedwiththoserolesforexampleanoperatorcouldactasadistributorandanimporteratthesametime84toensurelegalcertaintyitisnecessarytoclarifythatundercertainspecificconditionsanydistributorimporterdeployerorotherthirdpartyshouldbeconsideredtobeaproviderofahighriskaisystemandthereforeassumealltherelevantobligations"
+        }
+      ],
+      "citations": [
+        "OJ_L_202401689_EN_TXT.pdf, p.67",
+        "OJ_L_202401689_EN_TXT.pdf, p.68",
+        "OJ_L_202401689_EN_TXT.pdf, p.62",
+        "OJ_L_202401689_EN_TXT.pdf, p.25",
+        "OJ_L_202401689_EN_TXT.pdf, p.66",
+        "OJ_L_202401689_EN_TXT.pdf, p.80",
+        "OJ_L_202401689_EN_TXT.pdf, p.101",
+        "OJ_L_202401689_EN_TXT.pdf, p.23"
+      ],
+      "metadata": {
+        "retrieval_top_k": 10,
+        "score_threshold": 0.2,
+        "context_chars": 7168,
+        "context_chunks_used": 10,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 7026,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.2,
+        "query_normalized": null,
+        "chunk_size": 2000,
+        "chunk_overlap": 0,
+        "session_id": "session_27a36c67e297",
+        "collection": "user_uploads"
+      }
+    }
+  },
+  {
+    "id": "6690a834-e9ea-4089-ae84-39fb1e286e6f",
+    "question": "1. If a company deploys a high-risk AI system that processes personal data, which obligations come from the AI Act and which still come from the GDPR?",
+    "collection": "user_uploads",
+    "session_id": "session_27a36c67e297",
+    "created_at": "2026-05-21T13:40:15",
+    "rag_result": {
+      "question": "1. If a company deploys a high-risk AI system that processes personal data, which obligations come from the AI Act and which still come from the GDPR?",
+      "answer": "The obligations that come from the AI Act and the GDPR for a company deploying a high-risk AI system that processes personal data are as follows:\n\n### AI Act Obligations:\n- Deployers of high-risk AI systems must take appropriate technical and organizational measures to ensure compliance with the instructions for use accompanying the systems [source p.67].\n- Deployers must use information provided under Article 13 of the AI Act to comply with their obligation to carry out a data protection impact assessment under Article 35 of the GDPR [source p.68].\n- Deployers must inform natural persons about the use of the high-risk AI system, including its intended purpose and the type of decisions it makes, as well as their right to an explanation [source p.25].\n\n### GDPR Obligations:\n- The GDPR requires that data protection impact assessments be conducted when processing personal data that may result in a high risk to the rights and freedoms of natural persons [source p.68].\n- The GDPR mandates that individuals have rights regarding their personal data, including the right to access, rectify, and erase their data, which must be adhered to by the deployer of the AI system.\n\nThe context does not provide a comprehensive list of obligations from either regulation, nor does it clarify how these obligations interact beyond the stated points. Therefore, further details or specific scenarios may require additional information not present in the provided text.",
+      "contexts": [
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 67,
+          "chunk_index": 5,
+          "text": "confidential business information and trade secrets in accordance with Union and national law.\nArticle 26 Obligations of deployers of high-risk AI systems 1. Deployers of high-risk AI systems shall take appropriate technical and organisational measures to ensure they use such systems in accordance with the instructions for use accompanying the systems, pursuant to paragraphs 3 and 6.\nELI: http://data.europa.eu/eli/reg/2024/1689/oj 67/144",
+          "score": 0.8101,
+          "fingerprint": "confidentialbusinessinformationandtradesecretsinaccordancewithunionandnationallawarticle26obligationsofdeployersofhighriskaisystems1deployersofhighriskaisystemsshalltakeappropriatetechnicalandorganisationalmeasurestoensuretheyusesuchsystemsinaccordancewiththeinstructionsforuseaccompanyingthesystemspursuanttoparagraphs3and6elihttpdataeuropaeuelireg20241689oj67144"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 68,
+          "chunk_index": 5,
+          "text": "r Union institutions, bodies, offices or agencies shall comply with the registration obligations referred to in Article 49. When such deployers find that the high-risk AI system that they envisage using has not been registered in the EU database referred to in Article 71, they shall not use that system and shall inform the provider or the distributor.\n9. Where applicable, deployers of high-risk AI systems shall use the information provided under Article 13 of this Regulation to comply with their obligation to carry out a data protection impact assessment under Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680.\n10.",
+          "score": 0.7854,
+          "fingerprint": "runioninstitutionsbodiesofficesoragenciesshallcomplywiththeregistrationobligationsreferredtoinarticle49whensuchdeployersfindthatthehighriskaisystemthattheyenvisageusinghasnotbeenregisteredintheeudatabasereferredtoinarticle71theyshallnotusethatsystemandshallinformtheproviderorthedistributor9whereapplicabledeployersofhighriskaisystemsshallusetheinformationprovidedunderarticle13ofthisregulationtocomplywiththeirobligationtocarryoutadataprotectionimpactassessmentunderarticle35ofregulationeu2016679orarticle27ofdirectiveeu201668010"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 62,
+          "chunk_index": 0,
+          "text": "EN OJ L, 12.7.2024 SECTION 3 Obligations of providers and deployers of high-risk AI systems and other parties Article 16 Obligations of providers of high-risk AI systems Providers of high-risk AI systems shall: (a) ensure that their high-risk AI systems are compliant with the requirements set out in Section 2; (b) indicate on the high-risk AI system or, where that is not possible, on its packaging or its accompanying documentation, as applicable, their name, registered trade name or registered trade mark, the address at which they can be contacted; (c) have a quality management system in place which complies with Article 17; (d) keep the documentation referred to in Article 18; (e) when under their control, keep the logs automatically generated by their high-risk AI systems as referred to",
+          "score": 0.7725,
+          "fingerprint": "enojl1272024section3obligationsofprovidersanddeployersofhighriskaisystemsandotherpartiesarticle16obligationsofprovidersofhighriskaisystemsprovidersofhighriskaisystemsshallaensurethattheirhighriskaisystemsarecompliantwiththerequirementssetoutinsection2bindicateonthehighriskaisystemorwherethatisnotpossibleonitspackagingoritsaccompanyingdocumentationasapplicabletheirnameregisteredtradenameorregisteredtrademarktheaddressatwhichtheycanbecontactedchaveaqualitymanagementsysteminplacewhichcomplieswitharticle17dkeepthedocumentationreferredtoinarticle18ewhenundertheircontrolkeepthelogsautomaticallygeneratedbytheirhighriskaisystemsasreferredto"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 25,
+          "chunk_index": 3,
+          "text": "l persons and should, when they make decisions or assist in making decisions related to natural persons, where applicable, inform the natural persons that they are subject to the use of the high-risk AI system. This information should include the intended purpose and the type of decisions it makes. The deployer should also inform the natural persons about their right to an explanation provided under this Regulation. With regard to high-risk AI systems used for law enforcement purposes, that obligation should be implemented in accordance with Article 13 of Directive (EU) 2016/680.",
+          "score": 0.772,
+          "fingerprint": "lpersonsandshouldwhentheymakedecisionsorassistinmakingdecisionsrelatedtonaturalpersonswhereapplicableinformthenaturalpersonsthattheyaresubjecttotheuseofthehighriskaisystemthisinformationshouldincludetheintendedpurposeandthetypeofdecisionsitmakesthedeployershouldalsoinformthenaturalpersonsabouttheirrighttoanexplanationprovidedunderthisregulationwithregardtohighriskaisystemsusedforlawenforcementpurposesthatobligationshouldbeimplementedinaccordancewitharticle13ofdirectiveeu2016680"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 25,
+          "chunk_index": 1,
+          "text": "heir representatives on the planned deployment of high-risk AI systems at the workplace where the conditions for those information or information and consultation obligations in other legal instruments are not fulfilled. Moreover, such information right is ancillary and necessary to the objective of protecting fundamental rights that underlies this Regulation. Therefore, an information requirement to that effect should be laid down in this Regulation, without affecting any existing rights of workers.\n(93) Whilst risks related to AI systems can result from the way such systems are designed, risks can as well stem from how such AI systems are used.",
+          "score": 0.7715,
+          "fingerprint": "heirrepresentativesontheplanneddeploymentofhighriskaisystemsattheworkplacewheretheconditionsforthoseinformationorinformationandconsultationobligationsinotherlegalinstrumentsarenotfulfilledmoreoversuchinformationrightisancillaryandnecessarytotheobjectiveofprotectingfundamentalrightsthatunderliesthisregulationthereforeaninformationrequirementtothateffectshouldbelaiddowninthisregulationwithoutaffectinganyexistingrightsofworkers93whilstrisksrelatedtoaisystemscanresultfromthewaysuchsystemsaredesignedriskscanaswellstemfromhowsuchaisystemsareused"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 66,
+          "chunk_index": 5,
+          "text": "or has reason to consider, on the basis of the information in its possession, a high-risk AI system which it has made available on the market not to be in conformity with the requirements set out in Section 2, shall take the corrective actions necessary to bring that system into conformity with those requirements, to withdraw it or recall it, or shall ensure that the provider, the importer or any relevant operator, as appropriate, takes those corrective actions.\nWhere the high-risk AI system presents a risk within the meaning of Article 79(1), the distributor shall immediately inform the provider or importer of the system and the authorities competent for the high-risk AI system concerned, giving details, in particular, of the non-compliance and of any corrective actions taken.\n5.",
+          "score": 0.7673,
+          "fingerprint": "orhasreasontoconsideronthebasisoftheinformationinitspossessionahighriskaisystemwhichithasmadeavailableonthemarketnottobeinconformitywiththerequirementssetoutinsection2shalltakethecorrectiveactionsnecessarytobringthatsystemintoconformitywiththoserequirementstowithdrawitorrecallitorshallensurethattheprovidertheimporteroranyrelevantoperatorasappropriatetakesthosecorrectiveactionswherethehighriskaisystempresentsariskwithinthemeaningofarticle791thedistributorshallimmediatelyinformtheproviderorimporterofthesystemandtheauthoritiescompetentforthehighriskaisystemconcernedgivingdetailsinparticularofthenoncomplianceandofanycorrectiveactionstaken5"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 80,
+          "chunk_index": 3,
+          "text": "rity concludes that the high-risk AI system complies with the requirements of Section 2. The market surveillance authority shall inform the Commission and the other Member States of any authorisation issued pursuant to paragraphs 1 and 2. This obligation shall not cover sensitive operational data in relation to the activities of law-enforcement authorities.\n4. Where, within 15 calendar days of receipt of the information referred to in paragraph 3, no objection has been raised by either a Member State or the Commission in respect of an authorisation issued by a market surveillance authority of a Member State in accordance with paragraph 1, that authorisation shall be deemed justified.\n5.",
+          "score": 0.7673,
+          "fingerprint": "rityconcludesthatthehighriskaisystemcomplieswiththerequirementsofsection2themarketsurveillanceauthorityshallinformthecommissionandtheothermemberstatesofanyauthorisationissuedpursuanttoparagraphs1and2thisobligationshallnotcoversensitiveoperationaldatainrelationtotheactivitiesoflawenforcementauthorities4wherewithin15calendardaysofreceiptoftheinformationreferredtoinparagraph3noobjectionhasbeenraisedbyeitheramemberstateorthecommissioninrespectofanauthorisationissuedbyamarketsurveillanceauthorityofamemberstateinaccordancewithparagraph1thatauthorisationshallbedeemedjustified5"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 23,
+          "chunk_index": 6,
+          "text": "velopment of AI systems. In certain situations those operators could act in more than one role at the same time and should therefore fulfil cumulatively all relevant obligations associated with those roles. For example, an operator could act as a distributor and an importer at the same time.\n(84) To ensure legal certainty, it is necessary to clarify that, under certain specific conditions, any distributor, importer, deployer or other third-party should be considered to be a provider of a high-risk AI system and therefore assume all the relevant obligations.",
+          "score": 0.763,
+          "fingerprint": "velopmentofaisystemsincertainsituationsthoseoperatorscouldactinmorethanoneroleatthesametimeandshouldthereforefulfilcumulativelyallrelevantobligationsassociatedwiththoserolesforexampleanoperatorcouldactasadistributorandanimporteratthesametime84toensurelegalcertaintyitisnecessarytoclarifythatundercertainspecificconditionsanydistributorimporterdeployerorotherthirdpartyshouldbeconsideredtobeaproviderofahighriskaisystemandthereforeassumealltherelevantobligations"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 67,
+          "chunk_index": 2,
+          "text": "the case of high-risk AI systems that are safety components of products covered by the Union harmonisation legislation listed in Section A of Annex I, the product manufacturer shall be considered to be the provider of the high-risk AI system, and shall be subject to the obligations under Article 16 under either of the following circumstances: (a) the high-risk AI system is placed on the market together with the product under the name or trademark of the product manufacturer; (b) the high-risk AI system is put into service under the name or trademark of the product manufacturer after the product has been placed on the market.\n4.",
+          "score": 0.763,
+          "fingerprint": "thecaseofhighriskaisystemsthataresafetycomponentsofproductscoveredbytheunionharmonisationlegislationlistedinsectionaofannexitheproductmanufacturershallbeconsideredtobetheproviderofthehighriskaisystemandshallbesubjecttotheobligationsunderarticle16undereitherofthefollowingcircumstancesathehighriskaisystemisplacedonthemarkettogetherwiththeproductunderthenameortrademarkoftheproductmanufacturerbthehighriskaisystemisputintoserviceunderthenameortrademarkoftheproductmanufactureraftertheproducthasbeenplacedonthemarket4"
+        },
+        {
+          "source": "OJ_L_202401689_EN_TXT.pdf",
+          "page": 101,
+          "chunk_index": 1,
+          "text": "sks of the high-risk AI system.\n2. The post-market monitoring system shall actively and systematically collect, document and analyse relevant data which may be provided by deployers or which may be collected through other sources on the performance of high-risk AI systems throughout their lifetime, and which allow the provider to evaluate the continuous compliance of AI systems with the requirements set out in Chapter III, Section 2. Where relevant, post-market monitoring shall include an analysis of the interaction with other AI systems. This obligation shall not cover sensitive operational data of deployers which are law-enforcement authorities.\n3. The post-market monitoring system shall be based on a post-market monitoring plan.",
+          "score": 0.7617,
+          "fingerprint": "sksofthehighriskaisystem2thepostmarketmonitoringsystemshallactivelyandsystematicallycollectdocumentandanalyserelevantdatawhichmaybeprovidedbydeployersorwhichmaybecollectedthroughothersourcesontheperformanceofhighriskaisystemsthroughouttheirlifetimeandwhichallowtheprovidertoevaluatethecontinuouscomplianceofaisystemswiththerequirementssetoutinchapteriiisection2whererelevantpostmarketmonitoringshallincludeananalysisoftheinteractionwithotheraisystemsthisobligationshallnotcoversensitiveoperationaldataofdeployerswhicharelawenforcementauthorities3thepostmarketmonitoringsystemshallbebasedonapostmarketmonitoringplan"
+        }
+      ],
+      "citations": [
+        "OJ_L_202401689_EN_TXT.pdf, p.67",
+        "OJ_L_202401689_EN_TXT.pdf, p.68",
+        "OJ_L_202401689_EN_TXT.pdf, p.62",
+        "OJ_L_202401689_EN_TXT.pdf, p.25",
+        "OJ_L_202401689_EN_TXT.pdf, p.66",
+        "OJ_L_202401689_EN_TXT.pdf, p.80",
+        "OJ_L_202401689_EN_TXT.pdf, p.23",
+        "OJ_L_202401689_EN_TXT.pdf, p.101"
+      ],
+      "metadata": {
+        "retrieval_top_k": 10,
+        "score_threshold": 0.2,
+        "context_chars": 7168,
+        "context_chunks_used": 10,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 7403,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.2,
+        "query_normalized": null,
+        "chunk_size": 800,
+        "chunk_overlap": 150,
+        "session_id": "session_27a36c67e297",
+        "collection": "user_uploads"
+      }
+    }
+  },
+  {
+    "id": "14dd7321-de34-470a-a4eb-0d78caf5ffb5",
+    "question": "Wie lange ist die maximale Studiendauer f\u00fcr den Bachelor-Abschluss?",
+    "collection": "user_uploads",
+    "session_id": "session_242394cb06a1",
+    "created_at": "2026-05-21T13:25:23",
+    "rag_result": {
+      "question": "Wie lange ist die maximale Studiendauer f\u00fcr den Bachelor-Abschluss?",
+      "answer": "- Die maximale Studiendauer f\u00fcr die Bachelor-Ausbildung ist auf zehn Semester begrenzt, einschlie\u00dflich eventuell zu erbringender Erg\u00e4nzungsleistungen [source p.10].\n- Nach Ablauf dieser Frist besteht keine M\u00f6glichkeit mehr, ein Studium an der Universit\u00e4t St. Gallen aufzunehmen, es sei denn, der Rektor bewilligt eine Ausnahme [source p.10].",
+      "contexts": [
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 10,
+          "chunk_index": 0,
+          "text": "Art. 40. 1Die maximale Studiendauer f\u00fcr die Bachelor-Ausbildung Studienzeitbeist auf zehn Semester begrenzt (inkl. allf\u00e4llig zu erbringender Erg\u00e4n- schr\u00e4nkung zungsleistungen).\n2Danach besteht keine M\u00f6glichkeit mehr, ein Studium an der Universit\u00e4t St. Gallen aufzunehmen. Der Rektor kann Ausnahmen bewilligen.\n3Die Studierenden tragen das Risiko einer Verhinderung im letzten Semester selber. Auch entschuldbare Gr\u00fcnde berechtigen nicht zu einer Erstreckung auf elf Semester.\n4Als Semester gelten sowohl regul\u00e4re wie auch Urlaubs- und Auslandssemester. Die Z\u00e4hlung wird bei Re-Immatrikulation fortgesetzt.\n5 Das Rektorat erl\u00e4sst Ausf\u00fchrungsbestimmungen zur \u00dcbergangsregelung.\nArt. 41. aufgehoben.\nArt. 42. aufgehoben.\nArt. 43. aufgehoben.\nArt. 44. 1Diese Ordnung wird ab 1.",
+          "score": 0.7891,
+          "fingerprint": "art401diemaximalestudiendauerf\u00fcrdiebachelorausbildungstudienzeitbeistaufzehnsemesterbegrenztinklallf\u00e4lligzuerbringendererg\u00e4nschr\u00e4nkungzungsleistungen2danachbestehtkeinem\u00f6glichkeitmehreinstudiumanderuniversit\u00e4tstgallenaufzunehmenderrektorkannausnahmenbewilligen3diestudierendentragendasrisikoeinerverhinderungimletztensemesterselberauchentschuldbaregr\u00fcndeberechtigennichtzueinererstreckungaufelfsemester4alssemestergeltensowohlregul\u00e4rewieauchurlaubsundauslandssemesterdiez\u00e4hlungwirdbeireimmatrikulationfortgesetzt5dasrektoraterl\u00e4sstausf\u00fchrungsbestimmungenzur\u00fcbergangsregelungart41aufgehobenart42aufgehobenart43aufgehobenart441dieseordnungwirdab1"
+        },
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 1,
+          "chunk_index": 1,
+          "text": "ahren, das Disziplinarrecht und den Rechtsschutz.\nArt. 2. 1In der Bachelor-Ausbildung werden fachliche sowie Zweck des Stu\u00fcberfachliche Kompetenzen vermittelt und F\u00e4higkeiten gef\u00f6rdert, die diums a) die Studierenden auf eine sp\u00e4tere \u00dcbernahme von Verantwortung in Beruf, Staat und Gesellschaft vorbereiten; b) Voraussetzung f\u00fcr das Studium auf der Master-Stufe sind.\nArt. 3. 1Die Pr\u00fcfung weist nach, ob die Studierenden die VorausZweck der Pr\u00fcsetzungen f\u00fcr die nachfolgende Master-Stufe erf\u00fcllen. fung Art. 3bis. 1Die Pr\u00fcfungen werden ausschliesslich in der Unterrichts- Unterrichts- und sprache der Lehrveranstaltung abgenommen. Pr\u00fcfungssprache 2Der Senatsausschuss erl\u00e4sst Ausf\u00fchrungsbestimmungen \u00fcber die Unterrichts- und Pr\u00fcfungssprache.",
+          "score": 0.7522,
+          "fingerprint": "ahrendasdisziplinarrechtunddenrechtsschutzart21inderbachelorausbildungwerdenfachlichesowiezweckdesstu\u00fcberfachlichekompetenzenvermitteltundf\u00e4higkeitengef\u00f6rdertdiediumsadiestudierendenaufeinesp\u00e4tere\u00fcbernahmevonverantwortunginberufstaatundgesellschaftvorbereitenbvoraussetzungf\u00fcrdasstudiumaufdermasterstufesindart31diepr\u00fcfungweistnachobdiestudierendendievorauszweckderpr\u00fcsetzungenf\u00fcrdienachfolgendemasterstufeerf\u00fcllenfungart3bis1diepr\u00fcfungenwerdenausschliesslichinderunterrichtsunterrichtsundsprachederlehrveranstaltungabgenommenpr\u00fcfungssprache2dersenatsausschusserl\u00e4sstausf\u00fchrungsbestimmungen\u00fcberdieunterrichtsundpr\u00fcfungssprache"
+        },
+        {
+          "source": "Pru\u0308fungsordnung.pdf",
+          "page": 7,
+          "chunk_index": 0,
+          "text": "4Mit einem Referentenwechsel beginnt ein zweiter Versuch. Bei Vorliegen von objektiven Gr\u00fcnden kann der Studiensekret\u00e4r Ausnahmen bewilligen.\nArt. 27. 1Wird die Bachelor-Ausbildung im Wiederholungsfalle Nichtbestehen im nicht bestanden, kann die Ausbildung im gleichen Studienschwerpunkt Wiederholungsfalle nicht mehr fortgesetzt werden.\n2Das Studium kann in einem anderen Studienschwerpunkt aufgenommen werden, sofern die Zulassungsvoraussetzungen erf\u00fcllt sind.\n3Anrechnungen von Pr\u00fcfungsteilen aus einem vorangegangenen Studienschwerpunkt sind nicht m\u00f6glich.\n4Die Zulassung zu einem dritten Bachelor-Programm ist nicht m\u00f6glich.\nVIII. Akademischer Abschluss Art. 28. 1Wer die gesamte Bachelor-Ausbildung bestanden hat, Akademischer erh\u00e4lt den akademischen Grad \"Bachelor of Arts\" (abgek\u00fcrzt B.A.).",
+          "score": 0.7475,
+          "fingerprint": "4miteinemreferentenwechselbeginnteinzweiterversuchbeivorliegenvonobjektivengr\u00fcndenkannderstudiensekret\u00e4rausnahmenbewilligenart271wirddiebachelorausbildungimwiederholungsfallenichtbestehenimnichtbestandenkanndieausbildungimgleichenstudienschwerpunktwiederholungsfallenichtmehrfortgesetztwerden2dasstudiumkannineinemanderenstudienschwerpunktaufgenommenwerdensoferndiezulassungsvoraussetzungenerf\u00fclltsind3anrechnungenvonpr\u00fcfungsteilenauseinemvorangegangenenstudienschwerpunktsindnichtm\u00f6glich4diezulassungzueinemdrittenbachelorprogrammistnichtm\u00f6glichviiiakademischerabschlussart281werdiegesamtebachelorausbildungbestandenhatakademischererh\u00e4ltdenakademischengradbachelorofartsabgek\u00fcrztba"
+        }
+      ],
+      "citations": [
+        "Pru\u0308fungsordnung.pdf, p.10",
+        "Pru\u0308fungsordnung.pdf, p.1",
+        "Pru\u0308fungsordnung.pdf, p.7"
+      ],
+      "metadata": {
+        "retrieval_top_k": 3,
+        "score_threshold": 0.0,
+        "context_chars": 2478,
+        "context_chunks_used": 3,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 2600,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.0,
+        "query_normalized": null
+      }
+    }
+  },
+  {
+    "id": "d211a111-cf09-481c-a9d5-222bd3f796e7",
+    "question": "What is the maximum period of study for the Bachelor\u2019s Level?",
+    "collection": "user_uploads",
+    "session_id": "session_866c21d58202",
+    "created_at": "2026-05-21T13:22:51",
+    "rag_result": {
+      "question": "What is the maximum period of study for the Bachelor\u2019s Level?",
+      "answer": "The maximum period of study for the Bachelor\u2019s Level is limited to ten semesters [source p.3].",
+      "contexts": [
+        {
+          "source": "examination rules english.pdf",
+          "page": 3,
+          "chunk_index": 0,
+          "text": "II.C.01 2 The maximum period of study5 (including possible admission conditions and study attempts) is limited to sixteen semesters. Of these, the following are limited: a) to a maximum of six semesters for the Assessment Year; and; b) to a maximum of ten semesters for the Bachelor\u2019s Studies.\n2bis This maximum period of study also applies to students who switch between the Informatics Assessment Year and the economic-legal Assessment Year and is not dependent on whether the students have passed the respective Assessment Year that they completed first.\n3 The maximum period of study also includes exchange semesters, semester leave and semesters with reduced tuition fees.\n4 Exmatriculation stops the counting process. Re-enrolment restarts it.",
+          "score": 0.8111,
+          "fingerprint": "iic012themaximumperiodofstudy5includingpossibleadmissionconditionsandstudyattemptsislimitedtosixteensemestersofthesethefollowingarelimitedatoamaximumofsixsemestersfortheassessmentyearandbtoamaximumoftensemestersforthebachelorsstudies2bisthismaximumperiodofstudyalsoappliestostudentswhoswitchbetweentheinformaticsassessmentyearandtheeconomiclegalassessmentyearandisnotdependentonwhetherthestudentshavepassedtherespectiveassessmentyearthattheycompletedfirst3themaximumperiodofstudyalsoincludesexchangesemesterssemesterleaveandsemesterswithreducedtuitionfees4exmatriculationstopsthecountingprocessreenrolmentrestartsit"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 2,
+          "chunk_index": 2,
+          "text": "egulated by the University\u2019s Board of Governors in additional regulations, which constitute an integral part of these Regulations.\nArt. 6 Limitation on the number of semesters 1 The standard period of study for the Bachelor's Level is six semesters, of which : a) the first two semesters are reserved for the Assessment Year; and; b) the following four for the Bachelor\u2019s Studies.\n4 Hereinafter abridged to \"Course Regulations\".\n5 Amendment pursuant to the Senate Committee Resolution from 23 June 2025; in force as from 1 August 2025 6 Amendment pursuant to the Senate Committee Resolution from 23 June 2025; in force as from 1 August 2025 2",
+          "score": 0.7389,
+          "fingerprint": "egulatedbytheuniversitysboardofgovernorsinadditionalregulationswhichconstituteanintegralpartoftheseregulationsart6limitationonthenumberofsemesters1thestandardperiodofstudyforthebachelorslevelissixsemestersofwhichathefirsttwosemestersarereservedfortheassessmentyearandbthefollowingfourforthebachelorsstudies4hereinafterabridgedtocourseregulations5amendmentpursuanttothesenatecommitteeresolutionfrom23june2025inforceasfrom1august20256amendmentpursuanttothesenatecommitteeresolutionfrom23june2025inforceasfrom1august20252"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 1,
+          "chunk_index": 1,
+          "text": "sity of St.Gallen.\n2 The Bachelor's Level consists of the Assessment Year and the Bachelor\u2019s Studies.\n3 The Extended President's Board may issue Implementation Provisions for these Regulations and the concomitant management of programms unless otherwise provided.3 4 Provided that this is stipulated in the articles hereunder, the Dean of Studies may deviate from the principles of these Regulations in order to grant exceptions for special reasons.\nArt.",
+          "score": 0.7329,
+          "fingerprint": "sityofstgallen2thebachelorslevelconsistsoftheassessmentyearandthebachelorsstudies3theextendedpresidentsboardmayissueimplementationprovisionsfortheseregulationsandtheconcomitantmanagementofprogrammsunlessotherwiseprovided34providedthatthisisstipulatedinthearticleshereunderthedeanofstudiesmaydeviatefromtheprinciplesoftheseregulationsinordertograntexceptionsforspecialreasonsart"
+        }
+      ],
+      "citations": [
+        "examination rules english.pdf, p.3",
+        "examination rules english.pdf, p.2",
+        "examination rules english.pdf, p.1"
+      ],
+      "metadata": {
+        "retrieval_top_k": 3,
+        "score_threshold": 0.0,
+        "context_chars": 2037,
+        "context_chunks_used": 3,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 1157,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.0,
+        "query_normalized": null
+      }
+    }
+  },
+  {
+    "id": "de2500df-e08e-4c3e-88b3-5dc3bc00728f",
+    "question": "What does the Bachelor\u2019s Level consist of?",
+    "collection": "user_uploads",
+    "session_id": "session_866c21d58202",
+    "created_at": "2026-05-21T13:21:25",
+    "rag_result": {
+      "question": "What does the Bachelor\u2019s Level consist of?",
+      "answer": "The Bachelor's Level consists of the following components:\n\n- **Assessment Year**\n- **Bachelor\u2019s Studies** [source p.1].\n\nThe Bachelor\u2019s Studies are structured as follows:\n\n- **Core Studies**: 80 credits\n- **Contextual Studies**: 24 credits, which include:\n  - Areas of Concentration: 12 to 24 credits\n  - Skills and Languages: 0 to 12 credits [source p.17]. \n\nIn total, the Bachelor's Level requires 180 credits, with 60 credits earned in the Assessment Year and 120 credits in the Bachelor\u2019s Studies [source p.9].",
+      "contexts": [
+        {
+          "source": "examination rules english.pdf",
+          "page": 1,
+          "chunk_index": 1,
+          "text": "sity of St.Gallen.\n2 The Bachelor's Level consists of the Assessment Year and the Bachelor\u2019s Studies.\n3 The Extended President's Board may issue Implementation Provisions for these Regulations and the concomitant management of programms unless otherwise provided.3 4 Provided that this is stipulated in the articles hereunder, the Dean of Studies may deviate from the principles of these Regulations in order to grant exceptions for special reasons.\nArt.",
+          "score": 0.7471,
+          "fingerprint": "sityofstgallen2thebachelorslevelconsistsoftheassessmentyearandthebachelorsstudies3theextendedpresidentsboardmayissueimplementationprovisionsfortheseregulationsandtheconcomitantmanagementofprogrammsunlessotherwiseprovided34providedthatthisisstipulatedinthearticleshereunderthedeanofstudiesmaydeviatefromtheprinciplesoftheseregulationsinordertograntexceptionsforspecialreasonsart"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 17,
+          "chunk_index": 0,
+          "text": "II.C.01 c) total of 12 negative weighted credit points is not exceeded, with 4 credit points not being exceeded in Contextual Studies; d) there is evidence of a sufficient knowledge of accountancy.\nIII. Special provisions for Bachelor\u2019s Studies 1. Objective and structure Art. 64 Objective 1 Bachelor\u2019s Studies prove whether students satisfy the requirements for the subsequent Master\u2019s Level.\nArt. 65 Contextual Studies 1 Contextual Studies consist of: a) Areas of Concentration; b) Skills and Languages.\nArt. 66 Structure 1 Bachelor\u2019s Studies in the majors according to Art. 3 para. 3 are structured as follows: a) Core Studies: 80 credits; b) Contextual Studies: 24 credits: i. 12 to 24 credits for Areas of Concentration, ii. 0 to 12 credits for Skills and Languages.",
+          "score": 0.7369,
+          "fingerprint": "iic01ctotalof12negativeweightedcreditpointsisnotexceededwith4creditpointsnotbeingexceededincontextualstudiesdthereisevidenceofasufficientknowledgeofaccountancyiiispecialprovisionsforbachelorsstudies1objectiveandstructureart64objective1bachelorsstudiesprovewhetherstudentssatisfytherequirementsforthesubsequentmasterslevelart65contextualstudies1contextualstudiesconsistofaareasofconcentrationbskillsandlanguagesart66structure1bachelorsstudiesinthemajorsaccordingtoart3para3arestructuredasfollowsacorestudies80creditsbcontextualstudies24creditsi12to24creditsforareasofconcentrationii0to12creditsforskillsandlanguages"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 17,
+          "chunk_index": 2,
+          "text": "ed by the director of Contextual Studies and confirmed by the school conferences of the School of Humanities and Social Sciences.\n2. Bachelor\u2019s thesis, crediting, work done independently of courses Art. 68 Specification and weighting 1 The Course Regulations specify whether a Bachelor\u2019s thesis is weighted with 12, 15 or 16 credits.\n32 Element was repealed in the previous version.\n17",
+          "score": 0.6929,
+          "fingerprint": "edbythedirectorofcontextualstudiesandconfirmedbytheschoolconferencesoftheschoolofhumanitiesandsocialsciences2bachelorsthesiscreditingworkdoneindependentlyofcoursesart68specificationandweighting1thecourseregulationsspecifywhetherabachelorsthesisisweightedwith1215or16credits32elementwasrepealedinthepreviousversion17"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 1,
+          "chunk_index": 0,
+          "text": "II.C.01 Examination Regulations for the Bachelor's Level of the University of St. Gallen [ER BL] dated 21 June 2019 (as embedded: 1 August 2025) The Senate Committee by the University of St.Gallen hereby issues pursuant to Art. 40 (2)(b)(3) of the University Statute1 the following Examination Regulations2: A. Main part I. General provisions concerning the Bachelor's Level 1. Scope of application and object Art. 1 Scope of application and Implementation Provisions 1 These Regulations govern the examination system, the main features of the degree courses, the pass grades and the degree awarded on conclusion of the Bachelor\u2019s Level of the University of St.Gallen.\n2 The Bachelor's Level consists of the Assessment Year and the Bachelor\u2019s Studies.",
+          "score": 0.6877,
+          "fingerprint": "iic01examinationregulationsforthebachelorsleveloftheuniversityofstgallenerbldated21june2019asembedded1august2025thesenatecommitteebytheuniversityofstgallenherebyissuespursuanttoart402b3oftheuniversitystatute1thefollowingexaminationregulations2amainpartigeneralprovisionsconcerningthebachelorslevel1scopeofapplicationandobjectart1scopeofapplicationandimplementationprovisions1theseregulationsgoverntheexaminationsystemthemainfeaturesofthedegreecoursesthepassgradesandthedegreeawardedonconclusionofthebachelorsleveloftheuniversityofstgallen2thebachelorslevelconsistsoftheassessmentyearandthebachelorsstudies"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 3,
+          "chunk_index": 1,
+          "text": "with reduced tuition fees.\n4 Exmatriculation stops the counting process. Re-enrolment restarts it.\n5 When a student starts a second majorafter obtaining a Bachelor\u2019s degree, the counting process starts anew.\nArt. 7 Reaching the maximum number of semesters 1 Students who have reached the maximum number of semesters will be unable to continue their studies at the University of St.Gallen.7 2 Requests for exemptions for special reasons can be submitted to the Dean of Studies.\n4. Structure Art. 8 Programme structure 1 Programmes at the Bachelor\u2019s Level consist of individual courses and are structured into Core Studies and Contextual Studies.\n2 Course independent achievements may be considered in the programmes.\nArt.",
+          "score": 0.6842,
+          "fingerprint": "withreducedtuitionfees4exmatriculationstopsthecountingprocessreenrolmentrestartsit5whenastudentstartsasecondmajorafterobtainingabachelorsdegreethecountingprocessstartsanewart7reachingthemaximumnumberofsemesters1studentswhohavereachedthemaximumnumberofsemesterswillbeunabletocontinuetheirstudiesattheuniversityofstgallen72requestsforexemptionsforspecialreasonscanbesubmittedtothedeanofstudies4structureart8programmestructure1programmesatthebachelorslevelconsistofindividualcoursesandarestructuredintocorestudiesandcontextualstudies2courseindependentachievementsmaybeconsideredintheprogrammesart"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 2,
+          "chunk_index": 1,
+          "text": "on programmes 1 During their Bachelor\u2019s Studies, students may attend additional qualifications and additional qualification programmes.\n2 Students who pass the examinations for an additional qualification will be awarded a certificate.\n3 The Senate Committee issues Regulations for the additional qualification programme in Business Studies. Students who pass the examinations of this programme will be awarded a diploma.5 3. Admission and limitation on the number of semesters Art. 5 Admission 1 Applicants who satisfy the requirements laid down in Art. 50 of the University Act will be admitted to studies at the Bachelor's Level. 6 2 Details are regulated by the University\u2019s Board of Governors in additional regulations, which constitute an integral part of these Regulations.\nArt.",
+          "score": 0.6731,
+          "fingerprint": "onprogrammes1duringtheirbachelorsstudiesstudentsmayattendadditionalqualificationsandadditionalqualificationprogrammes2studentswhopasstheexaminationsforanadditionalqualificationwillbeawardedacertificate3thesenatecommitteeissuesregulationsfortheadditionalqualificationprogrammeinbusinessstudiesstudentswhopasstheexaminationsofthisprogrammewillbeawardedadiploma53admissionandlimitationonthenumberofsemestersart5admission1applicantswhosatisfytherequirementslaiddowninart50oftheuniversityactwillbeadmittedtostudiesatthebachelorslevel62detailsareregulatedbytheuniversitysboardofgovernorsinadditionalregulationswhichconstituteanintegralpartoftheseregulationsart"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 18,
+          "chunk_index": 0,
+          "text": "II.C.01 2 If the Bachelor thesis is weighted with less than 16 credits, the core studies are weighted correspondingly more heavily.\nArt. 69 Topic of the Bachelor\u2019s thesis 1 The Bachelor\u2019s thesis is an academic work.\n2 Its topic may derive from Core Studies or Contextual Studies.\nArt. 70 Change of supervisors 1 When a student changes their supervisor, their Bachelor\u2019s thesis and their Bachelor\u2019s Studies are deemed to have been failed.\n2 Requests for exceptions for special reasons must be submitted to the Dean of Studies.\nArt. 71 Grading of the Bachelor\u2019s thesis 1 A Bachelor\u2019s thesis is graded in accordance with Art. 34.\n2 Grades of below 4.00 and above 5.50 awarded to a Bachelor\u2019s thesis requires particular justification.\nArt.",
+          "score": 0.6717,
+          "fingerprint": "iic012ifthebachelorthesisisweightedwithlessthan16creditsthecorestudiesareweightedcorrespondinglymoreheavilyart69topicofthebachelorsthesis1thebachelorsthesisisanacademicwork2itstopicmayderivefromcorestudiesorcontextualstudiesart70changeofsupervisors1whenastudentchangestheirsupervisortheirbachelorsthesisandtheirbachelorsstudiesaredeemedtohavebeenfailed2requestsforexceptionsforspecialreasonsmustbesubmittedtothedeanofstudiesart71gradingofthebachelorsthesis1abachelorsthesisisgradedinaccordancewithart342gradesofbelow400andabove550awardedtoabachelorsthesisrequiresparticularjustificationart"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 19,
+          "chunk_index": 0,
+          "text": "II.C.01 3. Pass and failure Art. 74 Pass requirements 1 The Bachelor\u2019s Studies in the chosen major are deemed to have been completed successfully if (cumulatively): a) the 120 credits pursuant to the relevant Course Regulations have been earned; b) the graded and weighted credits result in an average grade of at least 4.00, with the average rounded to two decimal points; c) no more than 18 negative weighted credit points have been awarded; d) the Bachelor\u2019s thesis has been graded with at least 4.00; e) two foreign language courses in different languages have been successfully completed (in the major Computer Science, one foreign language course must be successfully completed); f) any possible further admission conditions have been satisfied.",
+          "score": 0.6672,
+          "fingerprint": "iic013passandfailureart74passrequirements1thebachelorsstudiesinthechosenmajoraredeemedtohavebeencompletedsuccessfullyifcumulativelyathe120creditspursuanttotherelevantcourseregulationshavebeenearnedbthegradedandweightedcreditsresultinanaveragegradeofatleast400withtheaverageroundedtotwodecimalpointscnomorethan18negativeweightedcreditpointshavebeenawardeddthebachelorsthesishasbeengradedwithatleast400etwoforeignlanguagecoursesindifferentlanguageshavebeensuccessfullycompletedinthemajorcomputerscienceoneforeignlanguagecoursemustbesuccessfullycompletedfanypossiblefurtheradmissionconditionshavebeensatisfied"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 4,
+          "chunk_index": 1,
+          "text": "a. 2, the study of one foreign language is part of the contextual studies for students who are enrolled in the Major in Computer Science.\nArt. 13 European Credit Transfer and Accumulation System 1 Degrees of the University of St.Gallen is based on the European Credit Transfer and Accumulation System (ECTS credits).\n2 One credit equals 30 hours of work.\n3 Studies at the Bachelor's Level require 180 credits, 60 of which are earned in the Assessment Year and 120 in the Bachelor\u2019s Studies.\nArt. 148 Course Regulations 1 The Senate Committee issues Course Regulations for the Assessment Years and for the individual majors.\n2 Slight adaptations to Course Regulations may be delegated to the Extendend President's Board.\nArt.",
+          "score": 0.6659,
+          "fingerprint": "a2thestudyofoneforeignlanguageispartofthecontextualstudiesforstudentswhoareenrolledinthemajorincomputerscienceart13europeancredittransferandaccumulationsystem1degreesoftheuniversityofstgallenisbasedontheeuropeancredittransferandaccumulationsystemectscredits2onecreditequals30hoursofwork3studiesatthebachelorslevelrequire180credits60ofwhichareearnedintheassessmentyearand120inthebachelorsstudiesart148courseregulations1thesenatecommitteeissuescourseregulationsfortheassessmentyearsandfortheindividualmajors2slightadaptationstocourseregulationsmaybedelegatedtotheextendendpresidentsboardart"
+        },
+        {
+          "source": "examination rules english.pdf",
+          "page": 19,
+          "chunk_index": 3,
+          "text": "equirements.\n3 If Bachelor\u2019s Studies have been successfully completed at the second attempt, this is recorded accordingly in the grade transcript and the Diploma Supplement.\n33 Repealed by the Board of Governors Resolution of 11 June 2020; in force as from 1 August 2021.\n19",
+          "score": 0.6651,
+          "fingerprint": "equirements3ifbachelorsstudieshavebeensuccessfullycompletedatthesecondattemptthisisrecordedaccordinglyinthegradetranscriptandthediplomasupplement33repealedbytheboardofgovernorsresolutionof11june2020inforceasfrom1august202119"
+        }
+      ],
+      "citations": [
+        "examination rules english.pdf, p.1",
+        "examination rules english.pdf, p.17",
+        "examination rules english.pdf, p.3",
+        "examination rules english.pdf, p.2",
+        "examination rules english.pdf, p.18",
+        "examination rules english.pdf, p.19",
+        "examination rules english.pdf, p.4"
+      ],
+      "metadata": {
+        "retrieval_top_k": 10,
+        "score_threshold": 0.0,
+        "context_chars": 6996,
+        "context_chunks_used": 10,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 7143,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.0,
+        "query_normalized": null
+      }
+    }
+  },
+  {
+    "id": "1fc3bc56-5385-40d9-8e37-397a46539349",
+    "question": "Adorno",
+    "collection": "user_uploads",
+    "session_id": "session_745012b4079c",
+    "created_at": "2026-05-21T10:18:45",
+    "rag_result": {
+      "question": "Murray Shafer",
+      "answer": "The lecture material does not contain enough information to answer the question about Murray Shafer.",
+      "contexts": [
+        {
+          "source": "Murray Shafer - The Soundscape - Intro&Chapter4.pdf",
+          "page": 34,
+          "chunk_index": 1,
+          "text": "thenight,in towns theworldover,nightwatchmen reassured theinhabitants withtheirpunctual sounds.\nTwelveo'clock, Lookwelltoyourlock, Yourfireandyourlight, Andsogoodnight.\nSuchwastheLondoncryasrecordedbyRichardDeringin1599.Milton recordsthatinhisdaywatchmen carriedabellandchanted ablessing (IIPenseroso,line82f.).LeighHunthaspreserved descriptions ofseveral Londonnightwatchmen in1820.\nOnewasaDandyWatchman, whousedtoply atthetopofOxford Street,nextthepark.Wecalledhimthedandy,onaccountofhis utterance. Hehadamincingwaywithit,pronouncing theainthe word\"past\"asitisinhat,-making alittlepreparatory hembefore hespoke,andthenbringingouthis\"Pastten\"inastyleofgenteel indifference, asif,uponthewhole,hewasofthatopinion.",
+          "score": 0.1604,
+          "fingerprint": "thenightintownstheworldovernightwatchmenreassuredtheinhabitantswiththeirpunctualsoundstwelveoclocklookwelltoyourlockyourfireandyourlightandsogoodnightsuchwasthelondoncryasrecordedbyrichardderingin1599miltonrecordsthatinhisdaywatchmencarriedabellandchantedablessingiipenserosoline82fleighhunthaspreserveddescriptionsofseverallondonnightwatchmenin1820onewasadandywatchmanwhousedtoplyatthetopofoxfordstreetnexttheparkwecalledhimthedandyonaccountofhisutterancehehadamincingwaywithitpronouncingtheainthewordpastasitisinhatmakingalittlepreparatoryhembeforehespokeandthenbringingouthispastteninastyleofgenteelindifferenceasifuponthewholehewasofthatopinion"
+        },
+        {
+          "source": "Murray Shafer - The Soundscape - Intro&Chapter4.pdf",
+          "page": 36,
+          "chunk_index": 3,
+          "text": "a, andsomewhere a youngvoicesangoutlustily: \"FriendZacharyvisitedMary, Punched hermugtomakehermerry.\" Later,theworkerswouldresignthemselves spitefullytojeeringatthemill.\nThentheywouldjust gatheronthebankoftheVataraksha, nibblingatpumpkin andsunflowerseedsandlisteningtothesnortingandwhiningofthesaws,the shufflingoftheplanes,theresounding blowsofthesharpaxes.They",
+          "score": 0.1598,
+          "fingerprint": "aandsomewhereayoungvoicesangoutlustilyfriendzacharyvisitedmarypunchedhermugtomakehermerrylatertheworkerswouldresignthemselvesspitefullytojeeringatthemillthentheywouldjustgatheronthebankofthevatarakshanibblingatpumpkinandsunflowerseedsandlisteningtothesnortingandwhiningofthesawstheshufflingoftheplanestheresoundingblowsofthesharpaxesthey"
+        },
+        {
+          "source": "Murray Shafer - The Soundscape - Intro&Chapter4.pdf",
+          "page": 21,
+          "chunk_index": 4,
+          "text": "istant gunsthatfiredthem.Thisaural illusionisperfectlyaccountable, forastheshellsweretravelingatsuper-",
+          "score": 0.1514,
+          "fingerprint": "istantgunsthatfiredthemthisauralillusionisperfectlyaccountableforastheshellsweretravelingatsuper"
+        },
+        {
+          "source": "Murray Shafer - The Soundscape - Intro&Chapter4.pdf",
+          "page": 13,
+          "chunk_index": 2,
+          "text": "pecialthanks forvaluable library research.\nFortypingnumerous draftsofthemanuscript Iamthankful toPat Tait,JanetKnudson andLindaClark.Whenanauthorkeepschanginghis mind,typistshavethehardest jobofall.\nR.MURRAY SCHAFER Vancouver,August,1976",
+          "score": 0.1311,
+          "fingerprint": "pecialthanksforvaluablelibraryresearchfortypingnumerousdraftsofthemanuscriptiamthankfultopattaitjanetknudsonandlindaclarkwhenanauthorkeepschanginghismindtypistshavethehardestjobofallrmurrayschafervancouveraugust1976"
+        },
+        {
+          "source": "Murray Shafer - The Soundscape - Intro&Chapter4.pdf",
+          "page": 31,
+          "chunk_index": 1,
+          "text": "sistant: Blacksmith: Whenthesmithwantedmoreflattening hewouldtapthesideoftheanvil withtworapidflourishes.\nAssistant: Blacksmith: Onehastohaveexperienced thistoappreciate howdeftlythesmithwould moveinandoutfashioning themetalbetween thepowerful steadyblows oftheassistant.Wemeasured thesoundatover100decibelsandresidents ontheoutskirts ofthevillagetestifiedthattheyusedtobeabletohear thehammering, whichbeganatdawnandwouldcontinue duringthe harvestseason(whenscytheshadtobeflattened regularly) lateintothe night.\nUptothetimeoftheIndustrial Revolution, thesoundoftheblacksmith'shammerwasprobably theloudestsoundasolohumanhandever produced-a brillianttintinnabulation.\nIntheMiddleEastitwasthetinsmith's hammerthatgavethemost strident keynote.",
+          "score": 0.11,
+          "fingerprint": "sistantblacksmithwhenthesmithwantedmoreflatteninghewouldtapthesideoftheanvilwithtworapidflourishesassistantblacksmithonehastohaveexperiencedthistoappreciatehowdeftlythesmithwouldmoveinandoutfashioningthemetalbetweenthepowerfulsteadyblowsoftheassistantwemeasuredthesoundatover100decibelsandresidentsontheoutskirtsofthevillagetestifiedthattheyusedtobeabletohearthehammeringwhichbeganatdawnandwouldcontinueduringtheharvestseasonwhenscytheshadtobeflattenedregularlylateintothenightuptothetimeoftheindustrialrevolutionthesoundoftheblacksmithshammerwasprobablytheloudestsoundasolohumanhandeverproducedabrillianttintinnabulationinthemiddleeastitwasthetinsmithshammerthatgavethemoststridentkeynote"
+        },
+        {
+          "source": "Murray Shafer - The Soundscape - Intro&Chapter4.pdf",
+          "page": 29,
+          "chunk_index": 0,
+          "text": "56 THE SOUNDSCAPE varnishedcase-clocksfromtheinteriorofaclock-maker's shopjoined inoneafteranotherjustastheshutters wereenclosingthem,likea rowofactorsdelivering theirfinalspeeches beforethefallofthe curtain;thenchimeswereheardstammering outtheSicilianMariners' Hymn;sothatchronologists oftheadvancedschoolwereappreciably ontheirwaytothenexthourbeforethewholebusinessoftheold onewassatisfactorily woundup.\nClocksregulatedthemovements ofthetownwithmilitantimperiousness.Occasionally theyrosetothestatusof (HowwellI remember theerraticpentatonic descentoftheclockbellintheKremlin wall-the onlywhimsyabouttheplace.)Affectionately regardedbythe inhabitants, someoldclocksareevenspecifically exempted fromantinoiselegislation, asisthecasewiththepostofficeclockinBrantford (Ontario).",
+          "score": 0.1026,
+          "fingerprint": "56thesoundscapevarnishedcaseclocksfromtheinteriorofaclockmakersshopjoinedinoneafteranotherjustastheshutterswereenclosingthemlikearowofactorsdeliveringtheirfinalspeechesbeforethefallofthecurtainthenchimeswereheardstammeringoutthesicilianmarinershymnsothatchronologistsoftheadvancedschoolwereappreciablyontheirwaytothenexthourbeforethewholebusinessoftheoldonewassatisfactorilywoundupclocksregulatedthemovementsofthetownwithmilitantimperiousnessoccasionallytheyrosetothestatusofhowwelliremembertheerraticpentatonicdescentoftheclockbellinthekremlinwalltheonlywhimsyabouttheplaceaffectionatelyregardedbytheinhabitantssomeoldclocksareevenspecificallyexemptedfromantinoiselegislationasisthecasewiththepostofficeclockinbrantfordontario"
+        },
+        {
+          "source": "Murray Shafer - The Soundscape - Intro&Chapter4.pdf",
+          "page": 31,
+          "chunk_index": 0,
+          "text": "58 THE SOUNDSCAPE Itisimpossible torealizehowdiversified werethesounds ofthe blacksmith withoutavisittoanactiveforge.Nomuseumanvilcansuggest thesound,foreachtypeofworkhaditsownmetersandaccents.While onarecording expedition inEurope,wewerefortunate inpersuading an oldSwabianblacksmith andhisassistant tofireuptheirabandoned forge andtodemonstrate thetechniques. Shaping scythesconsisted ofarapid seriesoftaps,followedbyslightpausesforinspection. Bycomparison, the shaping ofhorseshoes calledfortheassistant tostrikethemetalwith mighty sledgehammer beatswhilethesmith,withalittlehammer for shaping, struckthemetaloffthebeat.Themeterwasinthree,thus: Assistant: Blacksmith: Whenthesmithwantedmoreflattening hewouldtapthesideoftheanvil withtworapidflourishes.",
+          "score": 0.1015,
+          "fingerprint": "58thesoundscapeitisimpossibletorealizehowdiversifiedwerethesoundsoftheblacksmithwithoutavisittoanactiveforgenomuseumanvilcansuggestthesoundforeachtypeofworkhaditsownmetersandaccentswhileonarecordingexpeditionineuropewewerefortunateinpersuadinganoldswabianblacksmithandhisassistanttofireuptheirabandonedforgeandtodemonstratethetechniquesshapingscythesconsistedofarapidseriesoftapsfollowedbyslightpausesforinspectionbycomparisontheshapingofhorseshoescalledfortheassistanttostrikethemetalwithmightysledgehammerbeatswhilethesmithwithalittlehammerforshapingstruckthemetaloffthebeatthemeterwasinthreethusassistantblacksmithwhenthesmithwantedmoreflatteninghewouldtapthesideoftheanvilwithtworapidflourishes"
+        },
+        {
+          "source": "Murray Shafer - The Soundscape - Intro&Chapter4.pdf",
+          "page": 30,
+          "chunk_index": 2,
+          "text": "iption ofDryomov, Russia,inthewordsofMaxim Gorky.\nIIAwakening inthepearlygloomofanautumndawn,Artamonov senior wouldhearthesummoning blastofthemillwhistle.Halfanhourlater wouldcommence theindefatigable murmur andrustle,theaccustomed, dull,butpowerful dinoflabour.\" Another soundthatcontinued allday withinearshotofmostoftheresidents oftheearlytownwastheblacksmith.\"...thesoundscouldnothavebeenmoredistinctiftheyhadbeen droppeddownadeepwell.Fromtheblacksmith shop cameatang-tang.\nAbeedroomed lazily.Anniesanginherkitchen thehaltershanks, madeimpatient, littleclinkingsounds.Tang-tang-ting-tang-tang, wentAb's hammer ontheanvil.\"",
+          "score": 0.101,
+          "fingerprint": "iptionofdryomovrussiainthewordsofmaximgorkyiiawakeninginthepearlygloomofanautumndawnartamonovseniorwouldhearthesummoningblastofthemillwhistlehalfanhourlaterwouldcommencetheindefatigablemurmurandrustletheaccustomeddullbutpowerfuldinoflabouranothersoundthatcontinuedalldaywithinearshotofmostoftheresidentsoftheearlytownwastheblacksmiththesoundscouldnothavebeenmoredistinctiftheyhadbeendroppeddownadeepwellfromtheblacksmithshopcameatangtangabeedroomedlazilyanniesanginherkitchenthehaltershanksmadeimpatientlittleclinkingsoundstangtangtingtangtangwentabshammerontheanvil"
+        },
+        {
+          "source": "Murray Shafer - The Soundscape - Intro&Chapter4.pdf",
+          "page": 19,
+          "chunk_index": 4,
+          "text": "hichstringsarestretchedandaretunedbyadivine hand.Wemusttryonceagaintofindthesecretofthattuning.",
+          "score": 0.1009,
+          "fingerprint": "hichstringsarestretchedandaretunedbyadivinehandwemusttryonceagaintofindthesecretofthattuning"
+        },
+        {
+          "source": "Murray Shafer - The Soundscape - Intro&Chapter4.pdf",
+          "page": 37,
+          "chunk_index": 2,
+          "text": "an townswereseldomquietinthose days,forthereweretheconstant voicesofhawkers, streetmusicians and beggars.Thebeggarsinparticular plaguedthecomposerJohannFriedrich Reichardt whenhevisitedParisin1802-3.",
+          "score": 0.1004,
+          "fingerprint": "antownswereseldomquietinthosedaysforthereweretheconstantvoicesofhawkersstreetmusiciansandbeggarsthebeggarsinparticularplaguedthecomposerjohannfriedrichreichardtwhenhevisitedparisin18023"
+        }
+      ],
+      "citations": [
+        "Murray Shafer - The Soundscape - Intro&Chapter4.pdf, p.34",
+        "Murray Shafer - The Soundscape - Intro&Chapter4.pdf, p.36",
+        "Murray Shafer - The Soundscape - Intro&Chapter4.pdf, p.21",
+        "Murray Shafer - The Soundscape - Intro&Chapter4.pdf, p.13",
+        "Murray Shafer - The Soundscape - Intro&Chapter4.pdf, p.31",
+        "Murray Shafer - The Soundscape - Intro&Chapter4.pdf, p.29",
+        "Murray Shafer - The Soundscape - Intro&Chapter4.pdf, p.30",
+        "Murray Shafer - The Soundscape - Intro&Chapter4.pdf, p.19",
+        "Murray Shafer - The Soundscape - Intro&Chapter4.pdf, p.37"
+      ],
+      "metadata": {
+        "retrieval_top_k": 10,
+        "score_threshold": 0.0,
+        "context_chars": 5476,
+        "context_chunks_used": 10,
+        "context_chunks_dropped": 0,
+        "model": "gpt-4o-mini",
+        "latency_ms": 2970,
+        "retrieval_only": false,
+        "threshold_fallback_used": false,
+        "effective_score_threshold": 0.0
+      }
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "active_session_id": "session_27a36c67e297",
+  "active_history_id": "0e789b58-76f7-43e9-a76b-f132ff095e85",
+  "score_threshold_course": 0.3,
+  "score_threshold_user": 0.2,
+  "chunk_size_user": 800,
+  "chunk_overlap_user": 150
+}
